@@ -1,5 +1,19 @@
 # Handoff log
 
+## 2026-12-02 — Cloud (taste study: Cosmos, Are.na film titles, Eyecandy, camera moves)
+**Did:**
+- Tigran asked for a study of about 100 varied images from Cosmos through Apify, then added three more sources.
+- **Cosmos:** 120 images viewed (10 searches × 12) with the Apify actor `socialscrape/cosmos-scraper-api`, about $0.12.
+- **Are.na "film titles":** 93 of 95 title cards viewed. **Eyecandy:** 24 technique loops viewed as three frames each.
+- **`memory/taste-study-2026-12.md`**: 12 rules, a list of looks to avoid, notes by field (film frames, posters and titles, book covers, children's illustration, typography, brand, sets, costume, black and white), and how to use them in prompts, posters, titles and books. Image ids are kept; no images are stored.
+- **`film-crew/references/camera-movement-lexicon.md`** extended: the four-slot move block (Movement / Speed / Framing / End, from mixerai.org), 15 moves that were missing, and 17 in-camera and edit techniques from Eyecandy.
+- The `my-first-project` environment now also allows `cdn.cosmos.so`, `images.are.na`, `asset.eyecannndy.com` and `d2w9rnfcy7mm78.cloudfront.net`.
+
+**Left:**
+- Tigran reads the study and says which rules he disagrees with; his corrections matter more than the sample.
+- Cosmos keyword search is about one tenth prompt marketing. A better second pass: collections by users whose taste Tigran trusts (he names them).
+- Eyecandy has about 130 techniques; only the 24 on the front page were viewed.
+
 ## 2026-12-02 — Cloud (The Gentlemen series: style lens + JSON prompt kit)
 **Did:**
 - Tigran sent the Netflix poster and asked for stills research, JSON prompts for costume, light and shot staging, and to learn the taste.

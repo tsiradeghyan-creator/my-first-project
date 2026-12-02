@@ -59,3 +59,64 @@ settle", "decelerates to a stop on her face".
   geometry — split them, shorten them, or hide the join with a mask/whip transition.
 - Zoom and dolly are different; write "optical zoom, camera position fixed" when you mean zoom.
 - Give the end of the move ("…and stops on her hands"): models drift if the move has no destination.
+
+## Four-slot move block (added 2026-12-02)
+
+A scene-free way to write any move, useful when the shot description is already long. Describe the subject, the
+action and the place first, then add one block:
+
+`<move name>. Movement: <what the rig physically does, and from where>. Speed: <one pace>. Framing: <what must
+stay constant or readable during the move>. End: <the final composition>.`
+
+Example: "dolly in. Movement: the camera moves physically forward in a straight line toward her. Speed: smooth
+controlled push. Framing: camera height and lens direction stay the same while the distance closes. End: a
+tighter composition on her hands."
+
+Rules that come with it: test one move at a time; never put opposite commands in one clip; state camera motion
+and subject motion in separate sentences; clip examples show the character of a move, not a guaranteed result on
+every model. Source pattern: mixerai.org/knowledge/camera-movements (46 move cards).
+
+## Moves the tables above did not name
+
+| Move | What it does | Note for the prompt |
+|---|---|---|
+| Truck left/right | The whole camera travels sideways, lens direction fixed | Different from pan: the scene slides, perspective shifts |
+| Pedestal up/down | The whole camera rises or sinks, lens stays level | Different from tilt and from crane (crane travels through open space) |
+| Slider | A short, slow truck | Ask for foreground, subject and background layers so parallax shows |
+| Push past | Forward move past a close foreground edge or opening | End "inside or beyond the foreground layer" |
+| Pass-through | Forward through a surface or barrier into the space behind | Keep the opening centred; high AI risk, see notes below |
+| Reverse tracking | Camera backs away in front of a walking subject | Same as "lead"; keep face and body framing stable |
+| Low tracking | Travels at ground or below-waist height | Name the low detail: footsteps, wheels, hem of a coat |
+| Vehicle tracking / chase | Moves with a vehicle, or follows fast and close | Chase allows "energetic reframing"; vehicle tracking keeps the car locked |
+| Snorricam (body mount) | Camera fixed to the actor; the world moves, the face does not | "Subject stays centred and facing the lens while the background swings" |
+| Drone push in / pull back | Aerial glide toward or away from a destination | Keep the route readable; end on a named aerial composition |
+| FPV drone | Fast, banking flight through gaps | Short clips only |
+| Earth zoom-out | Street → city → landscape → planet in one pull | Keep the start point centred the whole way |
+| Infinite zoom | Continuous zoom into a centred target until a new world fills the frame | Needs a circular or framed target (a lens, an eye, a window) |
+| Tilt-shift miniature | High angle, narrow band of focus, blur above and below | Small precise movement only |
+| Locked time-lapse | Fixed camera, time compressed | Same horizon and composition at start and end |
+
+## In-camera and edit techniques (vocabulary from eyecannndy.com)
+
+Viewed 2026-12-02: 24 techniques on the front page, three frames each. The site lists about 130; the full list
+is the place to look when a shot needs an idea that is not a camera move.
+
+| Technique | What it looks like | Where it earns its place |
+|---|---|---|
+| Echo print / step-print | Subject sharp, crowd or background smeared into trails | Isolation inside a crowd; time passing around one person |
+| Flash cut / light flash | 1-3 frame inserts, frame edges and sprockets visible | A jolt of memory; music-video energy |
+| Double exposure with colour channels | Two faces overlaid in red and cyan | Two states of one character |
+| Bolt cam | Robot-arm move that starts wide and lands in a close-up in under a second | A hard emphasis on a look or a line |
+| Dolly zoom | Face stays the same size, landscape stretches | One beat of realisation, once per film |
+| Crash zoom | Wide to close in a few frames, radial blur between | Comedy, surprise, a detail the character just noticed |
+| Worm's-eye / object POV | Lens inside a hole, a mouth, a bag, looking up at a face | The object "sees" the character; fisheye edges help |
+| Locked-on | Camera rotates with the subject, the room spins | Dizziness, swagger |
+| Fixed cam on an object | Camera attached to a prop while the scene happens around it | Ground-level action, title sequences |
+| Projections | A face projected on cloth, a wall, a shirt on a line | Memory or absence without a flashback |
+| Collage | Halftone cut-outs on a flat colour (black, white, one red) | Titles, social cuts, anything in the Maghakian palette |
+| Shadow box | A small rounded frame floating in black, with UI fragments | Phone-era intimacy; a message as a story beat |
+| Match cut | A circle becomes a tunnel becomes a planet | Scene changes that carry meaning |
+| Scale-shift transition | A toy car in a hand becomes the real car on a street | Product and children's content |
+| Split screen | Two close-ups side by side, lit the same way | Parallel reactions, phone calls |
+| Wigglegram | 3-4 lens stereo wobble on a tableau | A group portrait that needs life without a camera move |
+| Kinetic typography | Hand-cut title lettering animating over smoke or a plate | Title cards |
