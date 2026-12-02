@@ -1,5 +1,19 @@
 # Handoff log
 
+## 2026-12-02 — Cloud (taste study, pass 2: several hundred more frames and the camera moves)
+**Did:**
+- Tigran asked to go back to all four sources and study hundreds more visuals and the camera moves.
+- **Seen:** Cosmos 240 posts in 10 new searches (film stills, production design, costume, storyboard, title sequence, picture-book spread, armenian, magazine cover, landscape, night neon); Are.na 187 film frames from two cinematography channels; all 46 mixerai.org camera-move clips; Eyecandy 238 clips across 17 techniques. Clips were read as four frames each.
+- **`memory/taste-study-2026-12.md`**: new "Pass 2" part with ten more rules and notes by field, including Armenian material and picture-book spreads.
+- **`film-crew/references/camera-movement-lexicon.md`**: new section "What the clips actually show": a first-frame → last-frame table for 29 moves, 16 notes from Eyecandy's examples, and a prompt template built on start and end frames.
+- The `my-first-project` environment also allows `eyecannndy.com`, `api.are.na`, `www.are.na` and `mixerai.org` now.
+- No new Apify runs in pass 2 after the first ten searches (about $0.24): each run asks for approval, so the rest was fetched directly and through Firecrawl.
+
+**Left:**
+- Clips were not played, only sampled; speed and easing are inferred.
+- Eyecandy has about 110 more technique pages not yet viewed (lighting, lens, edit and VFX techniques).
+- The Cosmos "armenian" search mixes in non-Armenian images; a clean Armenian reference set still needs to be built by hand.
+
 ## 2026-12-02 — Cloud (taste study: Cosmos, Are.na film titles, Eyecandy, camera moves)
 **Did:**
 - Tigran asked for a study of about 100 varied images from Cosmos through Apify, then added three more sources.

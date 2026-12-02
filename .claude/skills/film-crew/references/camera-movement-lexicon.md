@@ -120,3 +120,75 @@ is the place to look when a shot needs an idea that is not a camera move.
 | Split screen | Two close-ups side by side, lit the same way | Parallel reactions, phone calls |
 | Wigglegram | 3-4 lens stereo wobble on a tableau | A group portrait that needs life without a camera move |
 | Kinetic typography | Hand-cut title lettering animating over smoke or a plate | Title cards |
+
+## What the clips actually show (added 2026-12-02, pass 2)
+
+46 mixerai.org reference clips and 238 Eyecandy clips were read as four frames each (start, 1/3, 2/3, end). The notes say what changes in the picture, so a prompt can describe the result and not only name the move.
+
+### The test for any move
+
+Compare the first and the last frame. A move is worth its seconds only if the last frame tells something the first did not: a face that was hidden, a room that was not seen, a distance between two people. Write both frames into the prompt. If they would be the same picture, use a static shot.
+
+### Base moves, by what changes
+
+| Move | First frame → last frame | Tell-tale in the picture |
+|---|---|---|
+| Static | identical | only the actor moves; best in a symmetric or very dark set |
+| Pan | subject leaves by one edge, new part of the room arrives | camera stays in place; no parallax between near and far |
+| Whip pan | A → blur → B (or back to A) | the middle third is pure streak; it hides a cut |
+| Tilt up | shoes → torso or face | verticals converge at the end; camera height does not change |
+| Pedestal up | shoes → shorts → chest | verticals stay parallel; camera itself rises |
+| Slow zoom in | waist-up → face | background keeps the same perspective, only crops; feels like attention |
+| Fast / crash zoom | wide room → eyes, in under a second | slight blur at frame edges; comic or shock |
+| Dolly in | figure grows, corridor lines flow outward past the edges | perspective changes; feels like approach |
+| Dolly out | subject shrinks, a foreground object enters | the reveal is the new foreground or the emptiness around the subject |
+| Truck / side tracking | walker stays the same size and place | background slides and blurs; foreground slides fastest |
+| Slider | small sideways move on a seated subject | a mug or record sleeve in the foreground crosses the frame |
+| Push past | bars or plants fill the frame, then clear | subject is found, not shown |
+| Arc (90–180°) | back of head → profile → face | background swaps completely; the light on the face changes side |
+| Orbit (360°) | returns to the first view | subject must be worth seeing from every side: a couple, a car |
+| Tracking, leading | subject walks at lens, size constant | people and objects pass between lens and subject |
+| Follow, over shoulder | back of head, destination unseen | we learn the place when the subject does |
+| Low tracking | feet and ground only | pace and surface tell the mood |
+| Chase | distance closes; subject looks back | shake grows toward the end |
+| Handheld | framing drifts a few percent | a shoulder or cup edges into frame; breathing, not shaking |
+| Snorricam | face locked dead centre | room swings behind; front-mounted shows panic, back-mounted shows where they go |
+| Crane up | person at eye level → small under the roof | ends on architecture |
+| Crane down | sky or stage → into the crowd | ends on one face |
+| Drone push-in | empty land → a vehicle or figure found | horizon stays level |
+| Drone pull-back | medium of a person → tiny on a summit | the classic "you are small" ending |
+| FPV / first person | hands enter the frame, open a door | wide lens, the body is felt |
+| Pass-through | glass, keyhole or mouth fills the frame, then the next space | works as a scene change with no cut |
+| Earth zoom-out | plaza → city → coastline | each stage holds a centre point |
+| Infinite zoom | eye → iris → galaxy | one object nests the next; needs a clear centre |
+| Time-lapse | camera fixed; shadows, clouds, cars jump | lock the tripod or the effect is lost |
+
+### What Eyecandy's examples add
+
+- **Arc as a reveal.** Start behind the subject, end on the face. In ads the same arc sits at table height around food, with the plate centred and the room turning.
+- **Arc as a transition.** The camera passes a wall or a pillar during the arc and comes out in another place (night bedroom → daylight field).
+- **Dolly in, the Wes Anderson way.** Dead-centre, symmetric set, constant speed, ends on a sign or a face. The opposite way: push through a foreground frame (a wing mirror, an aquarium, a porthole) so the frame itself becomes a vignette.
+- **Double dolly (Spike Lee).** Actor and camera ride the same dolly. The actor does not walk, stares into the lens, stays the same size; the street glides behind. Wide lens, slight low angle. Use for a decision or a trance, once per film.
+- **Lazy Susan.** Camera in the middle of the table, panning from diner to diner, each one caught mid-reaction. The locked-on version turns the table and the people with the camera so only the walls move.
+- **Camera roll.** The horizon turns 90–180° during a move forward. Reads as a world flipping; over a table from above it reads as a clock.
+- **Dutch angle.** 15–45°, almost always with a wide lens and a low position. Level the camera again when the scene calms: the return to level is the effect.
+- **Split diopter.** A huge face sharp on one side, a small figure sharp far away on the other. The blurred seam hides on a vertical line in the set (a wall edge, a door). Two things the audience must watch at once.
+- **Overhead.** Beds, bathtubs, tables, people lying on ice. Square the furniture to the frame; let one arm or object break the symmetry.
+- **Bullet time.** Subject frozen mid-action with water, glass or birds hanging in the air, camera arcs a quarter turn. The particles sell it.
+- **FPV drone.** One breath through a window, down a façade, along a road behind a car or horses, low over a field. Plan it as three stations: entry, the tight gap, the open ending.
+- **Probe lens.** Macro and wide at once, lens at tabletop height: coins, coffee beans, flowers, the inside of a pocket, then the person sharp in the distance. Start inside the object.
+- **Speed ramp.** Streaked blur, then a sharp held moment, then streak again. Put the sharp moment on the pose worth a poster.
+- **Parallax (2.5D).** A still photograph cut into layers, the layers drifting apart as the camera pushes in. This is how archive photos become cinema; useful for the studio's own history of 48 projects and for documentary inserts.
+- **Slit-scan.** Bodies stretch and smear along time. Dance and music video only.
+- **Tilt-shift.** High angle, a narrow band in focus, saturated colour: the real town becomes a toy. Fits children's content and maps.
+
+### Writing it for a model
+
+```
+Shot starts: <first frame in one sentence>.
+<move name>. Movement: <path and what passes the lens>. Speed: <slow, constant / fast, eased>.
+Framing: <what stays fixed in frame: subject size, horizon, centre point>.
+Shot ends: <last frame in one sentence, with the new information>.
+```
+
+Models follow the first and last frame far better than the move name. Name one move per shot. A second move in the same shot (dolly plus roll, arc plus zoom) is where the clip examples break most often: one of the reference "crash zoom out" clips ended in a different location altogether.

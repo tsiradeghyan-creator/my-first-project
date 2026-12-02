@@ -145,3 +145,100 @@ Any image can be reopened at `https://www.cosmos.so/e/<id>`.
 - Carousels and videos were seen only as their first frame. Eyecandy loops were seen as three still frames
   each, 24 techniques out of about 130.
 - Two Are.na blocks did not load.
+
+---
+
+# Pass 2 — several hundred more frames and the camera moves, watched (2026-12-02)
+
+Second round on the same day, at Tigran's request. What was looked at:
+
+| Source | Seen | How |
+|---|---|---|
+| Cosmos | 240 posts in 10 new searches (film stills, production design, costume, storyboard, title sequence, picture-book spread, armenian, magazine cover, landscape wide shot, night neon) | contact sheets, 24 per search; many posts are themselves grids of 3–20 frames |
+| Are.na | 187 film frames from two cinematography channels (`cinematography-stills-4ong4olmh2k`, `film-cinematography-h22ig2xfisk`) | contact sheets |
+| mixerai.org | all 46 camera-move clips | 4 frames per clip (start, 1/3, 2/3, end) |
+| Eyecandy | 238 clips across 17 techniques (14 per technique) | 4 frames per clip |
+
+The camera-move findings are written into `.claude/skills/film-crew/references/camera-movement-lexicon.md` ("What the clips actually show"). This file keeps the picture side.
+
+## Ten more rules (they add to the twelve above)
+
+1. **One hue owns the scene.** The strongest stills commit: a whole room in yellow-green, a bed in red under a red window, a street in sodium orange. Skin and one prop are the only things allowed to escape the hue.
+2. **Night is two colours, not a rainbow.** The night frames that work pair one warm sign (orange or red) with one cool ambient (teal or blue), add haze, and let wet ground repeat the light. The frames with five neon colours read as stock.
+3. **One small figure gives the landscape its size.** A person at 2–4% of frame height, low in the frame, turned away. Without the figure the same mountain is a wallpaper.
+4. **Depth comes from something in the way.** Bars, a car window, leaves, a shoulder, a door frame. The foreground object is dark and soft; it also makes any camera move readable, because it slides faster than the subject.
+5. **A frame inside the frame.** Car windows, mirrors, keyholes, doorways, a picture inset on black. Buffalo '66 uses small inset pictures on a black screen as memory; it is cheap and it reads at once.
+6. **A set is a box with one wrong object.** The best production-design images are a plain coloured room plus a single thing that should not be there: a white horse on a painted backdrop beside a bed, a pile of sofas in an office, mannequins at a reception desk, a boot on a table in front of an alpine window.
+7. **Costume is a silhouette first.** Mushroom-cap hat, radiating headdress, ruffled gown, feather bodice on black. If the outline is not readable as a black shape, embroidery will not save it. Then choose: costume in the same colour as the background (red cassock on red) or the single contrast in the frame (yellow feathers on black).
+8. **Type is an image, not a caption.** One word across the whole card, dot-matrix letters, credits as a justified block with tiny roles and large names, embroidered or frayed letters photographed, a title that the camera flies through.
+9. **Three values are enough.** Storyboards that read at stamp size use black, one grey and paper white. The same test works for a poster or a book spread: squint, and count the values.
+10. **Honest roughness beats polish.** Flash-lit snapshot frames (Gummo), 16 mm grain, handwriting over a magazine cover, visible rigging around a set. The AI-smooth versions of the same subjects were the weakest tiles on every sheet.
+
+## By field
+
+### Film frames (Cosmos 24 + Are.na 187)
+- Palette cards: three or four frames from one film stacked in a column show the film's colour law better than any description. Make one for every project before writing prompts.
+- Static frontal two-shots on a bed edge, at a diner table, in a bathtub: actors side by side, facing camera, not each other. Reads as distance between them.
+- Overhead on a bed or on ice: bodies as graphic shapes, furniture squared to the frame.
+- Silhouette in a beam: a hand or a figure against one hard shaft of light in haze, everything else near black.
+- Extreme close-up as title plate: mouth or eye fills the frame and the credit sits on the skin.
+- Empty rooms under ceiling panels with yellowed wallpaper are a look of their own (liminal). One person or one object makes them a scene.
+- High-contrast black-and-white crowd frames: faces packed edge to edge, one face lit and looking at the lens.
+
+### Production design (24)
+- Colour-blocked walls with a narrow furniture palette; the wall colour is chosen against the costume.
+- Miniatures and cut-away sets (a ship in cross-section, a street model on a green stage) are worth using on purpose for children's content: the handmade scale is the charm.
+- Behind-the-scenes frames show how little of a room is built: three walls, a ceiling piece, one practical lamp.
+
+### Costume (24)
+- Period dress photographed on a mannequin beside the film frame is the clearest reference pair: construction on the left, how it lights on the right.
+- Costume sheets: three poses of the same figure in grey line, with a small reference collage underneath.
+- Posters built from the costume colour (Anora's red brush lettering, Conclave's red on red).
+
+### Storyboards (24)
+- Arrows carry the camera: red arrows on the frame edge for pan and track, a shrinking inner rectangle for a push-in.
+- Boards beside the finished frames (Hitchcock, Get Out) show that the board fixes eyeline and screen direction, not detail.
+- A page works as 6–8 panels with two lines of text under each: action, then camera.
+- Ink-wash thumbnails at 5 × 3 cm already decide light direction. Do these before any image prompt.
+
+### Title sequences and type (24)
+- One or two words, enormous, on a flat field: black on coral, white brush on black, teal condensed on mustard, yellow halftone on black.
+- Seasons as chapter cards over live footage in a thin deco face.
+- Scattered single letters that assemble into a title.
+- Credits as texture: a full paragraph of names in small caps, justified, centre of a black screen.
+- For Maghakian Scripts: white on black with the red used once per card already matches the best of these. Do not add a second accent.
+
+### Picture-book spreads (24)
+- One big shape crosses the gutter (a wave, a cat, a tree, a caterpillar) and the text sits inside a calm area of that shape.
+- Three or four hues per book, held on every page; night pages swap the paper colour, not the palette.
+- Text can follow a curve or grow in size when the story is loud ("OOHHHH" flying across the page).
+- Dense pattern pages alternate with pages that are 70% empty paper. The rhythm is what makes a book feel designed.
+- Non-fiction for children: a cut-out silhouette on cream with a text column, like a museum label.
+- Shaped page edges and die-cuts appear often; they are a print cost question for the publishing house, worth pricing early.
+
+### Armenian material (24)
+- Useful and specific: stone-cut alphabet with raking light, a 17th-century Gospel spread in gold, ultramarine and red, dragon (vishap) carpets in navy and ochre, taraz with silver coin headdress and striped apron, pomegranates staining white cloth, Ararat as a flat silhouette at dusk, and two frontal tableaux from The Color of Pomegranates.
+- The Parajanov frames give a ready grammar for Armenian subjects: flat frontal staging, a plain wall, objects held up to the lens, red as the only saturated colour.
+- Caution: the search mixes in Iranian and Kazakh images under "armenian". Check where an image comes from before it becomes a reference.
+
+### Magazine covers (24)
+- Masthead as the biggest element, partly behind the head; three to five coverlines at most; barcode and date used as design marks.
+- One accent colour against a monochrome photograph.
+- Type-only covers (hand-annotated, embroidered) stand out most in a grid of faces. Good model for an Instagram carousel cover.
+
+### Landscape (24)
+- Fog or haze in two or three layers gives distance; the far ridge is always lighter than the near one.
+- Muted green and teal with one warm patch of light.
+- Vertical stacks of 3–5 wide frames tell a walk through a place in one image.
+
+### Night and neon (24)
+- A person behind a fogged diner window with a sign reflected in the table: silhouette, two colours, one practical light.
+- Red signs on wet stairs, traffic lights in fog, a single figure crossing under a string of lights.
+- Bokeh foreground with a sharp wet floor is a ready background plate for titles.
+
+## Limits of pass 2
+
+- Clips were read from four frames each, not played. Speed and easing are inferred from blur and from how far the frame travels.
+- A third Are.na channel (motion-cinematography) returned no downloadable images and was skipped.
+- Film titles are named only where the frame itself shows them (title cards, posters). Other frames are described, not attributed.
+- No images are stored in the repo.
