@@ -1,5 +1,17 @@
 # Handoff log
 
+## 2026-12-02 — Cloud (film-crew: reference frame breakdown added)
+
+**Did:** Tigran asked whether the studied stills were analysed frame by frame as JSON (they were not; they were
+read as contact sheets). Ran the method on one frame (screen capture → JSON → new prompt with the same light,
+staging and lens, original Armenian Bronze Age subject), then on his request made it a permanent film-crew step:
+new `.claude/skills/film-crew/references/reference-frame-breakdown.md` (open the frame alone, JSON template,
+physics check, kept / replaced split, hand-over), with pointers in `film-crew/SKILL.md` (single-shot step 1 and
+the references list).
+
+**Left:** the example prompt (rider and dragon stone at a lake shore) has not been generated; Tigran was running
+it himself. Method is untested on video references and on several frames at once.
+
 ## 2026-12-02 — Cloud (taste study, pass 3: all of Eyecandy, historical epics, photoreal vocabulary)
 **Did:**
 - Tigran asked for the remaining Eyecandy techniques, then for historical-film style (King Arthur, Gladiator, Nolan's The Odyssey), then for an Instagram post about photoreal prompt phrases, then for more famous historical films.

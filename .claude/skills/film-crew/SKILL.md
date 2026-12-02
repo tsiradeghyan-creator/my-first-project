@@ -161,6 +161,8 @@ decided by the crew, not by the prompt alone.
 1. **Producer brief** in a few lines: what it is, format (aspect ratio, duration for video), target model, style
    lens if any. Check `projects/` and `memory/project-memory.md` for locked facts about the characters and world
    first (see Step 0).
+   If the brief comes with a reference frame or says "like this shot", run the reference frame breakdown first
+   (`references/reference-frame-breakdown.md`): frame → JSON → physics check → kept / replaced split.
 2. **One compact pass**, a line or two per department:
    - Director: the beat and what it means, in 1-2 lines.
    - Production design and costume: the set, key props and the locked character look.
@@ -255,6 +257,11 @@ work.
 - Editor §5 (cut times pinned, start late, decimal seconds, defined last frame) and the split rule in §1;
 - Camera Operator §4 (physical operator motion, POV signals, legibility scale, imperfect acquisition);
 - Sound §6 (whitelist, per-shot perspective, acoustics of the space, signature sounds).
+
+**Reference frames** (a still, a photo, a screenshot, "same light / staging / lens as this"): before the Director's
+pass, in single-shot and in full mode, run `references/reference-frame-breakdown.md`. It opens the frame alone,
+writes a JSON of staging, composition, light, air, palette, grade, camera and texture, checks the physics, and
+splits what is kept (craft) from what is replaced (subject, place, story).
 
 **Historical and period briefs** (sword-and-sandal, medieval, Viking, samurai, court drama, "like Gladiator / King
 Arthur / The Odyssey"): Director, Designer, Costume and DP read `references/historical-epic-look.md` first and name
