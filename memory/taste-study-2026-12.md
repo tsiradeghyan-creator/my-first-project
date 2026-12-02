@@ -242,3 +242,32 @@ The camera-move findings are written into `.claude/skills/film-crew/references/c
 - A third Are.na channel (motion-cinematography) returned no downloadable images and was skipped.
 - Film titles are named only where the frame itself shows them (title cards, posters). Other frames are described, not attributed.
 - No images are stored in the repo.
+
+---
+
+# Pass 3 (2026-12-02): Eyecandy remainder, historical epics, photoreal vocabulary
+
+| Source | What | Count | Where the findings live |
+|---|---|---|---|
+| eyecannndy.com | the 119 technique pages not seen in pass 2, up to 8 clips each, 3 frames per clip | 943 clips | `.claude/skills/film-crew/references/eyecandy-technique-lexicon.md` |
+| moviestillsdb.com | stills from historical films: Gladiator, Gladiator II, both King Arthurs, The Odyssey (2026), Kingdom of Heaven, Troy, The Northman, The Last Duel, Napoleon, Excalibur, Lawrence of Arabia, Barry Lyndon, Ran, Ben-Hur, Spartacus, Hero, 300 and others | about 640 viewed, 36 films | `.claude/skills/film-crew/references/historical-epic-look.md` |
+| Instagram carousel @viktoririi (30 Nov 2026) | 7 slides of "photorealism prompt codes", read by OCR | 36 phrases | `.claude/skills/banana-pro-director-2.0/references/photoreal-microdetail-vocabulary.md` |
+
+## What changed in taste after pass 3
+
+1. "Historical" is seven different looks (dust and gold, cold north, fire and night, painted candle rooms, colour
+   as heraldry, bleached myth, natural-light wilderness). Name one before writing anything.
+2. Scale is one small readable figure in front of a mass, and the mass is a repeating pattern.
+3. A period frame without visible air (dust, snow, smoke, mist) reads as modern.
+4. Dirt has an address: hairline, knuckles, hem, knee. "Dirty" alone gives nothing.
+5. Realism in a close-up comes from asymmetry, irregularity and moisture, named on one body part at a time; the
+   words "realistic" and "detailed" do no work.
+6. The same three ideas carry over to cloth, metal and walls.
+7. A named technique is only useful with its start frame and end frame; the Eyecandy lexicon is written that way.
+
+## Limits of pass 3
+
+- Historical stills are mostly set photography at 500 px; three downloaded films were not viewed.
+- Eyecandy clips were read from three frames each by two helper passes; entries describe what those frames show.
+- Slide 7 of the Instagram post was only partly readable; slides 1 and 9 carry no prompt text.
+- No images are stored in the repo.

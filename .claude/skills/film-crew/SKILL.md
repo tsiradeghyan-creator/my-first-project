@@ -256,5 +256,12 @@ work.
 - Camera Operator §4 (physical operator motion, POV signals, legibility scale, imperfect acquisition);
 - Sound §6 (whitelist, per-shot perspective, acoustics of the space, signature sounds).
 
+**Historical and period briefs** (sword-and-sandal, medieval, Viking, samurai, court drama, "like Gladiator / King
+Arthur / The Odyssey"): Director, Designer, Costume and DP read `references/historical-epic-look.md` first and name
+one of its seven looks instead of "epic cinematic".
+
+**Named techniques** (bullet time, whip pan, match cut, light leak, double exposure and about 130 more): look the
+word up in `references/eyecandy-technique-lexicon.md` for what the clips show and a ready prompt line.
+
 The generation plan keeps **editing tasks** (speed ramps, glitches, text, cross-world wipes) as a separate list
 from generation tasks. Say "expected", never "tested", unless a generation was actually run.

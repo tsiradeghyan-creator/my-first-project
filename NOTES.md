@@ -1,5 +1,21 @@
 # Handoff log
 
+## 2026-12-02 — Cloud (taste study, pass 3: all of Eyecandy, historical epics, photoreal vocabulary)
+**Did:**
+- Tigran asked for the remaining Eyecandy techniques, then for historical-film style (King Arthur, Gladiator, Nolan's The Odyssey), then for an Instagram post about photoreal prompt phrases, then for more famous historical films.
+- **`film-crew/references/eyecandy-technique-lexicon.md`** (new): all 119 remaining Eyecandy techniques, A-Z. Each has what it is, what the frames show (start to end), a ready prompt line, use for / avoid. 943 clips read as three frames each. A short "before you pick a technique" list sits on top.
+- **`film-crew/references/historical-epic-look.md`** (new): about 640 stills from 36 films (Gladiator, Gladiator II, both King Arthurs, The Odyssey 2026, Kingdom of Heaven, Troy, The Northman, The Last Duel, Napoleon, Excalibur, Lawrence of Arabia, Barry Lyndon, Ran, Ben-Hur, Spartacus, Hero, 300, The Revenant and others). Seven looks to choose from, twelve things they share, notes per department, prompt wording, what to avoid.
+- **`banana-pro-director-2.0/references/photoreal-microdetail-vocabulary.md`** (new): the 36 phrases from the Instagram carousel by @viktoririi (eyes, skin, vellus hair, lips, hair, fabric, light), why they work (asymmetry, irregularity, moisture), the same method extended to hands, cloth, metal and rooms, and rules for use with the flattering ceiling.
+- `film-crew/SKILL.md` and `banana-pro-director-2.0/SKILL.md` point to the three new files. `memory/taste-study-2026-12.md` has a "Pass 3" part.
+- How the sources were reached: Eyecandy pages through Firecrawl; stills straight from moviestillsdb.com (the still list is JSON inside each film page, 25 per page, `?page=N`); Instagram through Apify (`apify/instagram-scraper` for the post, `zenomastro/image-ocr-text-extractor` for the slide text, because Instagram and its image CDN are closed to this environment). Three Apify runs, a few cents.
+
+**Left:**
+- Tigran has not reviewed the three new files. They are marked viewed-unreviewed.
+- Historical: Alexander, Andrei Rublev and The King were downloaded but not viewed; The Odyssey rests on 26 early stills, look again when more are out. Most stills are set photography at 500 px.
+- Eyecandy entries were written by two helper passes from 160 px frames; I checked a sample against the sheets. Speed and fine optical effects are inferred.
+- Slide 7 of the Instagram post was only partly readable (three lines).
+- Nothing was generated with the new wording yet. A test would be one historical frame in each of two looks and one close portrait with the micro-detail phrases.
+
 ## 2026-12-02 — Cloud (taste study, pass 2: several hundred more frames and the camera moves)
 **Did:**
 - Tigran asked to go back to all four sources and study hundreds more visuals and the camera moves.

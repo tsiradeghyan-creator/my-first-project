@@ -62,6 +62,7 @@ Search the full guide for these anchors:
 4. Keep the pipeline order: face lock before outfit, outfit before sheet, no sheet without a base reference, because each step builds the reference the next one needs.
 5. Ask for a short pre-prompt check only when the request is ambiguous or expensive (new character without references, unclear reference roles, GPT-2 runs, batches); for a clear, simple request, go straight to the prompt.
 6. Keep prompt density lean. References carry visible detail; prompt text carries framing, pose, lighting, and constraints.
+7. For close-ups, detail portraits and any frame where a face or a material fills more than a third of the picture, pick micro-detail phrases by zone from `references/photoreal-microdetail-vocabulary.md` (eyes, skin, vellus hair, lips, hair, hands, fabric, light), rewritten as sentences about this picture. The flattering ceiling in `references/full-guide.md` still wins.
 
 ## Output Contract
 
