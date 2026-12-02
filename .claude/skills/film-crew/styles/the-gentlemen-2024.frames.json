@@ -1,0 +1,802 @@
+{
+  "meta": {
+    "title": "The Gentlemen (Netflix series, 2024– ; seasons 1–2) — frame study and prompt kit",
+    "status": "researched-unreviewed",
+    "built": "2026-12-02",
+    "companion_card": "the-gentlemen-2024.md",
+    "method": "50 official publicity stills and screen captures (seasons 1 and 2) viewed at 500 px on moviestillsdb.com; costume, light and framing described from the frames, then turned into prompts. Technical facts (camera, filtration, lighting units) come from the companion card's sources.",
+    "stills_source": "https://www.moviestillsdb.com/tv/the-gentlemen-i13210838",
+    "still_url_pattern": "https://www.moviestillsdb.com/i/500x/<still_id>/the-gentlemen-lg.jpg",
+    "rules": [
+      "Prompts carry the craft, never the title, the director or an actor's name.",
+      "Stills are copyrighted reference; they are not stored in the repo. Learn the decisions, do not recreate a frame one-to-one.",
+      "Faces are never described from the stills; cast your own character and keep only wardrobe, light and staging."
+    ],
+    "aspect_ratio": "official screen captures are 2.39:1; publicity stills are 3:2",
+    "how_to_use": "film-crew single-shot or full mode: pick one wardrobe_archetype + one light_recipe + one framing_recipe, add your own character and place, then hand the block to the model skill (banana-pro-director-2.0 for stills, seedance-25-director for video). frame_studies show the three combined.",
+    "technical_base": {
+      "season_1": "Sony Venice, 6K RAW, Tokina Vista primes, 1/4 or 1/2 Black Satin diffusion on most shots; one contrasty, underexposed show LUT; big soft sources with fast fall-off and a cosmetic quality on faces (sources 1-5 in the companion card's fact list)",
+      "season_2": "Sony Venice 2, detuned spherical primes plus vintage anamorphics for dramatic moments; darker and smokier",
+      "grade": "bold contrast, strong saturation, copper skin, shadows leaning green to turquoise, added fine grain; no location is allowed to go grey",
+      "note": "focal lengths and T-stops in the recipes below are my reading of the stills, not documented facts"
+    }
+  },
+  "taste_rules": [
+    {
+      "id": "T1",
+      "rule": "Class is told by cloth.",
+      "detail": "Every character is readable by fabric before the face: tweed, waxed cotton, corduroy, velvet, leather, fur, cable knit, tracksuit nylon. Name the weave and the weight in every prompt; never write just 'suit'."
+    },
+    {
+      "id": "T2",
+      "rule": "One loud colour per frame, on an earth or dark field.",
+      "detail": "Magenta coat on grey docks, oxblood velvet in a dark teal room, orange fur in a brown club, a lime car in a grey hangar, a pink tartan coat in snow. Everything else stays brown, olive, navy, black, cream."
+    },
+    {
+      "id": "T3",
+      "rule": "Dark rooms, many small warm lamps.",
+      "detail": "Interiors sit one to two stops under; the room is drawn by shaded table lamps, sconces, candles and a fire, while the face gets one big soft source with fast fall-off. Blacks stay rich, highlights glow slightly."
+    },
+    {
+      "id": "T4",
+      "rule": "Low, frontal camera; people sit like on thrones.",
+      "detail": "Lens at chest or waist height, looking slightly up. Leather wing chairs and chesterfields are the thrones. Power is a relaxed body in a big chair with a glass or a cigar."
+    },
+    {
+      "id": "T5",
+      "rule": "The line-up.",
+      "detail": "Groups stand facing camera, spread across the full width at two or three depths, nobody overlapping. It reads like a family portrait or a police line-up; the wide frame is filled edge to edge."
+    },
+    {
+      "id": "T6",
+      "rule": "Walk toward the lens.",
+      "detail": "Two figures walking straight at camera on a long lens, background compressed (house, helicopter, cloister, car). Symmetry or a near-symmetry; the walk itself is the status display."
+    },
+    {
+      "id": "T7",
+      "rule": "Costume either melts into the set or insults it.",
+      "detail": "Harmony: a rust houndstooth coat on a rust velvet sofa. Insult: a feathered chicken suit on a Georgian lawn, a hard man with a porcelain teacup. Both are jokes about class; choose one per frame."
+    },
+    {
+      "id": "T8",
+      "rule": "Each world owns a colour.",
+      "detail": "Estate: moss green, tobacco brown, honey stone, brass. Underworld: fluorescent green, grow-light purple, sodium orange. Funeral: black on black with texture. Abroad: cream, teak, turquoise water, hard sun."
+    },
+    {
+      "id": "T9",
+      "rule": "One signature accessory per person.",
+      "detail": "Amber-tinted glasses, a silk cravat, a gold watch on a bare wrist, a burgundy beret, a flat cap, a cane, a cigar, a cut-crystal tumbler. It repeats in every scene and does the work of a name tag."
+    },
+    {
+      "id": "T10",
+      "rule": "Dirty the foreground.",
+      "detail": "A shoulder, a row of wine glasses, a stone column, a car wing or an umbrella edge sits soft in the foreground. Depth is shallow; the background is lamps melted into bokeh."
+    }
+  ],
+  "palette": {
+    "estate": [
+      "#3F4A2E moss",
+      "#6B4A2B tobacco tweed",
+      "#C9A66B honey stone",
+      "#B08D3C brass",
+      "#1F3A3A dark teal wallpaper",
+      "#5A1F1B oxblood leather"
+    ],
+    "underworld": [
+      "#7BFF3A fluorescent green",
+      "#8A4DFF grow-light purple",
+      "#FF7A1A sodium orange",
+      "#0E0F0F black"
+    ],
+    "accents_one_at_a_time": [
+      "#C2185B magenta coat",
+      "#7A1420 oxblood velvet",
+      "#F26A1B orange fur",
+      "#D94A5A pink-red tartan",
+      "#C8102E red boots"
+    ],
+    "skin_and_light": "warm tungsten 2800–3200 K on faces and lamps against cool overcast 5600–6500 K windows; shadows lean teal-green, never pure grey"
+  },
+  "wardrobe_archetypes": [
+    {
+      "id": "W1_heir_country",
+      "role": "the heir: ex-soldier turned aristocrat, quiet authority",
+      "seen_in": [
+        "0ojhtkil",
+        "p5lhtjmb",
+        "phdowafc",
+        "j5s8bpin",
+        "edwlkmu4",
+        "w7kpxvkb"
+      ],
+      "logic": "starts in practical field clothes, ends in heavier tailoring; always fitted, never flashy; brown and green family, one gold watch",
+      "prompt": {
+        "wardrobe": "brown windowpane-check wool tweed three-piece suit, six-button waistcoat with a low horseshoe opening, pale blue cotton shirt with a soft collar, dark paisley silk tie in a relaxed knot, yellow-gold watch on a metal bracelet, no pocket square",
+        "alternates": [
+          "navy waxed-cotton field jacket with a corduroy collar over a dark crew-neck, olive moleskin trousers, brown leather country boots",
+          "mustard-ochre needlecord shirt worn open at the neck with rolled cuffs, grey flannel trousers",
+          "camel tweed sports jacket over a burgundy wool waistcoat, white shirt and tie, chocolate corduroy trousers, tan brogues",
+          "ivory dinner jacket, black bow tie, white dress shirt"
+        ],
+        "fit_and_wear": "tailored close through the shoulder, cloth has visible weave and slight nap, lived-in rather than new"
+      }
+    },
+    {
+      "id": "W2_boss_woman",
+      "role": "the crime-family daughter who runs the business: armour made of fashion",
+      "seen_in": [
+        "yl2jyym1",
+        "k6cdgloa",
+        "asaaunha",
+        "utfrobgu",
+        "pccymjyg",
+        "zshxw6oi",
+        "gvyqny36",
+        "weswbuks",
+        "zbbpmtwq"
+      ],
+      "logic": "a new complete look every scene, 1960s–70s line, always one saturated colour head to toe or one statement coat; hair with a heavy fringe; red lip; gold jewellery",
+      "prompt": {
+        "wardrobe": "oxblood crushed-velvet trouser suit with wide cape sleeves, matching velvet belt with a covered buckle, matching velvet shirt underneath, layered thin gold chains, gold cuff bracelet, rings on several fingers",
+        "alternates": [
+          "magenta wool wrap coat with a tie belt over a burgundy roll-neck, black cat-eye sunglasses",
+          "rust-orange houndstooth belted coat-dress, burgundy wool beret",
+          "pink-and-red tartan A-line coat over a white mini skirt, burgundy beret, red patent ankle boots",
+          "camel coat with a shearling collar over a Fair Isle sweater and indigo jeans",
+          "camel double-breasted blazer with gold buttons",
+          "grey-mauve leather blazer, gold hoop earrings",
+          "black wide-brim felt hat, black bouclé coat, gold button earrings, layered gold chains"
+        ],
+        "fit_and_wear": "sharp shoulders, cinched waist, immaculate; the outfit is always the brightest or richest thing in the frame"
+      }
+    },
+    {
+      "id": "W3_old_gangster",
+      "role": "the patriarch: prison money dressed as leisure",
+      "seen_in": [
+        "rykdqigy",
+        "kkgsicno",
+        "5cowcsy0",
+        "geaceehl"
+      ],
+      "logic": "soft, expensive, slightly loud; tinted lenses indoors and out; neckwear instead of a tie",
+      "prompt": {
+        "wardrobe": "soft-shouldered brown wool jacket with a faint blue windowpane check, pale blue shirt open at the collar, burgundy paisley silk cravat tucked inside, sage-grey cotton trousers, dark brown suede loafers, amber-tinted square acetate glasses, steel chronograph watch",
+        "alternates": [
+          "white towelling bathrobe, gold-rim tinted aviators, cigar, whisky tumbler",
+          "pale green puppytooth jacket over a cornflower-blue shirt, orange-tinted glasses",
+          "navy blazer over a white open-collar shirt"
+        ],
+        "fit_and_wear": "generous cut, hands in pockets, cloth soft and unstructured"
+      }
+    },
+    {
+      "id": "W4_american_money",
+      "role": "the new-money collector who dresses more English than the English",
+      "seen_in": [
+        "ke8kqbse",
+        "edwlkmu4",
+        "6c4qj6ba"
+      ],
+      "logic": "pale, precise, pattern-on-pattern in cool tones; heavy round spectacles; everything pressed",
+      "prompt": {
+        "wardrobe": "pale blue-grey herringbone tweed suit, light blue shirt with a white contrast collar, navy patterned silk tie, thick round black acetate spectacles, steel dress watch on a leather strap",
+        "alternates": [
+          "black velvet-collar chesterfield overcoat, bowler hat carried in the hand, silver-topped cane",
+          "grey Donegal tweed jacket with a cream cable-knit sweater draped over the shoulders, red-strap watch"
+        ],
+        "fit_and_wear": "razor-pressed, symmetrical, not a crease out of place"
+      }
+    },
+    {
+      "id": "W5_gamekeeper",
+      "role": "the loyal estate man: the land in human form",
+      "seen_in": [
+        "i4nn1itw",
+        "nwllg3xm",
+        "np8j0esd",
+        "ds8ms7js"
+      ],
+      "logic": "working country clothes, greens and browns, nothing decorative",
+      "prompt": {
+        "wardrobe": "olive wool tweed shooting waistcoat with brown suede shoulder patches, cream tattersall-check brushed-cotton shirt, moss-green knitted wool tie, tweed flat cap",
+        "alternates": [
+          "dark brown waxed jacket with a cord collar, checked flat cap",
+          "dark green wool shirt, sleeves down"
+        ],
+        "fit_and_wear": "worn soft at the edges, slightly faded, practical pockets"
+      }
+    },
+    {
+      "id": "W6_dowager_country",
+      "role": "the lady of the house: old money at work outdoors",
+      "seen_in": [
+        "vl6vq05n",
+        "np8j0esd",
+        "37vldsk6"
+      ],
+      "logic": "tailored field tweed, real boots, a gun or a dog as the accessory",
+      "prompt": {
+        "wardrobe": "fitted grey-green herringbone tweed shooting jacket and matching breeks, dark felt trilby with a game-feather pin, tall dark green rubber boots, silk neck scarf, a broken shotgun carried over the forearm",
+        "alternates": [
+          "black wool coat with a wide black fur collar, magenta leather gloves (funeral)",
+          "tweed flat cap, sage quilted jacket, red wool scarf"
+        ],
+        "fit_and_wear": "old, well-kept, cut for her decades ago"
+      }
+    },
+    {
+      "id": "W7_shooting_party",
+      "role": "the county set at leisure",
+      "seen_in": [
+        "bqv8zztx",
+        "zofpqqsf",
+        "peppaer7"
+      ],
+      "logic": "heritage patterns stacked together: Fair Isle, tattersall, houndstooth, plus-fours",
+      "prompt": {
+        "wardrobe": "Fair Isle sleeveless wool pullover in brown, cream and rust over a white shirt and burgundy tie, brown tweed plus-fours, long wool shooting socks, a hazel walking stick",
+        "alternates": [
+          "olive tweed blazer over a Fair Isle knit, burgundy velvet flares, cream structured leather handbag",
+          "khaki belted field jacket, brown breeches, tall tan suede boots, tweed baker-boy cap",
+          "houndstooth tweed breeks, tan tweed jacket, silk neckerchief, leather gun slip on the shoulder"
+        ],
+        "fit_and_wear": "inherited and mismatched on purpose"
+      }
+    },
+    {
+      "id": "W8_street_and_travellers",
+      "role": "the muscle, the dealers, the traveller clan: the other England",
+      "seen_in": [
+        "rdqis8pp",
+        "ovgzkodh",
+        "qaky9nwk",
+        "l7eruxja",
+        "swmrbcwb"
+      ],
+      "logic": "sportswear and statement outerwear; logo stripes, gold chains; colour louder than the toffs",
+      "prompt": {
+        "wardrobe": "oversized bright orange faux-fur coat over a black tee, heavy gold curb chain, amber-tinted square glasses",
+        "alternates": [
+          "bottle-green three-stripe track jacket zipped to the chest",
+          "royal blue shell tracksuit, white trainers; beside him an older man in a black waxed jacket and flat cap with two dogs on leads",
+          "grey marl hoodie with red felt lettering across the chest",
+          "burgundy leather 1970s blazer, striped satin shirt with a long pointed collar, khaki flared trousers, big brass belt buckle"
+        ],
+        "fit_and_wear": "loud, new, worn with total ease"
+      }
+    },
+    {
+      "id": "W9_the_humiliation_costume",
+      "role": "the aristocrat brought low: comedy by wardrobe",
+      "seen_in": [
+        "kbrhz46g"
+      ],
+      "logic": "one absurd full-body costume photographed completely straight, in the most dignified location available",
+      "prompt": {
+        "wardrobe": "full-body rooster costume made of real layered feathers, golden-ochre hackle feathers at the shoulders and iridescent black-brown feathers below, red felt comb headpiece, yellow foam clawed feet, a shotgun held at the hip",
+        "alternates": [],
+        "fit_and_wear": "theatrical, slightly dishevelled, feathers shedding"
+      }
+    }
+  ],
+  "light_recipes": [
+    {
+      "id": "L1_club_library_night",
+      "seen_in": [
+        "ke8kqbse",
+        "phdowafc",
+        "i4nn1itw",
+        "w7kpxvkb",
+        "6c4qj6ba",
+        "ecqovppl"
+      ],
+      "prompt": {
+        "lighting": "low-key interior, room exposed about one and a half stops under; one large soft key from a three-quarter side at face height with fast fall-off, no fill, a faint cool edge from a far window; the room is drawn by many small warm practicals: brass table lamps with pleated shades, picture lights, wall sconces, candles",
+        "color": "tungsten amber highlights around 2900 K, teal-green shadows, rich blacks, oxblood and walnut mid-tones",
+        "texture": "light diffusion filter bloom on lamps and highlights, gentle halation, fine grain, soft skin with sharp eyes",
+        "avoid": "flat overhead light, bright even exposure, blue moonlight wash, HDR"
+      }
+    },
+    {
+      "id": "L2_estate_overcast_day",
+      "seen_in": [
+        "0ojhtkil",
+        "vl6vq05n",
+        "gvyqny36",
+        "kbrhz46g",
+        "p5lhtjmb"
+      ],
+      "prompt": {
+        "lighting": "soft overcast English daylight, sky as one huge soft source, subject slightly backlit so the face sits a third of a stop under the sky; mist or drizzle lifts the background into a pale haze",
+        "color": "cool grey-teal sky, deep wet greens, honey limestone, clothes in brown and olive hold the warmth",
+        "texture": "damp air, wet stone and grass, slight atmospheric haze separating planes",
+        "avoid": "hard sun, blue sky, saturated postcard greens"
+      }
+    },
+    {
+      "id": "L3_underworld_neon",
+      "seen_in": [
+        "utfrobgu",
+        "yl2jyym1",
+        "swmrbcwb",
+        "dtwvgl6t",
+        "weswbuks",
+        "pbsavehw"
+      ],
+      "prompt": {
+        "lighting": "practical-driven colour: fluorescent tubes or a neon sign in shot as the motivating source, a soft neutral key on the face so skin stays natural, a coloured rim from behind in the opposite hue",
+        "color": "one dominant hue per location: acid green hangar, violet-purple LED grow room, magenta-and-green club; skin kept warm and clean inside the colour",
+        "texture": "light haze in the air so tubes glow, reflective floors, deep shadow corners",
+        "avoid": "rainbow lighting, more than two hues, colour washing the face flat"
+      }
+    },
+    {
+      "id": "L4_flame_key_closeup",
+      "seen_in": [
+        "ecqovppl",
+        "w7kpxvkb",
+        "d8kt6kf1"
+      ],
+      "prompt": {
+        "lighting": "close-up lit from below-front by a lighter flame or candle as the visible key, warm flicker on the lower face and hands, background two stops under with soft warm bokeh",
+        "color": "orange flame, amber skin, near-black surround",
+        "texture": "smoke catching the light, specular glints on a gold ring, watch and glasses frame",
+        "avoid": "front fill that kills the flame, clean studio look"
+      }
+    },
+    {
+      "id": "L5_window_silhouette",
+      "seen_in": [
+        "qtdug6pa",
+        "65tancsq",
+        "j5s8bpin"
+      ],
+      "prompt": {
+        "lighting": "dark interior with the exposure set for the bright exterior seen through open doors or tall windows; figures at the threshold read as soft silhouettes with a rim of daylight; furniture falls to deep brown shadow",
+        "color": "warm dark wood inside, cool blue-green water and hills outside",
+        "texture": "sheer highlights on polished wood and glass, no lifted shadows",
+        "avoid": "HDR balance between inside and outside"
+      }
+    },
+    {
+      "id": "L6_funeral_black",
+      "seen_in": [
+        "37vldsk6",
+        "zshxw6oi",
+        "pccymjyg"
+      ],
+      "prompt": {
+        "lighting": "flat grey rain or snow light from above, softened again by a canopy of black umbrellas; faces lit only by bounce from below and the open sky in front",
+        "color": "black on black separated by texture (fur, velvet, wool, wet silk), pale skin, one tiny colour accent such as magenta gloves or a red beret",
+        "texture": "rain beads on umbrellas, falling snow in the air, wet gravel",
+        "avoid": "crushed blacks without texture, warm grade"
+      }
+    },
+    {
+      "id": "L7_hard_sun_abroad",
+      "seen_in": [
+        "9b7bflcd",
+        "kkgsicno",
+        "mxscq7rn"
+      ],
+      "prompt": {
+        "lighting": "hard Mediterranean sun three-quarter back, bright specular water behind, faces in open shade or under a light bounce",
+        "color": "cream linen, varnished mahogany, turquoise water, green hills",
+        "texture": "sparkle on water, polished wood reflections, lens slightly flared",
+        "avoid": "grey English palette, heavy shadows"
+      }
+    }
+  ],
+  "framing_recipes": [
+    {
+      "id": "F1_throne_medium",
+      "seen_in": [
+        "phdowafc",
+        "ke8kqbse",
+        "j5s8bpin",
+        "gqngzzrn",
+        "rdqis8pp"
+      ],
+      "prompt": {
+        "camera": "2.39:1 frame, 50–65mm on full frame at T2, camera at seated chest height looking very slightly up, locked off",
+        "composition": "one figure seated deep in a large leather chair, body open and relaxed, one hand holding a glass or cigar; subject on a third or dead centre, looking just past the lens; chair back frames the head",
+        "depth": "foreground edge of a table or a second chair soft; background lamps and bookshelves dissolved into warm bokeh"
+      }
+    },
+    {
+      "id": "F2_two_plane_power",
+      "seen_in": [
+        "ke8kqbse",
+        "w7kpxvkb",
+        "6c4qj6ba"
+      ],
+      "prompt": {
+        "camera": "2.39:1, 40mm at T2.8, low angle from table height",
+        "composition": "the powerful person large and seated in the right foreground, a subordinate standing small and sharp-enough in the left background, both facing the same off-screen person; the height difference is reversed by the frame: the seated one dominates",
+        "depth": "two clear planes two to four metres apart, room detail between them"
+      }
+    },
+    {
+      "id": "F3_lineup_wide",
+      "seen_in": [
+        "o8vxs9ln",
+        "37vldsk6",
+        "np8j0esd",
+        "l7eruxja",
+        "yl2jyym1"
+      ],
+      "prompt": {
+        "camera": "2.39:1, 28–35mm at T2.8–4, camera at waist height, locked off or a very slow push-in",
+        "composition": "three to six people standing spread across the full width of the frame at two or three depths, all turned to camera, nobody overlapping, each one a separate silhouette; the leader slightly forward or the only one seated",
+        "depth": "a dark out-of-focus shoulder or head in the near foreground edge; the room's lamps and fireplace behind"
+      }
+    },
+    {
+      "id": "F4_walk_to_lens",
+      "seen_in": [
+        "p5lhtjmb",
+        "edwlkmu4",
+        "pccymjyg",
+        "vl6vq05n"
+      ],
+      "prompt": {
+        "camera": "85–135mm long lens at T2.8, camera low at knee-to-waist height, tracking back at walking pace or locked with the subjects walking into close-up",
+        "composition": "two figures side by side walking straight at the lens, full length, centred; a status object compressed behind them (country house, helicopter, cloister arcade, black SUV)",
+        "depth": "strong compression, background large and soft, ground texture visible in the foreground (gravel, wet flagstones, snow)"
+      }
+    },
+    {
+      "id": "F5_small_figure_big_house",
+      "seen_in": [
+        "0ojhtkil",
+        "kbrhz46g",
+        "zbbpmtwq"
+      ],
+      "prompt": {
+        "camera": "2.39:1, 35–50mm, camera low in the grass or near the floor",
+        "composition": "figure full length on one third, the house or the room filling the rest; lots of negative space; the place is as much the subject as the person",
+        "depth": "lake, lawn or floor leading the eye; haze or shadow separating planes"
+      }
+    },
+    {
+      "id": "F6_symmetry_centre",
+      "seen_in": [
+        "weswbuks",
+        "yl2jyym1",
+        "rdqis8pp"
+      ],
+      "prompt": {
+        "camera": "2.39:1, 32–40mm, lens exactly on the room's centre line at chest height",
+        "composition": "subject dead centre facing camera, the location symmetrical behind with a single vanishing point (rows of plants under strip lights, two walls of a hangar, a car on the axis)",
+        "depth": "background sharp enough to read the pattern, subject separated by colour rather than blur"
+      }
+    },
+    {
+      "id": "F7_dirty_over_shoulder",
+      "seen_in": [
+        "geaceehl",
+        "w7kpxvkb",
+        "asaaunha",
+        "np8j0esd"
+      ],
+      "prompt": {
+        "camera": "65–85mm at T2, eye level of the seated person",
+        "composition": "listener's shoulder, crossed legs or a row of wine glasses occupying a soft third of the frame; the speaker sharp in the remaining two thirds, props of the scene between them (hamper, decanter, tea service)",
+        "depth": "very shallow; foreground out of focus and dark"
+      }
+    },
+    {
+      "id": "F8_frame_within_frame",
+      "seen_in": [
+        "qtdug6pa",
+        "peppaer7",
+        "zofpqqsf"
+      ],
+      "prompt": {
+        "camera": "35mm, eye level, locked off, from inside the darker space",
+        "composition": "two figures facing each other in a doorway, boathouse opening or colonnade, the architecture forming a dark frame around a bright landscape",
+        "depth": "interior detail in shadow at the frame edges, landscape soft beyond"
+      }
+    },
+    {
+      "id": "F9_accent_in_foreground",
+      "seen_in": [
+        "k6cdgloa",
+        "gvyqny36"
+      ],
+      "prompt": {
+        "camera": "2.39:1, 50mm at T2.8, slightly below eye level",
+        "composition": "the lead in a saturated coat close to camera on the right third in three-quarter profile, bodyguards in black standing small behind on the left, a black SUV closing the right edge, flat horizon",
+        "depth": "three planes: accent figure, guards, skyline"
+      }
+    }
+  ],
+  "frame_studies": [
+    {
+      "still_id": "phdowafc",
+      "combo": [
+        "W1_heir_country",
+        "L1_club_library_night",
+        "F1_throne_medium"
+      ],
+      "prompt": {
+        "subject": "a man in his late thirties sitting back in an oxblood buttoned-leather wing chair, a cut-crystal tumbler held loosely over the armrest, calm level look just past the lens",
+        "wardrobe": "mustard-ochre needlecord shirt open at the neck, cuffs rolled once, grey flannel trousers, steel watch",
+        "setting": "private library at night, walnut shelves, green-shaded brass reading lamps, dark leather furniture",
+        "lighting": "one large soft key from camera left at face height with fast fall-off, no fill, room one and a half stops under, small warm lamps glowing in the background",
+        "camera": "2.39:1, 50mm, T2, chest height looking slightly up, locked off",
+        "composition": "subject left of centre, chair back framing head and shoulders, empty dark room on the right",
+        "color": "amber and oxblood against teal-brown shadows",
+        "mood": "unhurried authority",
+        "negative": "bright even lighting, modern furniture, plastic skin, text, logo"
+      }
+    },
+    {
+      "still_id": "ke8kqbse",
+      "combo": [
+        "W4_american_money",
+        "L1_club_library_night",
+        "F2_two_plane_power"
+      ],
+      "prompt": {
+        "subject": "an older man reclining in a red leather chesterfield chair, hands folded on his knee, looking up at someone off-screen right; behind him a younger assistant stands holding a glass of red wine",
+        "wardrobe": "foreground: pale blue-grey herringbone tweed suit, contrast-collar shirt, navy silk tie, thick round black spectacles, steel watch. background: green herringbone tweed three-piece suit, beard, round glasses",
+        "setting": "double-height club library, walls of leather-bound books, brass chandeliers with small shades, long reading tables",
+        "lighting": "soft key from the right on the seated man, cooler top-light on the books, warm practicals throughout, background one stop under",
+        "camera": "2:1, 40mm, T2.8, low angle from table height",
+        "composition": "seated man large in the right foreground, assistant small in the left background, table edge soft at the bottom of frame",
+        "color": "ice-blue suit against oxblood leather and brown books",
+        "mood": "a polite threat",
+        "negative": "eye-level flat angle, wide-angle distortion, daylight"
+      }
+    },
+    {
+      "still_id": "yl2jyym1",
+      "combo": [
+        "W2_boss_woman",
+        "L3_underworld_neon",
+        "F6_symmetry_centre"
+      ],
+      "prompt": {
+        "subject": "a woman and a man standing side by side facing the camera, still, hands clasped low, like two people waiting for a verdict",
+        "wardrobe": "her: oxblood crushed-velvet trouser suit with cape sleeves and a velvet belt, dark fringe, red lip. him: black bomber jacket over a black shirt, black trousers",
+        "setting": "large corrugated-steel hangar, concrete floor, a lime-green supercar parked on the centre line between and behind them",
+        "lighting": "rows of bare fluorescent tubes overhead in shot, soft neutral front key, green-yellow ambient spill in the shadows",
+        "camera": "3:2 or 2.39:1, 35mm, T4, waist height, locked off on the hangar's centre line",
+        "composition": "symmetrical two-shot, car between them as the third character, roof trusses converging to a central vanishing point",
+        "color": "oxblood and black figures against acid green and grey",
+        "mood": "deadpan menace",
+        "negative": "dynamic poses, dutch angle, lens flare, motion blur"
+      }
+    },
+    {
+      "still_id": "k6cdgloa",
+      "combo": [
+        "W2_boss_woman",
+        "L2_estate_overcast_day",
+        "F9_accent_in_foreground"
+      ],
+      "prompt": {
+        "subject": "a woman in sunglasses walking past camera in three-quarter profile, two large men in black standing guard behind her beside a black SUV",
+        "wardrobe": "magenta wool wrap coat with a tie belt, burgundy roll-neck, black cat-eye sunglasses, dark fringe",
+        "setting": "empty riverside wasteland, tower blocks and a pale skyline on a flat horizon",
+        "lighting": "cool hazy daylight, sun low behind left giving a thin rim, faces in soft open shade",
+        "camera": "2.39:1, 50mm, T2.8, slightly below eye level",
+        "composition": "magenta figure on the right third close to lens, guards small on the left, SUV closing the right edge",
+        "color": "single magenta accent on grey, black and pale blue",
+        "mood": "business before breakfast",
+        "negative": "second bright colour, warm grade, crowd"
+      }
+    },
+    {
+      "still_id": "o8vxs9ln",
+      "combo": [
+        "W2_boss_woman",
+        "L1_club_library_night",
+        "F3_lineup_wide"
+      ],
+      "prompt": {
+        "subject": "five people in a drawing room during a tense meeting: two heavies standing at the back left, a woman perched on the arm of a sofa in the centre, a man in black standing right with hands in pockets, all looking at someone seated in the near foreground whose dark head is out of focus",
+        "wardrobe": "woman in an oxblood velvet suit; men in black knitwear, black leather and dark overcoats",
+        "setting": "country-house drawing room with dark teal damask wallpaper, gilt wall sconces with small silk shades, striped silk sofas, a lit marble fireplace, a vase of orange flowers, gilt-framed oil paintings",
+        "lighting": "firelight and sconces as practicals, soft cool daylight from an unseen window on the left, overall one stop under",
+        "camera": "2.39:1, 32mm, T2.8, waist height, locked off",
+        "composition": "figures spread edge to edge at three depths with gaps between them, foreground head as a dark shape bottom right",
+        "color": "teal walls, gold light, one oxblood figure in the middle",
+        "mood": "family court",
+        "negative": "people overlapping, everyone on one plane, bright exposure"
+      }
+    },
+    {
+      "still_id": "p5lhtjmb",
+      "combo": [
+        "W1_heir_country",
+        "L2_estate_overcast_day",
+        "F4_walk_to_lens"
+      ],
+      "prompt": {
+        "subject": "two men walking straight toward camera across a gravel drive, one carrying two aluminium hard-shell cases, a dark helicopter hovering low behind them",
+        "wardrobe": "left: dark olive field jacket, grey trousers, brown boots. right: long brown wool overcoat over a tweed three-piece suit and tie",
+        "setting": "parkland in front of a country estate, iron park gate, post-and-chain fence, flat lawn to a tree line",
+        "lighting": "bright overcast, soft shadows under the figures, sky pale blue-grey with broken cloud",
+        "camera": "3:2, 100mm, T2.8, camera at knee height, tracking back slowly",
+        "composition": "both full length on the centre line, helicopter upper left balancing them, gravel filling the lower third",
+        "color": "olive, brown and grey against soft green and pale sky",
+        "mood": "the deal is done",
+        "negative": "wide-angle distortion, hard sun, dust storm"
+      }
+    },
+    {
+      "still_id": "pccymjyg",
+      "combo": [
+        "W2_boss_woman",
+        "L6_funeral_black",
+        "F4_walk_to_lens"
+      ],
+      "prompt": {
+        "subject": "a man holding a black umbrella over a woman as they walk toward camera through falling snow, talking, not looking at the lens",
+        "wardrobe": "him: grey morning coat, waistcoat, striped trousers, tie. her: pink-and-red tartan A-line coat, white mini skirt, burgundy beret, red patent ankle boots",
+        "setting": "snow-dusted gravel drive lined with bare trees, a black SUV parked on the right edge, a white gatepost on the left",
+        "lighting": "flat white winter light, snow as natural fill from below, no visible sun",
+        "camera": "3:2, 135mm, T2.8, waist height, locked off",
+        "composition": "couple centre-left full length, SUV grille large and soft on the right, snowflakes blurred through every plane",
+        "color": "near-monochrome grey and white with one red-pink figure",
+        "mood": "a pleasant walk before something unpleasant",
+        "negative": "blue tint, heavy blizzard hiding the figures, second colour accent"
+      }
+    },
+    {
+      "still_id": "37vldsk6",
+      "combo": [
+        "W6_dowager_country",
+        "L6_funeral_black",
+        "F3_lineup_wide"
+      ],
+      "prompt": {
+        "subject": "a family of five standing in a row at a graveside in the rain, each holding or sharing a black umbrella, looking down and ahead",
+        "wardrobe": "all in black with different textures: wool coat with a wide fur collar and magenta leather gloves, three-piece mourning suit and black tie, velvet-collared coat with a small veiled hat, fur coat, morning coat with a top hat held at the waist",
+        "setting": "churchyard, dark yew hedge behind, a crowd of mourners' umbrellas forming a black ceiling over the frame",
+        "lighting": "grey rain light filtered through umbrellas, soft bounce from below, faces half a stop under",
+        "camera": "3:2, 50mm, T4, chest height, frontal, locked off",
+        "composition": "five figures shoulder to shoulder filling the width, umbrellas cropping the top of frame, white order-of-service papers as small bright points",
+        "color": "black on black, pale skin, one magenta accent",
+        "mood": "grief with an eye on the will",
+        "negative": "crushed textureless black, sunlight, smiling"
+      }
+    },
+    {
+      "still_id": "w7kpxvkb",
+      "combo": [
+        "W1_heir_country",
+        "L4_flame_key_closeup",
+        "F7_dirty_over_shoulder"
+      ],
+      "prompt": {
+        "subject": "a man in a dinner jacket seated at a long formal table, turned to listen to someone on his right, while a butler leans in behind him pouring red wine",
+        "wardrobe": "ivory dinner jacket, black bow tie, white dress shirt; butler in a black tailcoat and white cuff",
+        "setting": "panelled dining room, candelabra, crystal glasses, red roses and silver on a white cloth",
+        "lighting": "candles on the table as the visible key from below-front, warm sconces behind, everything else falling into brown shadow",
+        "camera": "3:2, 75mm, T2, eye level of the seated guests",
+        "composition": "a row of wine glasses and a dark shoulder soft in the foreground, the ivory jacket the brightest shape in the centre",
+        "color": "amber, ivory and deep red",
+        "mood": "a dinner where nobody eats",
+        "negative": "overhead lighting, cool tones, empty table"
+      }
+    },
+    {
+      "still_id": "weswbuks",
+      "combo": [
+        "W2_boss_woman",
+        "L3_underworld_neon",
+        "F6_symmetry_centre"
+      ],
+      "prompt": {
+        "subject": "a woman standing dead centre on a phone call, one arm folded across her waist, eyes off to the side",
+        "wardrobe": "camel double-breasted blazer with gold buttons, dark fringe, red lip",
+        "setting": "underground cannabis grow room, long benches of tall plants on both sides, rows of LED strip lights on the ceiling converging to the far wall",
+        "lighting": "violet-purple grow lights as the whole environment, a soft warm-neutral key on her face so skin stays natural",
+        "camera": "2.39:1, 35mm, T2.8, chest height on the centre aisle",
+        "composition": "one-point perspective, subject on the axis, plants as symmetrical walls",
+        "color": "camel figure inside a purple world",
+        "mood": "an office like any other",
+        "negative": "green grade, purple skin, handheld tilt"
+      }
+    },
+    {
+      "still_id": "rdqis8pp",
+      "combo": [
+        "W8_street_and_travellers",
+        "L1_club_library_night",
+        "F6_symmetry_centre"
+      ],
+      "prompt": {
+        "subject": "a heavy-set bearded man seated facing the camera, hands open mid-explanation",
+        "wardrobe": "oversized bright orange faux-fur coat, black tee, thick gold chain, amber-tinted square glasses",
+        "setting": "dark panelled back room, one table lamp with a red pleated shade, a framed mirror behind",
+        "lighting": "soft frontal key from slightly above, room two stops under, lamp glowing at frame left",
+        "camera": "2.39:1, 50mm, T2.8, eye level, locked off",
+        "composition": "subject centred, coat filling the lower half of the frame like a pedestal",
+        "color": "one orange mass on brown-black",
+        "mood": "a sales pitch",
+        "negative": "busy background, second bright colour"
+      }
+    },
+    {
+      "still_id": "kbrhz46g",
+      "combo": [
+        "W9_the_humiliation_costume",
+        "L2_estate_overcast_day",
+        "F5_small_figure_big_house"
+      ],
+      "prompt": {
+        "subject": "a man in a full feathered rooster costume standing bow-legged on a lawn, shouting, a shotgun at his hip",
+        "wardrobe": "golden hackle feathers at the shoulders, black-brown feathers below, red comb headpiece, yellow foam claw feet",
+        "setting": "striped lawn in front of a honey-stone Georgian country house with sash windows and a church tower behind",
+        "lighting": "flat grey overcast, no shadows",
+        "camera": "3:2, 40mm, T4, low at knee height, locked off",
+        "composition": "figure full length in the centre, house filling the frame behind him, lawn as the lower third",
+        "color": "muted stone and green, feathers as the only rich texture",
+        "mood": "tragedy played as farce, shot with a straight face",
+        "negative": "cartoon style, mascot costume, wide-angle comedy distortion"
+      }
+    },
+    {
+      "still_id": "edwlkmu4",
+      "combo": [
+        "W4_american_money",
+        "L2_estate_overcast_day",
+        "F4_walk_to_lens"
+      ],
+      "prompt": {
+        "subject": "two men walking side by side toward camera down a stone cloister, mid-conversation, one with a hand in his pocket, the other carrying a bowler hat and a cane",
+        "wardrobe": "left: camel tweed jacket, burgundy waistcoat, white shirt and tie, brown corduroy trousers, tan brogues. right: black chesterfield overcoat, dark three-piece suit, round black spectacles",
+        "setting": "Gothic college or cathedral cloister, carved stone arches, stained glass at the far end",
+        "lighting": "soft daylight from the open arcade on the right, cool stone bounce, faces evenly lit",
+        "camera": "3:2, 135mm, T2.8, low at waist height, locked off",
+        "composition": "figures centred full length, a dark out-of-focus pillar on the left edge, arches stacked behind them by compression",
+        "color": "camel and burgundy beside black, pale stone",
+        "mood": "an offer made politely",
+        "negative": "handheld, close-up, hard sun"
+      }
+    },
+    {
+      "still_id": "qtdug6pa",
+      "combo": [
+        "W1_heir_country",
+        "L5_window_silhouette",
+        "F8_frame_within_frame"
+      ],
+      "prompt": {
+        "subject": "a man leaning on a balcony door frame and a woman standing opposite him, talking quietly, both turned toward the view",
+        "wardrobe": "him: brown linen suit, open collar. her: long cream linen robe-coat, dark hair down",
+        "setting": "dark antique-furnished villa room opening onto a wrought-iron balcony above a lake with mountains in haze",
+        "lighting": "exposure held for the bright lake; the couple are soft silhouettes with daylight on their edges; furniture in deep shadow",
+        "camera": "3:2, 35mm, T4, eye level, locked off from deep inside the room",
+        "composition": "open doors as a tall bright rectangle in the left-centre, figures on either side of it, dark chest of drawers and paintings filling the right half",
+        "color": "walnut brown interior, blue-green lake",
+        "mood": "a truce",
+        "negative": "lifted shadows, HDR, lens flare"
+      }
+    },
+    {
+      "still_id": "ecqovppl",
+      "combo": [
+        "W8_street_and_travellers",
+        "L4_flame_key_closeup",
+        "F1_throne_medium"
+      ],
+      "prompt": {
+        "subject": "a man lighting a thick cigar with a gold lighter, both hands cupped around the flame, eyes down",
+        "wardrobe": "dark suit, white shirt, white pocket square, thick black-rim glasses, gold signet ring, beaded bracelet",
+        "setting": "dim members' club, other guests as dark soft shapes behind",
+        "lighting": "lighter flame as the visible key on mouth, hands and lenses; faint cool top-light on the hair; background two stops under",
+        "camera": "3:2, 85mm, T2, slightly above eye level",
+        "composition": "tight close-up, hands and cigar in the centre, face tilted down into the light",
+        "color": "orange flame, gold metal, near-black surround",
+        "mood": "taking his time",
+        "negative": "bright room, visible fill light, smoke hiding the face"
+      }
+    }
+  ]
+}

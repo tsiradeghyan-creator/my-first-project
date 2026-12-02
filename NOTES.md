@@ -1,5 +1,19 @@
 # Handoff log
 
+## 2026-12-02 — Cloud (The Gentlemen series: style lens + JSON prompt kit)
+**Did:**
+- Tigran sent the Netflix poster and asked for stills research, JSON prompts for costume, light and shot staging, and to learn the taste.
+- **Style card** `film-crew/styles/the-gentlemen-2024.md` (researched-unreviewed): costume logic per character, light and grade, production design, sources. Built from search excerpts, because the article hosts are not on the network list.
+- **Frame study**: viewed 50 official stills (seasons 1-2) from moviestillsdb.com and wrote `film-crew/styles/the-gentlemen-2024.frames.json`: 10 taste rules, palette, 9 wardrobe archetypes, 7 light recipes, 9 framing recipes, 15 combined frame-study prompts. No names in prompts; stills are not stored in the repo.
+- Added the row to `styles/README.md`.
+- **New cloud environment `my-first-project`** (personal): the Default hosts plus `www.moviestillsdb.com`. This session moved onto it; the Default is unchanged.
+
+**Left:**
+- Tigran reviews the card and the kit; then set the status to approved.
+- Spot-check the card's sources [1], [3], [11], [19] with full-page reads (needs those hosts allowed).
+- Test generation: one frame study through film-crew single-shot and banana-pro or seedance, when Tigran wants to spend credits.
+- 42 more stills on the site were not viewed (the gallery loads 50 at a time).
+
 ## 2026-11-26 — Cloud (BAB Production final form + Arshak series draft)
 **Did:**
 - **BAB board, final (Tigran's picks).**

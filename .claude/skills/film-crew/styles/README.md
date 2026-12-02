@@ -25,5 +25,6 @@ card, then set its status to `researched-unreviewed`; mark it `approved` only wh
 | `scorsese.md` | kinetic, confessional, music-driven | crime, ambition, downfall, biopic | fast with long oners |
 | `leone.md` | faces vs landscapes, ritual standoffs | western, duels, mythic confrontation | long build → fast |
 | `the-king-2019.md` | sombre, overcast, still king, mud crush | historical war epic, medieval/ancient battle, royal power (researched-unreviewed 2026-11-03) | slow court / fragmented melee (not measured) |
+| `the-gentlemen-2024.md` + `.frames.json` | dressed-up crime in dark, rich country-house rooms; tweed, velvet, one loud colour | crime comedy, class satire, luxury/fashion, character portraits, pitch key art (researched-unreviewed 2026-12-02; JSON kit of wardrobe, light and framing blocks from 50 stills) | not measured |
 
 New lens → research it (see SKILL.md › Style lens), save with its status, add a row here.
