@@ -9,14 +9,20 @@ reel transcripts, a shot-by-shot breakdown with measured cuts). Two new film-cre
 - `references/narrated-reel-rules.md`: one line of narration = one shot, the line written for the shot, fifteen
   documentary and advertising rules, measured pacing of four reels (0.78 to 3.22 s average shot), who reads what.
 - `references/audience-grab-rules.md`: 27 feature-film rules for staging, shot design, light and cut, with a
-  five-question check for the first five seconds.
+  five-question check for the first five seconds, and §6 "techniques of named masters" (Spielberg, Kurosawa,
+  Fincher, Bong, Leone, Coens, Miller, Scott, Pixar, Villeneuve, Deakins, Willis, Lubezki, Storaro, Kubrick,
+  Kaminski, Murch, Schoonmaker, Sixel and others), each line marked source-checked / video exists / knowledge,
+  with the source list in §7. One correction came out of the check: "Hitchcock storyboarded every shot" is a
+  legend.
 How the sources were reached: Instagram is closed to this environment, so stories and highlights came through
 Apify (`goat255/instagram-stories-highlights-scraper`, `khadinakbar/instagram-highlights-scraper`), audio through
 `tidydata/audio-video-transcription` and `steadyfetch/instagram-reel-transcript-scraper`, shot structure through
 `apimy/video-breakdown-ai` (its `outputLanguage` wants "English", not "en").
 
 **Left:**
-- Tigran has not read the two files. The audience-grab file is written from knowledge, with no fresh source check.
+- Tigran has not read the two files. In the audience-grab file §1-5 are from knowledge; §6 is source-checked
+  except the lines marked [V] and [K] (three Every Frame a Painting videos were not read; Eisenstein, Tarkovsky
+  and Kurosawa's cutting were not checked; The Revenant's focal lengths were not confirmed).
 - Shot descriptions of the reels are machine-made; nobody watched the frames. The fifth reel was not delivered.
 - Research told to Tigran in chat but not saved to any skill: grey-box previz (Blender / three.js) as a Seedance
   camera reference, the clay-bust creature method, 480p draft then upscale, other video models beside Seedance.
