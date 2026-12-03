@@ -284,5 +284,10 @@ advertising rules, measured pacing and who reads what.
 part of `references/audience-grab-rules.md` (staging, shot design, light, cut) and the five-question check at its
 end before the prompts are written.
 
+**Named masters' techniques** (about 200, source-marked): `references/masters/README.md` is the index. Director
+reads `masters/staging.md`, Director and DP `masters/storyboard.md`, DP `masters/light.md` (each entry carries a
+prompt line), Editor and Sound `masters/editing.md`. Take one or two techniques per scene and name them in the
+plan; lines marked [V] or [K] are leads, not rules.
+
 The generation plan keeps **editing tasks** (speed ramps, glitches, text, cross-world wipes) as a separate list
 from generation tasks. Say "expected", never "tested", unless a generation was actually run.

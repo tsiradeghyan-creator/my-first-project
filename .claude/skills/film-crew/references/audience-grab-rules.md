@@ -161,6 +161,10 @@ style cards in `styles/` instead.
 - **Tarkovsky [K].** Rhythm comes from time passing inside the shot, not from how often you cut. A long shot holds
   if something in it changes slowly.
 
+Two notes from the deeper pass of the same day: Murch says his percentages are partly a joke (the order is what
+matters), and a cut-off excerpt suggests Miller later criticised the Fury Road boards (not verified). About 200
+more techniques, by department, are in `masters/` next to this file.
+
 ### Five to take first for AI work
 
 1. Pixar colour script before the first generation.

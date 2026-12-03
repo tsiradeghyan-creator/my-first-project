@@ -14,6 +14,10 @@ reel transcripts, a shot-by-shot breakdown with measured cuts). Two new film-cre
   Kaminski, Murch, Schoonmaker, Sixel and others), each line marked source-checked / video exists / knowledge,
   with the source list in §7. One correction came out of the check: "Hitchcock storyboarded every shot" is a
   legend.
+- `references/masters/` (new folder, index in its README): staging 32, storyboard and shot design 39, light 62
+  (each with a prompt line), editing 66. Written by four helper research passes on Tigran's request to go deeper
+  (academy and guild sites, books, archives, YouTube interviews). Every line carries a status mark; each file ends
+  with corrections, sources read and not reached. `film-crew/SKILL.md` points to it.
 How the sources were reached: Instagram is closed to this environment, so stories and highlights came through
 Apify (`goat255/instagram-stories-highlights-scraper`, `khadinakbar/instagram-highlights-scraper`), audio through
 `tidydata/audio-video-transcription` and `steadyfetch/instagram-reel-transcript-scraper`, shot structure through
@@ -23,6 +27,11 @@ Apify (`goat255/instagram-stories-highlights-scraper`, `khadinakbar/instagram-hi
 - Tigran has not read the two files. In the audience-grab file §1-5 are from knowledge; §6 is source-checked
   except the lines marked [V] and [K] (three Every Frame a Painting videos were not read; Eisenstein, Tarkovsky
   and Kurosawa's cutting were not checked; The Revenant's focal lengths were not confirmed).
+- `references/masters/`: I read the four reports and sampled the files, not every line. The daily Firecrawl
+  allowance ran out, so many books and people were not reached (lists at the end of each file; Tarkovsky, Bresson,
+  Kubrick, Nolan, Villeneuve, Park Chan-wook, Reisz, Vertov, Dede Allen among them), and Academy, AFI, BFI, ACE,
+  CineMontage and the DGA archive were mostly not opened directly. Open check: whether Miller later criticised the
+  Fury Road boards. Perplexity failed on every call.
 - Shot descriptions of the reels are machine-made; nobody watched the frames. The fifth reel was not delivered.
 - Research told to Tigran in chat but not saved to any skill: grey-box previz (Blender / three.js) as a Seedance
   camera reference, the clay-bust creature method, 480p draft then upscale, other video models beside Seedance.
