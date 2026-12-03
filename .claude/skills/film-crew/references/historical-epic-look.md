@@ -137,4 +137,5 @@ sheets).
   what the stills imply.
 - The Odyssey is represented by 26 early stills; treat its row as provisional.
 - Three downloaded films were not viewed (listed at the top).
+- Lens, stock and light facts were looked up later (2026-12-03): see `historical-staging-toolkit.md`.
 - No images are stored in the repo. Source pages: `https://www.moviestillsdb.com/movies/<slug>-i<imdb number>`.
