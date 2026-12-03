@@ -270,5 +270,14 @@ one of its seven looks instead of "epic cinematic".
 **Named techniques** (bullet time, whip pan, match cut, light leak, double exposure and about 130 more): look the
 word up in `references/eyecandy-technique-lexicon.md` for what the clips show and a ready prompt line.
 
+**Narrated or music-driven reels** (a voiceover or a track carries the story, nobody speaks on screen: brand
+legends, fairy-tale retellings, explainers, narrated ads): read `references/narrated-reel-rules.md` first. One
+line of narration is one shot, the line is written for the shot, and the file gives fifteen documentary and
+advertising rules, measured pacing and who reads what.
+
+**The opening of anything** (first five seconds of a film, scene, trailer, ad or reel): each department checks its
+part of `references/audience-grab-rules.md` (staging, shot design, light, cut) and the five-question check at its
+end before the prompts are written.
+
 The generation plan keeps **editing tasks** (speed ramps, glitches, text, cross-world wipes) as a separate list
 from generation tasks. Say "expected", never "tested", unless a generation was actually run.

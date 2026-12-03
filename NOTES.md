@@ -1,5 +1,28 @@
 # Handoff log
 
+## 2026-12-03 — Cloud (film-crew: narrated-reel rules and audience-grab rules)
+
+**Did:** Tigran asked how the strongest AI films are made, then narrowed to one creator (Instagram @ilyafiltih)
+and to storytelling rules for our own projects. Read his story, highlight and four reels through Apify (story and
+reel transcripts, a shot-by-shot breakdown with measured cuts). Two new film-crew references, both pointed to from
+`film-crew/SKILL.md`:
+- `references/narrated-reel-rules.md`: one line of narration = one shot, the line written for the shot, fifteen
+  documentary and advertising rules, measured pacing of four reels (0.78 to 3.22 s average shot), who reads what.
+- `references/audience-grab-rules.md`: 27 feature-film rules for staging, shot design, light and cut, with a
+  five-question check for the first five seconds.
+How the sources were reached: Instagram is closed to this environment, so stories and highlights came through
+Apify (`goat255/instagram-stories-highlights-scraper`, `khadinakbar/instagram-highlights-scraper`), audio through
+`tidydata/audio-video-transcription` and `steadyfetch/instagram-reel-transcript-scraper`, shot structure through
+`apimy/video-breakdown-ai` (its `outputLanguage` wants "English", not "en").
+
+**Left:**
+- Tigran has not read the two files. The audience-grab file is written from knowledge, with no fresh source check.
+- Shot descriptions of the reels are machine-made; nobody watched the frames. The fifth reel was not delivered.
+- Research told to Tigran in chat but not saved to any skill: grey-box previz (Blender / three.js) as a Seedance
+  camera reference, the clay-bust creature method, 480p draft then upscale, other video models beside Seedance.
+- Unread: two video transcripts (Lume Media, julaprod), his other eleven stories, Threads.
+- An empty flow "Story transcript" and one uploaded asset were left in Tigran's ElevenLabs workspace.
+
 ## 2026-12-02 — Cloud (film-crew: reference frame breakdown added)
 
 **Did:** Tigran asked whether the studied stills were analysed frame by frame as JSON (they were not; they were
