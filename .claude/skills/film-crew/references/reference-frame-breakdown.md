@@ -37,7 +37,9 @@ Fill every field from what is visible. No film title, director or actor names in
     "sky_or_ceiling": "share of frame, empty or busy",
     "foreground": "what fills the lower part, how dark",
     "depth_planes": ["near to far, one item per plane"],
-    "balance": "what weighs against what; the diagonals"
+    "balance": "what weighs against what; the diagonals",
+    "negative_space": "where the empty part of the frame is and what job it does",
+    "leading_lines": "which lines lead the eye, and to what"
   },
   "light": {
     "source": "what it is and where (in or out of frame, clock position, height)",

@@ -23,6 +23,23 @@ Apify (`goat255/instagram-stories-highlights-scraper`, `khadinakbar/instagram-hi
 - Unread: two video transcripts (Lume Media, julaprod), his other eleven stories, Threads.
 - An empty flow "Story transcript" and one uploaded asset were left in Tigran's ElevenLabs workspace.
 
+## 2026-12-03 — Cloud (staging and toolkit of historical films)
+
+**Did:** Tigran sent a reel (Vadim Panasiuk: take frame composition from strong directors via ShotDeck) and asked
+to study staging, tools, light and parameters of historical films by strong directors and cinematographers.
+ShotDeck is closed behind a login, so it was not used; `film-grab.com` was added to the environment's allowed
+hosts instead. 71 frames from 17 films were broken down one by one (three readers), and craft facts for 20 films
+were collected from cinematographers' interviews (two researchers). New in `.claude/skills/film-crew/references/`:
+`historical-staging-toolkit.md`, `historical-staging-frame-bank.md`, `historical-toolkit-sources.md`. Added
+`negative_space` and `leading_lines` to the JSON in `reference-frame-breakdown.md`; pointers in `film-crew/SKILL.md`
+and `historical-epic-look.md`; Pass 4 in `memory/taste-study-2026-12.md`.
+
+**Left:** Tigran has not reviewed the toolkit. If he opens a ShotDeck account, he picks frames into a deck and
+drops it in Drive (or sends screenshots with the tags); compare ShotDeck's tags with our estimates. No frames for
+Barry Lyndon, Lawrence of Arabia, The New World, Valhalla Rising, Marketa Lazarová, The Last of the Mohicans (old
+page format on film-grab); Seven Samurai has 3. Weakly sourced: Braveheart, Kingdom of Heaven, Hero, Apocalypto,
+Andrei Rublev. Nothing tested in generation.
+
 ## 2026-12-02 — Cloud (film-crew: reference frame breakdown added)
 
 **Did:** Tigran asked whether the studied stills were analysed frame by frame as JSON (they were not; they were

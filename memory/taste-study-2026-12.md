@@ -271,3 +271,13 @@ The camera-move findings are written into `.claude/skills/film-crew/references/c
 - Eyecandy clips were read from three frames each by two helper passes; entries describe what those frames show.
 - Slide 7 of the Instagram post was only partly readable; slides 1 and 9 carry no prompt text.
 - No images are stored in the repo.
+
+## Pass 4 — staging and toolkit of historical films (2026-12-03)
+
+ShotDeck is behind a login and was not used. Instead: 71 frames from 17 films (film-grab.com, 1280 px) broken down
+one by one into JSON, plus sourced craft facts for 20 films from cinematographers' interviews. Result in
+`.claude/skills/film-crew/references/`: `historical-staging-toolkit.md` (15 staging tools, 12 light tools, two
+lens schools, recipes), `historical-staging-frame-bank.md` (prompt line per frame), `historical-toolkit-sources.md`.
+Strongest findings: the crowd is one geometric shape and the hero is its exception; rank by height; an empty strip
+of ground carries the drama; back light with air is the outdoor default; interiors run on one motivated source
+helped from off camera; two opposite lens schools (Kurosawa far at 75mm and up, Lubezki near at 14mm).

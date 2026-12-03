@@ -267,6 +267,11 @@ splits what is kept (craft) from what is replaced (subject, place, story).
 Arthur / The Odyssey"): Director, Designer, Costume and DP read `references/historical-epic-look.md` first and name
 one of its seven looks instead of "epic cinematic".
 
+After the look is chosen, Director, DP and Camera Operator read `references/historical-staging-toolkit.md`: fifteen
+staging tools, twelve light tools, the two lens schools (far and long / near and wide), and a recipe table by scene
+type. Ready prompt lines for 71 real frames are in `references/historical-staging-frame-bank.md`; the sourced
+equipment facts are in `references/historical-toolkit-sources.md`.
+
 **Named techniques** (bullet time, whip pan, match cut, light leak, double exposure and about 130 more): look the
 word up in `references/eyecandy-technique-lexicon.md` for what the clips show and a ready prompt line.
 
