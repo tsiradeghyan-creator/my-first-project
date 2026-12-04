@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-04 — Cloud (YouTube kids' style research)
+- Measured 119 top YouTube kids' videos (8 searches, sorted by views) for which cartoon styles reach millions. Saved in memory/youtube-kids-styles-2026-12.md.
+- Main points: songs beat stories about 10x; bright soft 3D leads; faithful painted picture-book also reaches 300 M; tales do best at 6-12 min; Armenian ceiling about 13 M; nothing dark.
+- Left: Tigran picks the Ulik style (bright gouache picture-book or soft 3D), then the shot plan and prompts.
+
 ## 2026-12-04 — Cloud (legend formula from a 6.5 M-play reel; Ulik plan)
 
 **Did:** Tigran forwarded the reply and 47 portfolio links from Ilya Filtikh's course. Read their metadata with
