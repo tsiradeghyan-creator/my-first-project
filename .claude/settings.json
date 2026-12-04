@@ -9,5 +9,27 @@
   },
   "enabledPlugins": {
     "cli-anything@cli-anything": true
+  },
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "mcp__Firecrawl__firecrawl_search",
+      "mcp__Firecrawl__firecrawl_scrape",
+      "mcp__Firecrawl__firecrawl_find_tools",
+      "mcp__Firecrawl__alexandria_library_search",
+      "mcp__Firecrawl__alexandria_library_read",
+      "mcp__Firecrawl__firecrawl_search_feedback",
+      "mcp__Firecrawl__firecrawl_feedback",
+      "mcp__firecrawl-mcp__firecrawl_search",
+      "mcp__firecrawl-mcp__firecrawl_scrape",
+      "mcp__firecrawl-mcp__alexandria_library_search",
+      "mcp__firecrawl-mcp__alexandria_library_read",
+      "mcp__perplexity__perplexity_search",
+      "mcp__perplexity__perplexity_ask",
+      "mcp__perplexity__perplexity_context",
+      "mcp__perplexity__perplexity_reason",
+      "mcp__perplexity__perplexity_research"
+    ]
   }
 }
