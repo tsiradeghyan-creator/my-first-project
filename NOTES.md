@@ -1,5 +1,16 @@
 # Handoff log
 
+## 2026-12-04 — Cloud (legend formula from a 6.5 M-play reel; Ulik plan)
+
+**Did:** Tigran forwarded the reply and 47 portfolio links from Ilya Filtikh's course. Read their metadata with
+Apify: no children's or animated work among them; the top results are narrated brand legends in series. Broke down
+the strongest one (fashion-symbol series, ep. 2, 107 s, about 6.5 M plays) and ep. 3 for comparison; the
+measured formula is now §4a of `film-crew/references/narrated-reel-rules.md`. Gave Tigran a film-crew plan for
+Tumanyan's «Ուլիկը» (inside the house with the kid, the song always behind the door, three versions of one frame).
+
+**Left:** Tigran's four decisions on Ulik (style, voices, the mother's bell, the last line); then the full shot
+plan line by line and prompts.
+
 ## 2026-12-04 — Cloud (sound design research, partly verified)
 
 **Did:** Tigran asked for the techniques, tools and rules of the best sound designers in film, advertising and

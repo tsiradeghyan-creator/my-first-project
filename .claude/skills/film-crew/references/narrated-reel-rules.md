@@ -72,6 +72,7 @@ Start with 1, 6, 11 and 12: they are script decisions and cost nothing. Rules 2,
 | Satirical fairy-tale retelling (2D cartoon) | 72 s | 43 | 1.56 s | mostly static frames | voice, no music |
 | Warm nostalgic story (vintage film look) | 84 s | 32 | 2.62 s | slow moves | voice + orchestra |
 | Brand scandal story (one illustration style) | 119 s | 32 | 3.22 s | about 27 of 32 shots static | voice + word-by-word subtitles |
+| Brand-symbol legend, series ep. 2 (dark painted 2D), 6.5 M plays | 107 s | about 24 | about 4.5 s | static paintings, slow parallax, dissolves only | male voice + strings and piano + small object sounds + phrase captions |
 
 What to take from it:
 - pick the average shot length from the tone before writing: under 1 s for music, 1.5 s for comedy, 2.5-3 s for a
@@ -81,6 +82,33 @@ What to take from it:
 - the last shot ran 16 s in the longest reel. Hold the ending;
 - one visual style per series, fixed in the first shot and never changed;
 - break the rhythm at the key moment: after a run of short shots, one long one.
+
+---
+
+## 4a. The legend formula, measured on the strongest example
+
+Measured 2026-12-04 on a student reel of the same school (fashion-symbol series "Символы", episode 2, 107 s,
+about 6.5 million plays) and checked against episode 3 of the same series (101 s). Narration text and its timing
+come from a speech transcript (measured). Shot counts and descriptions come from a vision model (approximate);
+its cut detector found no hard cuts in either reel, so the shots are joined by dissolves (not checked by eye).
+
+1. **The hook is a secret about a known thing.** "A poisonous flower was sewn into the hem of every dress. By
+   hand. And the woman was never told." Episode 3: "Not a logo hangs on the bags, but a votive heart." First
+   sentence under 4 s, no greeting, no name of the creator.
+2. **Series title in the first shot:** series name, subject, episode number, small and handwritten.
+3. **Slow pace:** about 4.5 s a shot, about 2.2 words a second (236 words in 107 s, 33 sentences).
+4. **Short sentences as accents:** five of 33 sentences are one to three words ("By hand." "He opened it."
+   "Lily of the valley." "52 years."). Each gets its own shot or a held beat.
+5. **One hero object** in about half the shots (the flower, the heart). People are shown by hands, backs and
+   rooms; faces are rare.
+6. **One painted style for the whole series,** almost every shot static with slight parallax and one living
+   element (candle, dust, curtain).
+7. **Structure:** secret, then the person and his belief, then a chain of dates and objects, then a twist (the
+   flower gives no scent, it had to be rebuilt from chemistry), then his death, then the object outlives him.
+8. **The last line is an aphorism that closes the loop,** over a return to the opening object: "The talisman
+   outlived the one who believed in it."
+9. **Sound:** one deep narrator, quiet strings and piano, two or three object sounds (needle, wind). Captions run
+   phrase by phrase at the bottom.
 
 ---
 
