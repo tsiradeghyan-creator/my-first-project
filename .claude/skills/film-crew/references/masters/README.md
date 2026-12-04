@@ -19,7 +19,7 @@ borrow, never a film to copy. For a whole piece in one director's manner, use th
 |---|---|---|---|---|
 | `sound-film.md` | Sound, Director | 66 | 22 [S] + 7 mixed | 37 |
 | `sound-ads.md` | Sound, Editor (ads, trailers, social) | 54 | 10 [S] + 2 [S2] + 5 mixed | 36 |
-| `sound-animation.md` | Sound (animation, children's series) | 52 | 29 re-read [S] + 14 [S1] | 7 |
+| `sound-animation.md` | Sound (animation, children's series) | 69 | 29 re-read [S] + 14 [S1] + 17 added later, read by one researcher only | 9 |
 
 Each file opens with "Top rules, verified": start there. The check was cut short twice by the page reader's daily
 allowance, so a second independent source was searched for none of the rules; "confirmed by N" counts only pages

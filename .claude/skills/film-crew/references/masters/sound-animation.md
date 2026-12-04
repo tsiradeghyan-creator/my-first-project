@@ -345,6 +345,87 @@ Excerpt only, page never opened ([S, excerpt]):
 - Lillard and Peterson 2011, Pediatrics, doi:10.1542/peds.2010-1919 (excerpts of the paper and of news reports)
 - Philip Brophy and Kotaku on The Wind Rises, the 2015 Lillard follow-up, the Sound Ideas library page, Thom on Toothless before animation, the MGM origin of the Hanna-Barbera library: excerpts with no URL kept by the first researcher.
 
+## Added after the check (17 items, not re-checked)
+
+The first researcher finished after the fact-check had run and added these items. Their marks are that researcher's
+own: [S] here means that researcher read the page in full through a page reader; no second person has opened it.
+Treat [S] in this section as [S1]. The item letters follow the eight sections above (P principles, G gag sound,
+W weight, V voices, M music, C children, X working method). Several of them fill gaps listed under "Candidates
+from the canon": Jimmy MacDonald, Scott Bradley, Carl Stalling, Ren Klyce, Sesame Street research.
+
+**P8. Tim Borquez (Hacienda Post): story first, style second; one or two designed moments per sequence.** He warns against being "too designy". "It's about finding 1 or 2 moments in a sequence that will work well with the musical score or even silence." And: "Sometimes a few tracks is more effective than dozens." Where there is no music, sound design gets its "playground"; under score it steps back. Series: SpongeBob SquarePants, Adventure Time, Samurai Jack, Hey Arnold!, Steven Universe.
+- Use: in each 5-15 second sequence choose one or two featured sounds. Keep the rest plain. Decide per scene whether music or sound leads.
+- [S] maker's own words (written interview). https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/
+
+**P9. Cartoon Saloon sound team (Sébastien Marquilly, Philippe Fontaine): one soundtrack, not four.** "You don't want the music and the sound effects to fight each other." Dialogue, effects, atmospheres and music are parts "of one big soundtrack". Film: Wolfwalkers (2020).
+- Use: when music carries a moment, thin the effects; when an effect carries it, hold the music to a pad or drop it.
+- [S] makers' own words (group interview). https://awardsradar.com/2021/03/04/interview-wolfwalkers-artists-on-creating-magic-between-the-lines/
+
+**G8. Tim Borquez: a familiar sound in the wrong moment, and "hybrid" classics.** "What I really like is to use conventional sounds in different contextual moments; basically where you wouldn't expect that sound." He says they did this often on Ren & Stimpy and it works for comedy. For homage he blends a "canned" classic with new layers and textures.
+- Use: take one well-known sound (doorbell, kettle, car horn) and put it on an action it does not belong to. Or layer a classic boing with a fresh real sound.
+- [S] maker's own words. https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/
+
+**G9. Scott Bradley (MGM) and "mickey-mousing": let the orchestra be the effect.** In Tom and Jerry, with almost no talk, Bradley's music set up and underlined the jokes and transitions. He is reported to have preferred orchestral effects ("shock chords") to effects added by the sound department. "Mickey-mousing" means music that copies the action's rhythm exactly; the term is attributed to David O. Selznick, as a put-down. Tom's famous scream is reported to be William Hanna's own recorded yell, reused for years.
+- Use: in a wordless chase, score hits can replace effects on the biggest gags. Use exact music-to-action sync for comedy; it reads as old-fashioned in serious scenes.
+- Prompt line: "Orchestral cartoon score follows every step and fall; brass stab on each impact; no dialogue."
+- [S, excerpt] Wikipedia and news-column excerpts; the Selznick origin is described as "supposedly". https://en.wikipedia.org/wiki/Mickey_Mousing · https://en.wikipedia.org/wiki/Scott_Bradley_(composer)
+
+**G10. Lip-sync practice (Brian Lemay's animation notes): start the body move before the word.** His notes advise starting an added head, body or gesture move about 4 to 6 frames before the accented dialogue. This is a rule about picture leading sound in dialogue, not about gag effects.
+- Use: in talking shots, cue the gesture slightly ahead of the stressed word. For effects, see the note on "two frames early" under Corrections.
+- [S, excerpt] https://brianlemay.com/Pages/animationschool/animation/lipsyncbook/breaking.html
+
+**W9. Tim Borquez: one foley signature per character.** SpongeBob's footstep squeak was made with "a half-inflated balloon". For Finn (Adventure Time) the signature is his backpack movement; for Jake, his stretching, kept clear of his dialogue. For The Batman he built a foley library with "weight" and "beef" for cape and boots. For the Joker he used subtly irritating details, "a click texture in his footsteps". Adventure Time's makers wanted natural, real-world sounds in a fantasy world.
+- Use: for each character write one small physical sound that travels with them (shoe, bag, tail, cape). Make a villain's sound slightly unpleasant instead of loud.
+- Prompt line: "Each step of the small yellow character gives a soft rubbery balloon squeak, light and friendly."
+- [S] maker's own words. https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/
+
+**W10. Tim Borquez and Jeff Hutchins (SpongeBob): one recurring sound element for the world, kept in a "show-pak".** They decided bubbles would be an ongoing element, then "culled, pitched, modified dozens of different bubble sounds" for transitions, close moments and atmospheres. Borquez processed sets of underwater background tracks into a show-pak for the whole series.
+- Use: pick one element that belongs to the world (bubbles, leaves, paper, bells). Use versions of it for transitions, accents and background in every episode.
+- Prompt line: "Scene transition: a quick rising cluster of soft bubbles, then calm underwater hum."
+- [S] maker's own words. https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/
+
+**W11. Jimmy MacDonald (Disney): build the prop, or use your mouth.** He joined Disney's sound-effects department in 1934 and is said to have built more than 500 contraptions. A leather wallet was the creaking floorboards in Snow White. Animator Xavier Atencio: if a gizmo could not give the sound, "Jimmy would do it with his mouth." He voiced the Dormouse by changing tape speed and took over Mickey's voice from Walt Disney.
+- Use: describe small handmade sources (creaking leather, coconut shells, bedsprings). They sound warmer and funnier than synthetic effects.
+- Prompt line: "Old wooden floor creaks, made with slow creaking leather; close, dry, handmade feel."
+- [S] newspaper profile quoting MacDonald and colleagues (journalist's summary for the 500 figure). https://www.scotsman.com/news/interview-jimmy-macdonald-dundee-voice-disney-2443055
+
+**W12. Ren Klyce (Pixar's Soul): two worlds, two sound palettes, and a safe place made from simple organic sounds.** Director Pete Docter wanted "a completely different palette of sound and music" for New York and for the soul realms. The Great Before had to feel safe and nurturing: a "sublime synthetic score" (Trent Reznor, Atticus Ross) plus sounds "from a wheat field and of children's voices". Souls entering the Great Beyond got "the comical sound of a bug zapper" instead of something horrible. Film: Soul (2020).
+- Use: when a story has two worlds (home and dream, real and magic), give each its own rule. For a safe place use soft outdoor nature and distant children's voices.
+- Prompt line: "Dreamlike safe place: soft wind through a wheat field, distant happy children's voices, gentle warm synth pad."
+- [S] maker's own words (Hollywood Reporter). https://www.hollywoodreporter.com/behind-screen/how-mank-and-soul-sound-designer-returned-to-old-hollywood-and-then-visited-the-afterlife
+
+**W13. Cartoon Saloon (Wolfwalkers): change the sound space when the point of view changes.** In the "wolfvision" scenes the sound editors kept the human dialogue but added "the sensation of the wolf sound at the same time", and spread sound "all around the speakers" so the viewer is "inside the head of the wolf".
+- Use: for a point-of-view shot (animal, baby, toy), change the sound as well as the picture: closer breath, wider space, muffled or sharpened hearing.
+- [S] makers' own words. https://awardsradar.com/2021/03/04/interview-wolfwalkers-artists-on-creating-magic-between-the-lines/
+
+**W14. Arcane (Brad Beaumont, Eliot Connors, Riot Games): two magics at opposite ends of texture.** Hextech is built on "very pure and clean tones"; Shimmer is meant to feel "very aggressive and oftentimes awful to hear". Both have "a vocal-like component" so they feel alive. Series: Arcane (2021-2024).
+- Use: good magic = clean, tonal, glassy; bad magic = rough, distorted, wet. Keep the rule through the whole piece.
+- [S, excerpt] makers' words via search excerpts of A Sound Effect and Awards Daily interviews. https://www.asoundeffect.com/arcane-sound/
+
+**V12. Cartoon Saloon (Wolfwalkers): record the two leads together.** Editor Richie Cody: the two girls were recorded with "two actors in the room, two mics between them", bouncing off each other. Compare Bluey, where each actor is recorded alone.
+- Use: for a scene that lives on a relationship, generate or record the dialogue as one exchange, not line by line.
+- [S] maker's own words. https://awardsradar.com/2021/03/04/interview-wolfwalkers-artists-on-creating-magic-between-the-lines/
+
+**M7. Disney and Carl Stalling: plan picture and music on the same sheet.** Disney's studio developed "bar sheets", music manuscript paper on which the action was plotted against the score before the timings went to the animators' exposure sheets. The click track grew out of this; sources disagree on who invented it. Sources also disagree on whether Stalling at Warner wrote before or after animation.
+- Use: for a musical short, fix tempo and beat count first and place each action on a beat.
+- [S, excerpt] research paper and Cartoon Music Book excerpts; the Stalling interview (Barrier, Funnyworld 13, 1971) was not read. https://archive.onshow.iadt.ie/wp-content/uploads/sites/6/2022/04/A-Brief-History-of-Sound-and-Musical-Timing-in-Animation-Production-Research-Paper-David-Shepstone-N00213825.pdf · interview reprint: https://mroberts1.github.io/global-animation/pdf/Cartoon_Music_Book_----_(An_Interview_with_Carl_Stalling).pdf [V]
+
+**C5. WHO-ITU safe listening standard (ITU-T H.870): a lower weekly sound dose for children.** For personal audio devices the standard defines two modes: adults 80 dB for 40 hours a week, children 75 dB for 40 hours a week. It is a device standard, not a rule for programme makers.
+- Use: children often listen on headphones and tablets. Keep the mix steady, avoid sudden loud peaks, and do not rely on loudness for excitement.
+- [S, excerpt] WHO and ITU pages via search. https://www.who.int/publications/i/item/9789241515276 · https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=14953
+
+**C6. Sesame Street (Edward Palmer, Gerald Lesser, Children's Television Workshop): test attention, then change the show.** In the "distractor" method a child watched an episode on one screen while a slide show ran beside it; researchers noted when the child looked away, and producers revised the segments. I found no excerpt giving their specific findings on sound effects, music or voices.
+- Use: test a cut on real children. Mark where they look away and fix those seconds first.
+- [S, excerpt] Wikipedia "Sesame Street research" and APS Observer excerpts. https://en.wikipedia.org/wiki/Sesame_Street_research
+
+**C7. CoComelon and Ms Rachel: pace, repetition, and what is actually known.** The American Academy of Pediatrics Q&A says experts have criticised CoComelon for too fast a pace, and also says there is no research on whether CoComelon helps or harms toddlers. Of Ms Rachel it notes "call-and-response, repetition, slow pacing, and songs" that carers can join. Economist Emily Oster and others have pushed back on claims of harm.
+- Use: for ages 0-3 use slow pace, repeated phrases, pauses for the child to answer, and songs. Do not claim that fast pace is proven harmful.
+- [S, excerpt] AAP Q&A portal and Romper excerpts; the AAP page could not be read in full. https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/watching-cocomelon-and-guidance-on-early-childhood-development/
+
+**X7. Tim Borquez: mix a short "snapshot" for approval before building the episode.** Layering "tons of tracks" without a finished example wastes time. He picks short sequences, builds and mixes them with "a chunk of the composer's score", gets the director's approval, then builds the first pass. He keeps a show-pak organised by character so sounds can be found again.
+- Use: before a series or a long piece, finish 10 seconds completely (voice, effects, music, mix). Agree on it, then make the rest to match.
+- [S] maker's own words. https://designingsound.org/2018/09/18/interview-tim-borquez-on-using-sound-design-for-character-development/
+
 ## Candidates from the canon, not verified ([K])
 
 The completeness search could not run. These are the fact-checker's memory of what the field treats as canon. None was checked on a page on 2026-12-04. They are leads for the next pass, not rules. Do not quote them.

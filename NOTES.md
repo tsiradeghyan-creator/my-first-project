@@ -4,7 +4,7 @@
 
 **Did:** Tigran asked for the techniques, tools and rules of the best sound designers in film, advertising and
 animation, and to make sure the rules found are the best ones. Three files are in
-`film-crew/references/masters/`: `sound-film.md` (66), `sound-ads.md` (54), `sound-animation.md` (52). Each opens
+`film-crew/references/masters/`: `sound-film.md` (66), `sound-ads.md` (54), `sound-animation.md` (69). Each opens
 with "Top rules, verified". Three independent fact-checkers opened source pages: 8 pages for film, 9 for ads,
 3 for animation, plus 3 more through Apify. About 15 wordings and numbers were corrected (for example Thom's
 "starve the eye" sentence, Ipsos 6% not 8%, trailer "silence" is a low filtered bed). `film-crew/SKILL.md` now
