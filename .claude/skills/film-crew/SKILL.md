@@ -289,5 +289,10 @@ reads `masters/staging.md`, Director and DP `masters/storyboard.md`, DP `masters
 prompt line), Editor and Sound `masters/editing.md`. Take one or two techniques per scene and name them in the
 plan; lines marked [V] or [K] are leads, not rules.
 
+**Sound department:** before the sound plan, read the "Top rules, verified" block of
+`references/masters/sound-film.md` (any film or scene), `sound-ads.md` (ads, trailers, reels, loudness and music
+rights) or `sound-animation.md` (animation and children's content). Use an excerpt-only item as an idea, never
+as a quoted fact or number.
+
 The generation plan keeps **editing tasks** (speed ramps, glitches, text, cross-world wipes) as a separate list
 from generation tasks. Say "expected", never "tested", unless a generation was actually run.

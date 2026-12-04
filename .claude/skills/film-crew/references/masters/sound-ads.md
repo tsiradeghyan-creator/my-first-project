@@ -4,13 +4,36 @@ Research date: 2026-12-04. For the Sound department of an AI film crew planning 
 
 ## Read this first: how far the sources were checked
 
-- In this session no page could be opened. WebFetch, web.archive.org and Perplexity were refused by the session network; Firecrawl had no credits (resets 2026-12-04 14:16 UTC). Only WebSearch worked.
-- So **no item is marked [S]**. Every sourced item is **[S, excerpt]**: I read only the search excerpt of the page named. Quotes are given as the excerpt showed them and should be checked on the page before they are printed anywhere.
-- [K] = my own knowledge, unchecked. [V] = the page or video exists, content not read.
-- "Type" says what kind of source it is: maker's words, company's own claim, research report, trade press, or someone's analysis.
-- Statistics are given only as the excerpt gave them, with year.
+- The file was first written from search excerpts only. On 2026-12-04 a second, sceptical pass tried to open every cited page.
+- **That pass was cut short.** The page reader ran out of credits after the first batch. Nine pages were read in full. A tenth (the TikTok and Kantar blog post) opened with an empty body. No other page and no search could be run. Credits reset on 2026-12-05 at 14:16 UTC.
+- The nine pages were chosen as the ones where a wrong number does most harm: the Ipsos report, TikTok Creative Codes, TikTok's Commercial Music Library page, Mastercard's article, EBU R 128 s1, Spotify's loudness page, Westwood One on Veritonic, Google's ABCD help page, and AdExchanger on Facebook captions.
+- Result: 5 items are now fully [S], 1 is [S2], 5 are part [S] and part excerpt, 4 new items (51-54) come from the pages read. **38 items are still [S, excerpt]** and nobody has read their pages. Treat their quotes and numbers as unchecked.
+- Later the same day two trailer pages were read in full through another reader: items 33 (Derek Lieu) and 36 (Bryan Jerden) are now [S], and item 36 was corrected (near-silence, not full silence).
+- Four numbers were wrong or loose and are fixed in place: see Corrections 18-21.
+- Nothing was dropped. No read page contradicted a whole item.
+- The refutation pass and the completeness check asked for in this pass **could not be run** (no search). What could be said from the nine pages is in "Refutation notes". The gaps are in "Not reached".
+- "Interested source" marks a number from a party that gains if you believe it: a platform on its own format, a vendor on its own product.
 
-Marks: [S] read in full (none here) · [S, excerpt] · [V] · [K]
+Marks: [S] page read, it says this · [S2] page read, it relays another party's primary source · [S, excerpt] only a search excerpt was read · [V] page exists, not read · [K] own knowledge, unchecked · DROPPED (none)
+
+---
+
+## Top 12 rules, verified
+
+Ten of these rest on a page read on 2026-12-04. The last two do not; they are kept because two sources in the file agree, but both are still excerpt only. "Use" is for a 15-60 s AI-made ad or reel.
+
+1. **Give the brand its own sound and use it often** (items 13, 51) [S]. Ipsos: sonic cues 8.53, celebrities 2.84, borrowed music 1.20. Use: one owned sting or texture, heard two or three times in the cut, not only on the end card.
+2. **Audio logo: a melody plus the spoken name** (12) [S2, interested source]. Use: end card with a short tune and a voice saying the brand. A tune alone is poorly recognised until it is well known.
+3. **One melody, fixed cut lengths** (5) [S, company's own account]. Use: write the theme once; make a 3 s sign-off and an under-2 s UI sound from it.
+4. **On TikTok, plan for sound on, and give each sound one job** (41, 53) [S, interested source]. Use: music sets mood and pace, voice adds detail, effects underline actions.
+5. **Hook in the first six seconds** (42) [S, interested source]. Use: first sound at 0.0 s; keep early branding light so it does not kill the hook.
+6. **Muted feeds: the story works silent** (43) [S2 for the caption figure]. Use: burned-in captions and visible brand in the first three seconds on Facebook and Instagram feed cuts.
+7. **On YouTube, say the brand and the action aloud** (31) [S, platform guidance]. Use: one spoken brand mention and a spoken call to action; audio and text repeat the same message.
+8. **European TV: -23 LUFS, short-term max -18 LUFS, peak -1 dBTP** (46) [S, the standard itself]. Use: master the TV cut to these three numbers and measure the whole mix.
+9. **Online: about -14 LUFS, peak -1 dBTP** (48) [S for Spotify only]. Use: master social cuts near -14 LUFS. This is a music-streaming figure used by analogy; no video platform page was read.
+10. **Brand accounts use the commercial music library** (50) [S for TikTok]. Use: choose TikTok music from the Commercial Music Library, also for organic brand posts, or bring fully licensed or original music.
+11. **Cut the sound first** (33) [S, excerpt; two sources, neither read]. Use: generate the music and effects bed first, mark hits and quiet bars, then plan shots to the marks.
+12. **Silence before the biggest moment** (36) [S, excerpt; two sources, neither read]. Use: a short gap of true silence after the riser, before the hit or key line.
 
 ---
 
@@ -48,9 +71,9 @@ Source: https://www.intel.com/content/www/us/en/support/articles/000015030/progr
 
 **5. One melody, cut to fixed lengths for each job.**
 Who: Raja Rajamannar (Mastercard), launched 2019. Work: Mastercard sonic brand.
-What: A 30-second melody is the "DNA". A 3-second version ends ads. A 1.6-second sound plays at payment. The melody is re-arranged with local instruments and voices.
-Use: Write the long theme first. Then cut: full theme under the film, 3 s sign-off on the end card, under 2 s for app/UI moments. Change the arrangement per market, never the notes.
-Status: [S, excerpt]. Type: company's own newsroom article, 2024. Its claim that the payment sound raises trust "by four times" is Mastercard's own research. A common "1.3 seconds" figure was not supported; the source says 1.6.
+What: A 30-second melody is the "DNA". A three-second version punctuates ads. A 1.6-second sound plays at payment. The page says the sound can be adapted with different "tunes, instruments and vocals" for the local setting.
+Use: Write the long theme first. Then cut: full theme under the film, 3 s sign-off on the end card, under 2 s for app/UI moments. Change the arrangement per market and keep the melody recognisable.
+Status: [S] (page read 2026-12-04). Type: company's own newsroom interview, 2024. Interested source. The page says the payment sound "has been shown to increase consumer trust by four times" and names no study, sample or method. Do not cite that figure as research. A common "1.3 seconds" figure is wrong; the page says 1.6. Counter-evidence: in Veritonic's 2021 test (item 12) almost nobody linked this logo to Mastercard.
 Source: https://www.mastercard.com/news/perspectives/2024/inside-the-science-and-success-of-sound/
 
 **6. Chaos that resolves into one big chord.**
@@ -96,17 +119,17 @@ Status: [S, excerpt]. Type: Wikipedia, hobby history site, press. Wikipedia warn
 Source: https://en.wikipedia.org/wiki/NBC_chimes · https://stereogum.com/1888035/mcdonalds-marketing-exec-music-agency-jingle-engineer-agree-pusha-t-didnt-write-im-lovin-it-jingle/news
 
 **12. Give the audio logo a melody, and say the name.**
-Who: Veritonic Audio Logo Index, 2021 (US).
-What: Logos with a melody averaged a score of 77 against 60 without. Logos that say the brand name averaged 69 against 55. Nine of the top ten included the company name.
-Use: End card default: short melody plus the spoken or sung brand name.
-Status: [S, excerpt]. Type: vendor research, via press release and Westwood One.
+Who: Veritonic Audio Logo Index, 2021 (US and UK, not US only).
+What: About 3,700 consumers in the US and UK, Q1 2021, over a hundred audio logos. Logos with a melody averaged a Veritonic Audio Score of 77 against 60 without. Logos that say the brand name averaged 69 against 55. With both: 78; with neither: 54. Top scorers were Farmers (88) and State Farm (87). Only 13% of Americans linked the Intel logo to Intel, and almost nobody linked Mastercard's. The claim that nine of the top ten included the company name is from the press release and was not on the page read.
+Use: End card default: short melody plus the spoken or sung brand name. A wordless tune needs the name next to it until people have learned it.
+Status: [S2] (Westwood One page read 2026-12-04; it relays Veritonic's study). Interested source twice over: Veritonic sells audio testing and Westwood One sells audio advertising. The score is Veritonic's own index, not sales. "Nine of the top ten": [S, excerpt].
 Source: https://www.westwoodone.com/2021/07/06/sonic-brands-how-strongly-do-consumers-associate-audio-logos-with-brands/ · https://prnewswire.com/news-releases/veritonics-fifth-annual-audio-logo-index-highlights-sonic-branding-best-practices-301300674.html
 
 **13. Owned sound beats borrowed fame, and almost nobody uses it.**
 Who: Ipsos, "The Power of You", Adam Sheridan, February 2020.
-What: 2,015 US video ads. Ads with sonic brand cues were 8.53 times as likely to be high performers on branded attention; characters 6.01; celebrities 2.84; logo alone 1.17. Sonic cues appeared in only about 8% of ads.
-Use: Put the brand's own sound in every piece, not only the end. Treat it as a stronger branding tool than a logo on screen.
-Status: [S, excerpt]. Type: research report (figures seen via search summary and secondary pages). It is a correlation on a small group of ads, not an experiment.
+What: 2,015 US video ads, mostly 15 and 30 seconds, ten categories, tested before launch with sound on. Ads with sonic brand cues were 8.53 times as likely to sit in the top third than the bottom third on branded attention; characters 6.01; celebrities used across several campaigns 2.84 (celebrities in general 1.43); borrowed music 1.20; logo 1.17. Sonic brand cues appeared in 6% of the ads; any audio asset in 8%.
+Use: Put the brand's own sound in every piece, not only the end. Treat it as a stronger branding tool than a logo on screen or a licensed hit.
+Status: [S] (PDF read in full 2026-12-04). Type: research paper by a company that sells ad testing. All figures above are on the page. Limits, also from the page: it compares top and bottom thirds, so it is a correlation, not an experiment. An Ipsos staff member judged what counted as a brand asset, sometimes without measuring it. My arithmetic: 6% of 2,015 is about 120 ads with sonic cues. An earlier version of this file said sonic cues were in "about 8%" of ads; that is the figure for any audio asset.
 Source: https://www.ipsos.com/sites/default/files/ct/publication/documents/2020-02/ipsos_views_power_of_you_0.pdf
 
 **14. A sonic character that runs through a whole campaign.**
@@ -115,6 +138,20 @@ What: Not a jingle but a consistent sound world. Moore: "We gave them a sonic ch
 Use: For a series of reels, fix a sound palette (room tone, type of foley, reverb, one signature texture) and keep it in every episode.
 Status: [S, excerpt]. Type: maker's words in trade press (Headliner).
 Source: https://www.headlinerhub.com/john-lewis-christmas-advert-factory-studios-sound-design.html
+
+**51. Repeat the brand asset inside the film; do not save it for the end.**
+Who: Ipsos, "The Power of You", Adam Sheridan, February 2020.
+What: High-performing ads showed or played brand assets about 4.0 times on average, low performers about 2.7 times: 34% more often. Simply naming or showing the brand more often made almost no difference (1.67 against 1.62).
+Use: In a 15-30 s cut, let the owned sound or a piece of it be heard two to four times: a hint in the hook, a version in the body, the full sting at the close.
+Status: [S] (PDF read 2026-12-04; figure 5 and text). Same limits as item 13: correlation, Ipsos sells ad testing. The count covers visual and audio assets together, so applying it to sound alone is my inference.
+Source: https://www.ipsos.com/sites/default/files/ct/publication/documents/2020-02/ipsos_views_power_of_you_0.pdf
+
+**52. A sound is a brand asset only when people link it to you, and only to you.**
+Who: Jenni Romaniuk (Ehrenberg-Bass Institute), "Building Distinctive Brand Assets", 2018, as reported by Ipsos.
+What: Two tests. Fame: at least 50% of category buyers link the asset to the brand. Uniqueness: at least 50% of all links go to that brand only. An asset that fails should not be used alone; it needs the brand name next to it.
+Use: A new sting made for one reel is not yet an asset. Use the same sound in every piece for months, and keep the spoken or shown name beside it until it is known. Do not pick a sound that resembles a competitor's.
+Status: [S2] (Ipsos PDF read 2026-12-04; Romaniuk's book not read). Type: academic marketing research relayed by a research company.
+Source: https://www.ipsos.com/sites/default/files/ct/publication/documents/2020-02/ipsos_views_power_of_you_0.pdf
 
 ### B. Music choice and use
 
@@ -236,9 +273,9 @@ Source: https://gearspace.com/threads/ducking.124469/ · https://www.soundonsoun
 
 **31. Say the brand aloud as well as showing it; speak the call to action.**
 Who: Google, YouTube "ABCD" guidance.
-What: Google says audio brand mentions strengthen on-screen branding, and that offers and calls to action can be delivered by voice-over as well as text.
+What: Google's help page: "Audio brand mentions enhance onscreen brand visuals' performance." It also says to reinforce the on-screen call to action with voice-over, and to support the story with audio and on-screen text without competing elements.
 Use: In every YouTube cut, a voice says the brand name at least once and says the action at the end.
-Status: [S, excerpt]. Type: platform guidance.
+Status: [S] (Google Ads help page read 2026-12-04; the second link was not read). Type: platform guidance, interested source. The page gives no data for these lines. Its headline claim for the whole framework (up to 30% lift in short-term sales likelihood) is credited to Google and Kantar, 2021, and is not about audio alone.
 Source: https://support.google.com/google-ads/answer/14783551 · https://www.youtube.com/intl/en_ae/ads/abcds-of-effective-video-ads
 
 ### E. Trailers
@@ -252,9 +289,9 @@ Source: https://www.hollywoodreporter.com/news/braaams-beginners-how-a-horn-7932
 
 **33. Cut the sound first.**
 Who: Derek Lieu (game trailer editor); Filmmaker Magazine's trailer guide (2020).
-What: Lieu: "You should do audio first." Filmmaker: audio beds usually come first; rough out the body with music cues and sound design. Lieu also says a trailer needs highs and lows, because a low only reads next to a high.
+What: Lieu: "You should do audio first." He often has the music before he edits, because it gives mood, pacing and structure. On one trailer the composer wrote music to his concept and the rough cut already felt like the final. He also says: "lows don't look low unless there's a high." And: if the music and the art are good, the trailer is "yours to mess up".
 Use: Build the music and effects bed before any shot list. Mark its hits, drops and quiet bars, then plan shots to those marks.
-Status: [S, excerpt]. Type: maker's words in PC Gamer; trade magazine.
+Status: [S] for Lieu (PC Gamer page read in full on 2026-12-04, maker's words reported by a journalist). The Filmmaker Magazine part stays [S, excerpt].
 Source: https://www.pcgamer.com/the-art-of-making-effective-game-trailers · https://filmmakermagazine.com/?p=110546
 
 **34. Three acts, three music cues, and never resolve.**
@@ -271,11 +308,11 @@ Use: Plan the last third as: riser, big hit on the title card, half a second of 
 Status: [S, excerpt]. Type: press report of trade terms.
 Source: https://www.npr.org/2012/01/15/145227280/the-art-of-the-modern-movie-trailer
 
-**36. Cut to silence before the biggest moment.**
-Who: Bryan Jerden (trailer sound designer; Prometheus, Inception trailers); trailer-sound writers.
-What: Jerden says silence must be planned into the trailer at the picture-edit stage. Trailers almost always have at least one short patch of full silence; a brief pause after a riser makes the next boom bigger.
-Use: Put 6-12 frames of true silence after the riser and before the hit or the key line. Decide the spot in the edit plan, not in the mix.
-Status: [S, excerpt]. Type: maker's words (Designing Sound, 2012, first lines only) and analysis. The frame count is [K].
+**36. Drop to near-silence before the biggest moment, and plan it in the picture edit.**
+Who: Bryan Jerden (trailer sound designer; Prometheus, Inception, The Dark Knight Rises trailers).
+What: Jerden: silence works "if it is done well and not used in a cliché fashion". It has to be planned into the trailer "at the picture editorial level". His method is not true silence: keep the effects in the "silent" moment, mix them very low, and run them through filters and delay, so one effect or line rings out. In the same interview: time effects to land on the beat, watch tonal effects that are out of key with the music, and use the sub for impact and weight.
+Use: Mark the quiet spot in the edit plan, not in the mix. In that spot keep one low, filtered tail or one clear line; then the hit. Tune effects to the key of the track.
+Status: [S] (Designing Sound page read in full on 2026-12-04, maker's own words). Corrected: the earlier text said trailers "almost always" use full silence; Jerden describes a very low, filtered bed. Any frame count is [K].
 Source: https://designingsound.org/2012/07/19/exclusive-interview-bryan-jerden-on-trailer-sound-design/ · https://fault-magazine.com/?p=107206
 
 **37. The slow, sad cover of a known song.**
@@ -310,43 +347,57 @@ Source: https://www.pcgamer.com/the-art-of-creating-the-perfect-first-game-trail
 
 **41. On TikTok, design for sound on.**
 Who: TikTok with Kantar, June 2021.
-What: 88% of TikTok users said sound is essential to the experience. 73% said they would "stop and look" at ads with audio.
+What: TikTok's Creative Codes (May 2023) says 90% of users call sound vital to the TikTok experience and 73% would "stop and look" at a sound-on TikTok ad. The search excerpt of the 2021 blog post gave 88% for the first figure. The two TikTok documents differ; use "about nine in ten" or cite one document by name.
 Use: Every TikTok cut needs a deliberate sound idea: music, voice or a strong effect from the first frame.
-Status: [S, excerpt]. Type: platform-commissioned research, published on TikTok's own business blog. Method not seen.
-Source: https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok
+Status: [S] for 90% and 73% (Creative Codes PDF read 2026-12-04). [S, excerpt] for 88%, the Kantar name and the June 2021 date: the blog page opened with an empty body. Type: platform's own marketing material, interested source. Sample and method are not on the page read; the footnotes did not survive in the PDF text. The same document claims TikTok is the only platform where ads with sound lift purchase intent and favourability. That is a sales claim; Google says much the same about YouTube (items 31, 44).
+Source: https://ads.tiktok.com/business/library/TikTok_CreativeCodes_May2023.pdf · https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok
 
 **42. Put the hook, with its sound, in the first six seconds.**
 Who: TikTok "Creative Codes" (2023) and performance-ads guide (2025).
-What: TikTok says about 90% of ad recall impact is captured in the first six seconds, and advises landing the value early with suspense, surprise or emotion.
-Use: The first sound (a voice line, an odd effect, a beat drop) starts at 0.0 s. No slow fade-in, no silent logo.
-Status: [S, excerpt]. Type: platform guidance. The popular "first three seconds" rule comes from third parties, not TikTok.
+What: TikTok says 90% of ad recall impact is captured within six seconds, and advises landing the value in that time with suspense, surprise or emotion. It adds that branding in the first seconds should be subtle and should not weaken the hook.
+Use: The first sound (a voice line, an odd effect, a beat drop) starts at 0.0 s. No slow fade-in, no silent logo. If the brand sting comes early, use a light version of it.
+Status: [S] (Creative Codes PDF read 2026-12-04; the 2025 help page was not read). Type: platform guidance, interested source. The source of the 90% is a footnote that is not readable in the PDF text. The document says nothing about sound in the hook; "with its sound" is this file's inference. The "first three seconds" rule is not TikTok's; one origin is Facebook with Nielsen (see item 43).
 Source: https://ads.tiktok.com/business/library/TikTok_CreativeCodes_May2023.pdf · https://ads.tiktok.com/help/article/creative-best-practices
 
 **43. On feeds that may be muted, the story must work silent, with captions.**
 Who: Facebook, February 2016.
-What: Facebook's internal tests: captioned video ads raised view time by 12% on average. Its research: 80% react negatively when a feed video ad plays loud unexpectedly. A study of Facebook ads found 41% made no sense without sound.
-Use: For Facebook and Instagram feed cuts: burn in captions, show the brand visually, and start the audio gently. Sound adds; it must not be required.
-Status: [S, excerpt]. Type: platform's own figures via trade press, 2016. The famous "85% watch without sound" has no primary source that I could find.
+What: AdExchanger, 10 February 2016: Facebook "claims" captions or text overlays increase time spent with a video by 12%. Earlier Facebook research with Nielsen found 47% of a feed video's value comes in the first three seconds. A Facebook manager said of mobile feed: "People don't usually have the sound on." Two more figures are still unchecked: 80% react negatively when a feed ad plays loud unexpectedly, and 41% of ads made no sense without sound.
+Use: For Facebook and Instagram feed cuts: burn in captions, show the brand visually in the first three seconds, and start the audio gently. Sound adds; it must not be required.
+Status: [S2] for the 12%, the 47% and the quote (AdExchanger page read 2026-12-04; Facebook's own post not read). [S, excerpt] for the 80% and 41%; they are not on the page read. Type: platform's own figures via trade press, interested source, and ten years old. Disagreement on the same page: the reporter notes many studies show video ads work better when audible. So this is a rule for muted feeds, not proof that sound does not matter. The famous "85% watch without sound" has no primary source that I could find.
 Source: https://www.adexchanger.com/digital-tv/facebook-adds-viewable-video-options-automated-captions-autoplay/ · https://www.3playmedia.com/blog/captions-increase-viewership-for-facebook-video-ads/
 
 **44. On YouTube, assume sound is on and make audio repeat the picture.**
 Who: Google, ABCD framework.
 What: Google reports 95% of YouTube ads are watched with sound on (wording varies by page), and advises using music, dialogue and effects to reinforce what is on screen. Meta (2023) says ads with both music and voice-over draw a 15% higher positive response than ads without sound.
 Use: Voice, music and effects should each say the same thing as the image at that moment. Avoid competing elements.
-Status: [S, excerpt]. Type: platform guidance and platform data.
+Status: [S] for the advice to reinforce the message with audio and text and avoid competing elements (Google Ads help page read 2026-12-04, see item 31). [S, excerpt] for the 95% sound-on figure and for Meta's 15%; neither page was read. Type: platform guidance and platform data, interested source.
 Source: https://thinkwithgoogle.com/_qs/documents/15987/ABCDs_PDFPlaybook_April2022_Final.pdf · https://www.emarketer.com/content/reels-carries-over-half-of-all-instagram-ad-load-monetization-could-lag
 
 **45. Whoosh and pop transitions; trending sounds.**
 What: Short whooshes on moves and pops on text are standard in reels editing. Trending audio can lift reach on TikTok and Reels, but brands may not use most trending commercial tracks (see 49).
 Use: One soft whoosh per camera move, one pop or click per caption. Keep them 6-10 dB under the voice. Use a trending sound only if it is cleared for business use.
-Status: [K]. No maker source found in this session.
+Status: [K]. No maker source found. TikTok's Creative Codes (read) lists transitions and text pop-ups as attention triggers but says nothing about their sound.
+
+**53. Give each kind of sound one job.**
+Who: TikTok, Creative Codes, May 2023.
+What: Music sets the mood and rhythm; use rhythm and volume to build energy. Voice-over reveals more of the story; keep it clear and short. Sounds parallel or amplify the actions on screen (ASMR, demonstrations) and must be high quality. The same document says faster-paced music was found to raise brain activity linked to ad memorability, with no study named.
+Use: In the sound plan, write one line per layer: what the music does, what the voice adds, which three or four actions get an effect. If two layers do the same job, cut one.
+Status: [S] (PDF read 2026-12-04). Type: platform guidance, interested source. The split into three jobs is ordinary film practice; the faster-music claim has no visible source and should not be cited.
+Source: https://ads.tiktok.com/business/library/TikTok_CreativeCodes_May2023.pdf
+
+**54. On Shorts and awareness ads, open with sound.**
+Who: Google, ABCD guidance for YouTube Shorts and by marketing objective.
+What: For Shorts: "Announce yourself with audio." For awareness: use audio to get viewers to pay attention. For Shorts branding: coordinate how sight and sound represent the product.
+Use: Start a Shorts cut with a clear voice line or a strong effect in the first second. Match the product's sound to its picture.
+Status: [S] (Google Ads help page read 2026-12-04). Type: platform guidance, interested source. One-line advice with no data on the page.
+Source: https://support.google.com/google-ads/answer/14783551
 
 ### G. Mix and loudness
 
 **46. European broadcast: -23 LUFS.**
-What: EBU R 128 sets programme loudness at -23 LUFS and maximum true peak at -1 dBTP. The supplement for short-form content such as ads (R 128 s1, v3.0, 2020) adds a maximum short-term loudness of -18 LUFS.
-Use: For TV delivery in Europe, master to -23 LUFS integrated, peaks under -1 dBTP, and no burst louder than -18 LUFS short-term.
-Status: [S, excerpt]. Type: the standard's own PDF, seen in excerpt. Check the delivery spec of the actual broadcaster.
+What: The EBU supplement for short-form content (R 128 s1, version 3, August 2020) gives three numbers: programme loudness -23.0 LUFS (tolerance ±0.2 LU), maximum short-term loudness -18.0 LUFS, maximum true peak -1 dBTP. Short-form means up to about two minutes, typically under 30 seconds. Loudness range is not used for such short items. The whole mix is measured, with no emphasis on speech, music or effects.
+Use: For TV delivery in Europe, master to -23 LUFS integrated, peaks under -1 dBTP, and no burst louder than -18 LUFS short-term. Meter the full mix, not the voice alone.
+Status: [S] (R 128 s1 PDF read in full 2026-12-04; the main R 128 document was not read, but s1 states all three numbers itself). Type: the standard's own text. It is a recommendation; check the delivery spec of the actual broadcaster.
 Source: https://tech.ebu.ch/docs/r/r128s1.pdf · https://tech.ebu.ch/docs/r/r128v4_0.pdf
 
 **47. US broadcast: -24 LKFS.**
@@ -356,9 +407,9 @@ Status: [S, excerpt]. Type: ITU comparison table, NAB guidance, trade press. A 2
 Source: https://www.atsc.org/wp-content/uploads/2025/06/A85-2013-with-Corrigendum-No-1.pdf · https://www.nab.org/documents/resources/CALMBestPractices.pdf
 
 **48. Online: about -14 LUFS, but only Spotify states it officially.**
-What: Spotify's help page says it normalises to -14 LUFS and advises masters at -14 LUFS integrated with true peak under -1 dBTP (another version of the page says -2 for loud masters). YouTube's -14 LUFS is widely measured by engineers, but YouTube's own help page gives no number. I found no official loudness figure from TikTok or Instagram. The AES streaming guideline (TD1008, replaced by AES77-2023) is reported to advise -16 LUFS for music delivery.
+What: Spotify's artist help page says it adjusts tracks to -14 LUFS (ITU 1770). It advises masters at -14 LUFS integrated with true peak below -1 dB TP. The same page adds: if the master is louder than -14, keep true peak below -2 dB. It is one page with two cases, not two versions. YouTube's -14 LUFS is widely measured by engineers, but YouTube's own help page gives no number. I found no official loudness figure from TikTok or Instagram. The AES streaming guideline (TD1008, replaced by AES77-2023) is reported to advise -16 LUFS for music delivery.
 Use: Master social cuts to about -14 LUFS integrated, true peak -1 dBTP. Keep the voice clearly on top; phone speakers have no bass, so check the mix on a phone.
-Status: [S, excerpt] for Spotify and AES (secondary); YouTube figure is engineers' measurement, not official; phone-speaker advice is [K].
+Status: [S] for Spotify (page read 2026-12-04). [S, excerpt] for YouTube, AES and Telos; those pages were not read. The YouTube figure is engineers' measurement, not official. Phone-speaker advice is [K]. Note the gap: Spotify's page is about music tracks. Using -14 LUFS for social video is an analogy made by this file and by many engineers; no video platform's own figure was read.
 Source: https://support.spotify.com/us/artists/article/loudness-normalization/ · https://support.google.com/youtube/answer/14106294 · https://productionadvice.co.uk/stats-for-nerds/ · https://docs.telosalliance.com/docs/understanding-loudness-for-streaming-audio
 
 ### H. Rights
@@ -370,12 +421,44 @@ Status: [S, excerpt]. Type: licensing explainers and Wikipedia; not legal advice
 Source: https://en.wikipedia.org/wiki/Synchronization_rights · https://usethirdchair.com/blog/master-use-licenses-explained-for-brand-campaigns
 
 **50. Business accounts must use the platforms' commercial libraries.**
-What: TikTok's help page: "Businesses cannot use the general music library for commercial usage"; they should use the Commercial Music Library (about 1 million pre-cleared songs). Meta's in-app licensed music is for personal use; its Sound Collection (over 14,000 tracks and sounds) may be used for commercial purposes such as ads. Both licences are reported to cover use on that platform only.
+What: TikTok's help page (last updated July 2025): "Businesses cannot use the general music library for commercial usage." They should use the Commercial Music Library, a pre-cleared library of 1 million songs, for all commercial activity on TikTok. The page lists organic content (including duets and stitches), video ads and branded content. For other users' original sounds it tells businesses to ask their legal team about a licence. Meta's in-app licensed music is for personal use; its Sound Collection (over 14,000 tracks and sounds) may be used for commercial purposes such as ads. Both licences are reported to cover use on that platform only.
 Use: For brand reels and paid ads, choose music from the TikTok CML or Meta Sound Collection, or bring fully licensed music. A track cleared on TikTok is not cleared on Instagram.
-Status: [S, excerpt]. Type: platform help pages, quoted through search results; the "platform only" limit comes from third-party vendors.
+Status: [S] for the TikTok part (help page read 2026-12-04; quote exact). [S, excerpt] for the Meta part; that page was not read. Type: platform's own rules. The "platform only" limit: TikTok's page describes the library as music for content "on TikTok", which fits; the licence terms themselves were not read, and the wider claim comes from third-party vendors.
 Source: https://ads.tiktok.com/help/article?aid=10005905 · https://musicbusinessworldwide.com/meta-offers-royalty-free-music-library-to-instagram-reels-advertisers
 
-Count: 50 numbered items. 0 are [S]. 49 are [S, excerpt]; of these, items 4, 17, 22, 28, 34, 36, 37 and 48 carry one detail marked [K] inside. Item 45 is fully [K].
+Count after the 2026-12-04 check: 54 numbered items.
+- [S], page read: 8 items (5, 13, 31, 42, 46, and new 51, 53, 54).
+- [S2], page read that relays a primary source: 2 items (12, new 52).
+- Part [S] or [S2], part still excerpt: 5 items (41, 43, 44, 48, 50).
+- [S, excerpt], page never read: 38 items (1-4, 6-11, 14-30, 32-40, 47, 49). Items 4, 17, 22, 28, 34, 36 and 37 also carry one detail marked [K].
+- [K]: 1 item (45).
+- DROPPED: none.
+Before the check: 50 items, 0 [S], 49 [S, excerpt], 1 [K].
+
+---
+
+## Refutation notes
+
+The plan was to find a second independent source and any disagreement for the 12 most important rules. No search could be run, so this section only records what the nine read pages show. "Independent" below means a source with no stake in the claim.
+
+| Rule | Support seen on read pages | Disagreement seen | Verdict |
+|---|---|---|---|
+| Sonic logo built from a real sound (1) | None read | None read | Single source chain (the makers), unread |
+| Owned sound beats borrowed fame (13) | Ipsos, read in full | Veritonic: wordless owned logos (Intel 13%, Mastercard near zero) are poorly attributed | Single source, read; correlation only |
+| Melody plus spoken name (12) | Veritonic via Westwood One, read | None read | Single source, interested |
+| One melody, fixed lengths (5) | Mastercard, read | Veritonic result above | Single source, the company itself |
+| Cut the trailer sound first (33) | None read | None read | Two sources in file (Lieu, Filmmaker), both unread |
+| Silence before the biggest moment (36) | None read | None read | Two sources in file, both unread |
+| Sound-on for TikTok (41) | Two TikTok documents; they disagree on one number (88 or 90%) | None read | One interested party; not independent |
+| Silent-proof for muted feeds (43) | Facebook via AdExchanger, read | Same page: studies show audible ads work better | Single interested source, 2016 |
+| -23 LUFS, Europe (46) | EBU text, read | None | Confirmed at the primary source |
+| -24 LKFS, US (47) | None read | None read | Unread; two sources listed in file |
+| -14 LUFS online (48) | Spotify, read (music only) | AES figure of -16 in file, unread | Confirmed for Spotify only |
+| Voice word count (28) | None read | None read | Trade rule of thumb, unread |
+| Two licences per song (49) | TikTok page tells businesses to seek a licence for other sounds; that is indirect | None read | Unread; standard industry knowledge [K] |
+| Say the brand aloud on YouTube (31) | Google, read | None read | Single interested source |
+
+No rule reached "confirmed by two independent sources read on the page". The loudness figures for Europe are the only ones confirmed at their primary source.
 
 ---
 
@@ -404,13 +487,13 @@ All [S, excerpt] unless marked.
 
 1. **Who made the BRAAAM.** Disputed. Mike Zarin scored the first Inception teaser and says the sound began there. Zack Hemsey's "Mind Heist" in the final trailer made it famous; he does not claim to have invented it. Hans Zimmer made the score version (brass into a piano). Similar blasts are cited in trailers from 2007. Do not credit one person. [S, excerpt]
 2. **Who wrote the McDonald's jingle.** Credited writers are Tom Batoy and Franco Tortora (Mona Davis Music) for agency Heye & Partner. Pusha T's claim to have written it is disputed by them and by a McDonald's marketing executive. Justin Timberlake sang the 2003 single; Pharrell produced the song version. [S, excerpt]
-3. **"85% of Facebook video is watched without sound."** Repeated everywhere; I found no primary Facebook source. What Facebook did publish in 2016: captions +12% view time, 80% dislike unexpected loud audio. [S, excerpt]
+3. **"85% of Facebook video is watched without sound."** Repeated everywhere; I found no primary Facebook source. What trade press reported from Facebook in 2016: captions +12% time spent [S2, page read]. The "80% dislike unexpected loud audio" figure is still [S, excerpt].
 4. **"Reels are watched 80% (or 85%, or 60%) with sound on."** Blogs give conflicting numbers with no Meta page behind them. Do not cite. [S, excerpt]
-5. **Mastercard payment sound "1.3 seconds".** Mastercard's own 2024 article says 1.6 seconds. [S, excerpt]
+5. **Mastercard payment sound "1.3 seconds".** Mastercard's own 2024 article says 1.6 seconds. [S, page read]
 6. **Windows 95 sound "3.25 seconds".** Sources seen say Microsoft asked for about 3 seconds and the final sound runs about 6. [S, excerpt]
-7. **Ipsos "8.53 times".** Real figure, but it is a ratio of how often ads with sonic cues land in the top third for branded attention, on a small group of ads. It is not proof that adding a sound makes an ad eight times better. A "+78% recall with original music" number sometimes attached to Ipsos is a TikTok figure. [S, excerpt]
-8. **YouTube "-14 LUFS".** Measured by engineers and widely used, but not stated on YouTube's own help page. Spotify does state -14. [S, excerpt]
-9. **EBU short-form.** -23 LUFS is the main R 128 target; the short-form supplement's own extra rule is the -18 LUFS short-term maximum. [S, excerpt]
+7. **Ipsos "8.53 times".** Real figure [S, page read]. It is how much more likely an ad with sonic cues was to sit in the top third than the bottom third for branded attention, on about 120 ads. It is not proof that adding a sound makes an ad eight times better. A "+78% recall with original music" number sometimes attached to Ipsos is not in the Ipsos paper; that it is a TikTok figure is [S, excerpt].
+8. **YouTube "-14 LUFS".** Measured by engineers and widely used, but reported as absent from YouTube's own help page [S, excerpt; page not read]. Spotify does state -14 [S, page read].
+9. **EBU short-form.** The short-form supplement states all three numbers itself: -23.0 LUFS, -18.0 LUFS short-term maximum, -1 dBTP. [S, page read]
 10. **Michelob ASMR "binaural".** Sources say a pair of microphones; none confirmed binaural recording. [S, excerpt]
 11. **Coca-Cola's pop and pour** was synthesised by Suzanne Ciani on a Buchla, not recorded from a bottle. [S, excerpt]
 12. **Car door "thunk" is fake.** Press headlines say this; the Mercedes engineer's point is that the sound is engineered through structure, latches and seals. Engineered is not the same as faked. [S, excerpt]
@@ -418,31 +501,54 @@ All [S, excerpt] unless marked.
 14. **Netflix ta-dum origin.** One newspaper says Netflix executives dispute the ring-on-cabinet story; I found no second source for that. [S, excerpt]
 15. **Honda "Cog" and Factory.** "Cog" sound is credited to Wave Studios, not Factory. I found no source linking Anthony Moore or Factory to Guinness work. [S, excerpt]
 16. **Old Spice whistle "1953, Ginger Johnson".** Only a forum post supports it. Wikipedia-derived text says the eight-note whistle has been in ads since the 1990s. Unverified. [S, excerpt]
-17. **"First three seconds" on TikTok.** TikTok's own documents say six seconds. [S, excerpt]
+17. **"First three seconds" on TikTok.** TikTok's Creative Codes says six seconds [S, page read]. A three-second figure does exist for Facebook: 47% of a feed video's value in the first three seconds, Facebook with Nielsen, via AdExchanger 2016 [S2, page read].
+
+Found in the 2026-12-04 check:
+
+18. **Ipsos: "sonic cues in about 8% of ads".** Wrong in the earlier version of this file. The paper says sonic brand cues were in 6% of ads; 8% is any audio asset (sonic cues or music). [S, page read]
+19. **Ipsos: "celebrities 2.84".** That figure is for celebrities used across several campaigns. Celebrities in general score 1.43. Borrowed music scores 1.20. [S, page read]
+20. **Veritonic 2021 sample "US".** The study covered about 3,700 consumers in the US and UK. [S2, page read]
+21. **TikTok "88% say sound is essential".** TikTok's own 2023 Creative Codes prints 90% "vital". The 88% comes from the 2021 blog post, which could not be read. Two TikTok documents, two numbers. [S, page read for 90%]
+22. **Spotify "another version of the page says -2".** There is one page. It says -1 dB true peak for masters at -14 LUFS and -2 dB for louder masters. [S, page read]
+23. **Mastercard "trust by four times".** The article states it with no study named. It is a company claim, not research you can cite. [S, page read]
+24. **"A sonic logo works without the name."** Not for most brands. In Veritonic's 2021 test only 13% linked Intel's logo to Intel after decades of use. The source has an interest (it sells audio testing), but the result runs against its own clients' hopes. [S2, page read]
+25. **"TikTok is the only platform where sound lifts purchase intent."** TikTok's own claim in Creative Codes. Google makes similar claims for YouTube. Treat both as sales material. [S, page read]
 
 ---
 
 ## Sources read
 
-None were read in full. These are the pages whose search excerpts were used (all [S, excerpt]):
+### Read in full on 2026-12-04 (9 pages)
 
-- Ipsos, "The Power of You" (2020): https://www.ipsos.com/sites/default/files/ct/publication/documents/2020-02/ipsos_views_power_of_you_0.pdf
+- Ipsos, "The Power of You" (2020), 16-page PDF: https://www.ipsos.com/sites/default/files/ct/publication/documents/2020-02/ipsos_views_power_of_you_0.pdf
+- TikTok Creative Codes (May 2023), 9-page PDF. Footnotes and some figures are garbled in the text layer: https://ads.tiktok.com/business/library/TikTok_CreativeCodes_May2023.pdf
+- TikTok, "About the Commercial Music Library" (updated July 2025): https://ads.tiktok.com/help/article?aid=10005905
+- Mastercard newsroom interview with Raja Rajamannar (2024): https://www.mastercard.com/news/perspectives/2024/inside-the-science-and-success-of-sound/
+- EBU R 128 s1, version 3 (August 2020), 4-page PDF: https://tech.ebu.ch/docs/r/r128s1.pdf
+- Spotify for Artists, "Loudness normalization": https://support.spotify.com/us/artists/article/loudness-normalization/
+- Westwood One on the Veritonic Audio Logo Index (6 July 2021): https://www.westwoodone.com/2021/07/06/sonic-brands-how-strongly-do-consumers-associate-audio-logos-with-brands/
+- Google Ads help, "About the ABCDs of effective video ads": https://support.google.com/google-ads/answer/14783551
+- AdExchanger on Facebook captions (10 February 2016): https://www.adexchanger.com/digital-tv/facebook-adds-viewable-video-options-automated-captions-autoplay/
+
+### Opened, nothing readable
+
+- TikTok for Business, Kantar sound report (2021). The page returned only share buttons: https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok
+
+### Excerpt only (search excerpt read, page never opened)
+
 - Twenty Thousand Hertz, Netflix episode: https://www.20k.org/episodes/netflix
 - Hollywood Reporter on BRAAAM: https://www.hollywoodreporter.com/news/braaams-beginners-how-a-horn-793220
 - Wikipedia: BRAAAM, Deep Note, Walter Werzowa, NBC chimes, Cog, Surfer, Gorilla, The Epic Split, Dumb Ways to Die, iPod advertising, Synchronization rights
-- TikTok for Business, Kantar sound report (2021): https://ads.tiktok.com/business/en-US/blog/kantar-report-how-brands-are-making-noise-and-driving-impact-with-sound-on-tiktok
-- TikTok Creative Codes (2023): https://ads.tiktok.com/business/library/TikTok_CreativeCodes_May2023.pdf
-- TikTok Commercial Music Library help: https://ads.tiktok.com/help/article?aid=10005905
-- Mastercard newsroom (2024): https://www.mastercard.com/news/perspectives/2024/inside-the-science-and-success-of-sound/
 - Intel support page on the bong: https://www.intel.com/content/www/us/en/support/articles/000015030/programs.html
 - NPR on THX Deep Note (2015) and on trailer terms (2012)
 - MacRumors / Cult of Mac on Jim Reekes (2018)
 - Mental Floss / PopSci on the Windows 95 sound
 - Engadget / Classic FM on the Zimmer Netflix ident (2020)
-- Westwood One and PR Newswire on Veritonic Audio Logo Index (2021)
+- PR Newswire on Veritonic Audio Logo Index (2021)
 - IPA and MassiveMusic "Sound Science" (2025); System1 blog on music
-- Google Ads help and Think with Google ABCD playbook (2022)
-- AdExchanger / 3Play Media on Facebook captions (2016)
+- Think with Google ABCD playbook (2022); YouTube ABCD page; eMarketer on Meta
+- 3Play Media on Facebook captions (2016)
+- TikTok performance-ads creative guide (2025)
 - AdForum credits for Honda "Cog"; British Arrows credits for Honda "Choir"
 - Headliner on Factory and John Lewis; Shots on Anthony Moore; Spitfire Audio on Johnnie Burn
 - D&AD and Marketing Week on Sony "Balls"; Marketing Week on Cadbury "Gorilla" and Guinness "Surfer"
@@ -454,7 +560,8 @@ None were read in full. These are the pages whose search excerpts were used (all
 - Designing Sound interview with Bryan Jerden (2012); Fault Magazine on trailer audio
 - The Ringer (2017) and Variety (2021) on trailer covers
 - Violet Recording and Ableton on trailer sound making
-- EBU R 128 and R 128 s1; ATSC A/85; NAB CALM Act guide; Spotify loudness page; YouTube stable volume help page; Telos on AES TD1008
+- EBU R 128 main document; ATSC A/85; NAB CALM Act guide; YouTube stable volume help page; Production Advice on YouTube loudness; Telos on AES TD1008
+- Music Business Worldwide on Meta's Sound Collection; Third Chair on master use licences
 - Voices, Backstage, VoiceBros, Killerspots on voice-over; Gearspace and Sound on Sound on ducking
 - Stereogum on the McDonald's jingle dispute; Marketplace and 20k on HBO
 
@@ -462,7 +569,10 @@ None were read in full. These are the pages whose search excerpts were used (all
 
 ## Not reached
 
-- **Every page in full.** The session network refused all direct fetches. To upgrade items to [S], allow fetching or run again after Firecrawl credits reset (2026-12-04 14:16 UTC).
+- **The pages behind 38 items.** The page reader ran out of credits after nine pages on 2026-12-04. Credits reset 2026-12-05 14:16 UTC. Read next, in this order: ATSC A/85 and the NAB guide (item 47); YouTube's help page (48); the TikTok and Kantar blog post (41); 3Play Media or Facebook's own 2016 post (43); PC Gamer, Filmmaker Magazine and Designing Sound (33, 36, 40); NPR and Hollywood Reporter on trailers (32, 35); 20k on Netflix (1, 2); VoiceBros (28); the sync licence pages (49); then the ad case pages.
+- **The refutation pass.** No second independent source was searched for any rule. See "Refutation notes" for the little the read pages show.
+- **The completeness check.** Nothing was searched on Cannes Lions Film Craft or Entertainment Lions for Music, D&AD, British Arrows Craft, Music+Sound Awards, Ciclope, the sound houses, the trailer houses, the audio-branding firms, System1, IPA, Binet and Field, Kantar or Ehrenberg-Bass. Items 51-54 were added only because the pages already read supported them. They are not the result of a canon search.
+- Rules the field probably treats as canon and this file lacks. All [K], from memory, unchecked; do not use until sourced: test a sonic asset for fame and uniqueness before relying on it (Romaniuk; partly covered by 52); pick music for fit and emotion, since System1 and IPA link emotional response to long-term effects; involve the sound designer and composer before the edit locks (a common complaint in ad sound-house interviews); keep one sonic identity across years rather than a new track per campaign; record or design foley bigger than life for food and drink; mix for the phone speaker first on social cuts.
 - Kantar's own work on sound-on versus sound-off (only the TikTok-commissioned study found).
 - Binet and Field's own text on music and emotion (IPA); Binet and Müllensiefen 2013 original.
 - amp, Sixième Son, DLMDD and Made Music Studio's own guidance on logo length and note count. Joel Beckerman's "The Sonic Boom": only the "boom moment" idea and his "sonic trash" warning were seen. Working range from general blogs: 2-4 seconds, 3-6 notes (weak sources).

@@ -13,11 +13,19 @@ borrow, never a film to copy. For a whole piece in one director's manner, use th
 | `light.md` | DP | 62: faces, rooms and windows, night and fire, daylight, colour, texture and exposure. Each has a prompt line | 57 |
 | `editing.md` | Editor, Sound | 66: where to cut, rhythm with measured numbers, kinds of cut, sound in the cut, openings and trailers, action, working method | 61 |
 
-**Sound, draft level (added 2026-12-04):** `sound-film.md` (56 techniques, toolkit table, 19 corrections) and
-`sound-ads.md` (50 techniques for sonic branding, ads, trailers and short social video, 17 corrections). In both,
-**no page was opened**: every line is [S, excerpt], read only from search results, because page reads were blocked
-that day. Treat them as leads and check a line on its page before quoting a number or a name. A verification pass
-is planned; animation sound is not written yet.
+**Sound (added 2026-12-04, partly verified the same day):**
+
+| File | For | Techniques | Read on the page | Still excerpt only |
+|---|---|---|---|---|
+| `sound-film.md` | Sound, Director | 66 | 22 [S] + 7 mixed | 37 |
+| `sound-ads.md` | Sound, Editor (ads, trailers, social) | 54 | 10 [S] + 2 [S2] + 5 mixed | 36 |
+| `sound-animation.md` | Sound (animation, children's series) | 52 | 29 re-read [S] + 14 [S1] | 7 |
+
+Each file opens with "Top rules, verified": start there. The check was cut short twice by the page reader's daily
+allowance, so a second independent source was searched for none of the rules; "confirmed by N" counts only pages
+read. Numbers in an excerpt-only item are unchecked: do not print them. In `sound-animation.md` the section on
+young children is one maker's taste plus one small study, not research-backed guidance, and the "Candidates from
+the canon" list is from memory except Carl Stalling.
 
 **Status marks inside the files:** [S] a source was read and says it · [S, excerpt] / [S2] only an excerpt or a
 secondary page quoting the primary was read · [V] a video or page exists, content not read · [K] from knowledge,

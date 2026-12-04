@@ -2,11 +2,46 @@
 
 Reference for the Sound department of an AI film crew (short films and reels, 15-180 s; audio lines inside video-generation prompts).
 
-**Read this first: how far the sources were checked.** In this session only web search worked. Every direct page read failed (filmsound.org, transom.org, designingsound.org, wikipedia.org and web.archive.org were blocked by the session network; Firecrawl had no credits; the Perplexity reader gave a network error). So **no item below is a full [S]**. The best mark here is **[S, excerpt]**: a search excerpt of the named page was read, not the whole page. Quotes are copied from those excerpts and are under 20 words. Each item says whether the excerpt is the maker's own words or someone's report or analysis.
+**Read this first: how the file was checked.** The first pass used search-engine excerpts only. On 2026-12-04 an independent fact-check pass opened pages with Firecrawl. Eight pages were read in full: Randy Thom's essay "Designing a Movie for Sound" (on filmsound.org and on A Sound Effect), Walter Murch's Transom text ("Womb Tone" and "Dense Clarity – Clear Density", with his answers to readers), the full text of Michel Chion's "Audio-Vision", the filmsound.org worldizing page, the filmsound.org 1997 glossary, and two Paul Ottosson interviews on The Hurt Locker. Then the Firecrawl daily credit ran out (it resets on 2026-12-05 at 14:16 UTC). No other page was opened and no new search could run.
 
-Status marks: [S] = source read in full (none in this file) · [S, excerpt] = only a search excerpt was read · [V] = a known video/page exists, content not read · [K] = own knowledge, unchecked.
+What this means:
+- 12 of the 56 original items are now **[S]**: 1, 2, 3, 4, 5, 6, 22, 34, 45, 46, 51, 54.
+- 7 items are **mixed**: the principle is [S] from a read page, the film anecdote is still [S, excerpt]: 9, 23, 27, 29, 31, 32, 38.
+- 37 items are still **[S, excerpt]** only. Their quotes come from search excerpts and were not checked.
+- 10 new items (57 to 66) were added from the pages read. All are [S].
+- Nothing was dropped: no page read contradicted an item outright. Four wordings were wrong and were fixed in place (items 1, 2, 22, 51; see Corrections).
+- The refutation pass (a second independent source for each key rule, and a search for disagreement) could only use the eight pages read. Where this file says "confirmed by N", N counts pages read in full, not excerpts.
+
+Status marks: [S] = page read in full and it says this · [S, excerpt] = only a search excerpt was read · [S2] = a secondary page quoting the primary (none used in this pass) · [V] = a known video/page exists, content not read · [K] = own knowledge, unchecked · DROPPED = moved to Corrections (none in this pass).
 
 Already known and not repeated here: Murch's "two and a half" rule, the five-layer ceiling, J-cut and L-cut, silence before a hit.
+
+---
+
+## Top 12 rules, verified
+
+These are the rules with the strongest support from pages read in full on 2026-12-04. "Use" is for a 15-180 s AI-made film or reel.
+
+1. **Decide whose ears we have in every shot** (item 22). Confirmed by 3 independent sources: Ottosson (two separate interviews), Thom ("pov" sequences), Chion (point of audition, null extension). Use: write the listener first; closeness, muffling and level follow from it.
+2. **Starve the eye** (items 2, 7). Confirmed by 2 independent sources: Thom, and Murch on "see it = hear it" films. Use: one shot per piece where the image hides the source (dark, back, door, fog) and the sound tells it.
+3. **Design the film for sound before the shots are fixed** (items 3, 60). Confirmed by 2 independent sources: Thom's essay, and Ottosson, who was hired before a frame was shot. Use: the Sound department marks "sound leads" shots before the shot list is locked.
+4. **Silence is built, and it is a contrast** (items 29, 31, 62). Confirmed by 2 independent sources: Chion and Murch. Rydstrom and Nolan agree in excerpts only. Use: never prompt "silence" alone; name what remains and put noise before it.
+5. **Cut hard from loud to quiet** (item 32). Single read source (Murch, Apocalypse Now); Gravity is excerpt only. Use: put the drop on a cut, as the opener or closer of a reel.
+6. **Give scene music and voices a real space; keep the background soft-edged** (items 34, 66). Confirmed by 2 pages, both Murch's own words, plus engineer Nick Peck quoted on one of them. Use: write the device and the distance ("small radio, next room"), so speech stays in focus.
+7. **The sync point matters more than the real source** (items 5, 65). Single source (Chion, who coined synchresis); Murch's foreword endorses the term. Use: name the frame event each key sound lands on; plan 2-4 hard sync points per piece.
+8. **Render the feeling, not the acoustics** (items 4, 6, 61). Single source (Chion). Use: write weight, material and effect on the body, then the sound.
+9. **A "wrong" sound on purpose can carry the inner story** (item 27). Single read source for the principle (Murch); the fan and helicopter account is excerpt only. Use: lay the sound of a memory over a similar-looking object.
+10. **Keep coded sounds apart** (item 1). Single source (Murch). Use: when a spoken line matters, put only tone, air and music under it; no second voice, no alarm.
+11. **Let characters listen, and let one sound change over time** (items 57, 58). Single source (Thom). Use: add one beat where the character stops and hears something; let one sound return changed at the end.
+12. **Off-screen sound can hold the real event** (items 36, 46, 59). The principle is confirmed by 2 read sources: Thom ("what should be heard rather than seen") and Chion (acousmatic sound). Burn's "Film 1 and Film 2" wording is excerpt only. Use: calm picture, event beyond the frame, nobody on screen reacts.
+
+Named rules that this pass could not confirm on a page (they stay [S, excerpt]): the phrase "sonic envelope" (A Quiet Place), Burn's "Film 1 and Film 2", Burtt's "organic" quotes, Rydstrom's contrast line, Boyes's story line. Use them as ideas; do not quote them as checked.
+
+Disagreement found in the pages read:
+- Dialogue. Chion describes cinema as "vococentric": the voice is nearly always privileged. Thom attacks "wall-to-wall dialog" because it leaves no room for sound. Both hold: keep the story line clear (item 56) and leave beats without speech (item 60).
+- Worldizing. Murch says digital reverbs now do the job easily; the rule for prompts is the described space, not the 1973 method.
+- The unseen voice. Chion says multitrack cinema has fewer acousmêtres and that the device is on "shakier ground".
+- No source read disagreed with point-of-view sound, with contrast, or with starving the eye. That is weak evidence: no search for critics could run.
 
 ---
 
@@ -15,44 +50,44 @@ Already known and not repeated here: Murch's "two and a half" rule, the five-lay
 ### 1. Principles
 
 **1. Encoded vs embodied sound — Walter Murch**
-Sound runs on a spectrum. Speech is "encoded" (it carries a code you must decipher), music is "embodied" (felt directly). Sound effects sit in between and can lean either way; a doorbell is an effect that works like a word.
-Film: essay "Dense Clarity, Clear Density"; examples from Apocalypse Now.
+Sound runs on a spectrum. Speech is "encoded" (it carries a code you must decipher), music is "embodied" (felt directly). Most sound effects fall mid-way; Murch calls them "sound-centaurs", "half language, half music". Some effects work almost like words: his example is a door-knock that says "Someone's here!".
+Film: lecture "Dense Clarity – Clear Density" (Transom, 2005); examples from Apocalypse Now, THX 1138, The Godfather.
 Use: for each beat choose which end leads. If a line of speech matters, keep the other layers at the embodied end (tone, music), not other "coded" sounds such as a second voice, a phone ring or a siren.
 Prompt line: "One clear spoken line; under it only a soft low room tone, no other voices, no alarms."
-[S, excerpt] (report of Murch's own essay) https://designingsound.org/2009/10/15/walter-murch-special-womb-tone-and-dense-clarityclear-density/ · original essay: https://transom.org/2005/walter-murch/ [V]
+[S] (Murch's own text, read in full on 2026-12-04) https://transom.org/2005/walter-murch/ · the Designing Sound report was not opened [S, excerpt] https://designingsound.org/2009/10/15/walter-murch-special-womb-tone-and-dense-clarityclear-density/ · Corrected: the earlier "doorbell" example is not in the essay; Murch's example is a door-knock.
 
-**2. "Starve the eye to energize the ear" — Randy Thom**
-If the picture holds back information, the audience starts listening. Thom's essay puts it as starving the eye to energize the ear, and the reverse.
-Film: essay "Designing a Movie for Sound" (written mid-1990s, printed in Iris no. 27, 1999).
+**2. Starve the eye — Randy Thom**
+If the picture holds back information, the audience starts listening and imagining. Thom's exact sentence: "Starving the eye will inevitably bring the ear, and therefore the imagination, more into play." His section title is "Starving The Eye, The Usefulness Of Ambiguity". He lists ways of "withholding information": darkness, long and short lenses, slow motion, odd angles, black and white.
+Film: essay "Designing a Movie for Sound" (Thom says he wrote it in the mid-1990s; the web text is copyright 1999).
 Use: plan at least one shot per short where the image hides the source (darkness, a back, a closed door, fog) and the sound tells the story.
 Prompt line: "Dark hallway, nothing visible; slow footsteps on wood approach from the left, a key turns."
-[S, excerpt] (summary of Thom's own essay, wording not checked against the original) https://www.asoundeffect.com/designing-a-movie-for-sound/ · original: https://filmsound.org/articles/designing_for_sound.htm [V]
+[S] (Thom's own essay, read in full on two hosts) https://filmsound.org/articles/designing_for_sound.htm · https://www.asoundeffect.com/designing-a-movie-for-sound/ · Corrected: the popular wording "to energize the ear" is not in the essay. The Iris no. 27 print reference was not checked.
 
 **3. Design the shot so sound has room — Randy Thom**
-Sound is not something added at the end. Thom names kinds of shot that help it: extreme long shots, where one can "hear the fullness or emptiness of a vast landscape", and shots with both dynamics and mystery. He also says audiences read sound with emotion, not intellect.
-Film: same essay; his later "Notes on Designing Visuals for Sound".
+Sound is not something added at the end. Thom's proposal is "to design the film with sound in mind", so that sound can influence the other crafts. He names kinds of shot that help it: extreme long shots, where one can "hear the fullness or emptiness of a vast landscape", very long or very short lenses, slow motion, Dutch angles and moving cameras. He writes that "Most of the great sound sequences in films are 'pov' sequences." He also says audiences read sound with emotion, not intellect, and credits Alan Splet with the line that sound "is a heart thing".
+Film: same essay; his later "Notes on Designing Visuals for Sound" (not opened).
 Use: the Sound department speaks before the shot list is locked. Ask for one wide, quiet shot and one ambiguous shot; mark them "sound leads".
 Prompt line: "Extreme wide desert shot; only wind across sand and one distant engine, very small in the space."
-[S, excerpt] (Thom's own essay, via excerpts) https://people.willamette.edu/~gorr/classes/ids252/lectures/DesigningSoundRandyThom.pdf · https://randythom.blog/2021/05/01/notes-on-designing-visuals-for-sound/
+[S] (Thom's own essay, read in full) https://filmsound.org/articles/designing_for_sound.htm · not opened: https://people.willamette.edu/~gorr/classes/ids252/lectures/DesigningSoundRandyThom.pdf · https://randythom.blog/2021/05/01/notes-on-designing-visuals-for-sound/ [S, excerpt]
 
 **4. Added value — Michel Chion**
-A sound adds information and feeling to an image in such a way that the audience believes it was already in the picture. This is why good sound work looks unnecessary.
+A sound adds information and feeling to an image in such a way that the audience believes it was already in the picture. Chion's glossary: the value with which a sound enriches an image so that the meaning seems to come "naturally" from the image itself. This is why good sound work looks unnecessary.
 Source: "Audio-Vision" (English translation by Claudia Gorbman, 1994).
 Use: for every shot ask what the sound should make the picture mean (heavy or light, wet or dry, safe or unsafe) and write that, not just "sound of X".
 Prompt line: "The door closes with a heavy, final, vault-like thud."
-[S, excerpt] (Chion's own text, via a course PDF excerpt) https://span2910.commons.gc.cuny.edu/wp-content/blogs.dir/8374/files/2019/08/Chion_Michel_Audio-Vision-edited.pdf
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · the course PDF was not opened: https://span2910.commons.gc.cuny.edu/wp-content/blogs.dir/8374/files/2019/08/Chion_Michel_Audio-Vision-edited.pdf
 
 **5. Synchresis — Michel Chion**
-When a sound and a visual event happen at the same instant, the mind welds them together, even if the sound is not the "real" one. Chion: "the spontaneous and irresistible weld" between what is heard and what is seen.
+When a sound and a visual event happen at the same instant, the mind welds them together, even if the sound is not the "real" one. Chion: "the spontaneous and irresistible weld" between a sound and a visual event that occur at the same time. He adds that the join "results independently of any rational logic". A Star Wars example from the same book (given under added value): with Ben Burtt's door sound over a straight cut from a closed door to an open one, viewers "think they see the door slide open".
 Use: this is the licence for every substitute sound in this file. In AI video, a hard sync point (hit, step, door) matters more than a realistic source. Name the frame event the sound must land on.
 Prompt line: "A sharp wooden crack exactly on the moment the fist lands."
-[S, excerpt] (Chion quoted in an article) https://econtact.ca/19_2/basanta_synchresis.html
+[S] (Chion's own book, full text read; quote exact) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · the article was not opened: https://econtact.ca/19_2/basanta_synchresis.html
 
 **6. Rendering, not reproduction — Michel Chion**
 Film sound is chosen to convey the feeling of an event, not to copy its real acoustics. The glossary wording: sounds used "to convey the feelings or effects associated with the situation on screen".
 Use: describe the effect on the body (weight, speed, pain, cold), then pick the sound. A fall can be a bass drop plus cloth, not the real small thump.
 Prompt line: "His fall lands as a deep, heavy body thud with a rush of cloth."
-[S, excerpt] (glossary paraphrase of Chion, not his own sentence) http://filmsound.org/presentation/1997.htm
+[S] (glossary page read in full; the wording is the site's paraphrase of Chion, not his own sentence. His book has a chapter "The Real and the Rendered", which this pass located but did not read closely) http://filmsound.org/presentation/1997.htm
 
 **7. Do not duplicate the eye with the ear — Robert Bresson**
 Bresson's notes: "What is for the eye must not duplicate what is for the ear." And: when a sound can replace an image, cut the image or neutralise it. He calls the ear "profound and inventive"; a locomotive's whistle gives us a whole station.
@@ -71,13 +106,31 @@ Use: test each sound choice with one question: does it only repeat the picture (
 Burtt builds unreal things from real recordings. His own words: "The organic nature of the sound is the defining basis for everything done in Star Wars." And on The Phantom Menace: rarely a sound "that doesn't have a real or organic component to it".
 Use: describe imaginary sounds (robot, creature, magic, UI) through a real-world source. Models and listeners both accept them more easily.
 Prompt line: "The robot's motor sounds like an old hand-cranked generator, worn and slightly uneven."
-[S, excerpt] (Burtt's own words in interviews) https://starwars.com/news/empire-at-40-ben-burtt-interview · https://www.pitt.edu/~kloman/burtt.html
+[S, excerpt] (Burtt's own words in interviews; pages not opened, quotes unverified) https://starwars.com/news/empire-at-40-ben-burtt-interview · https://www.pitt.edu/~kloman/burtt.html · Related [S]: Ottosson says a realistic film has to stay "very, very organic" (https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847), and Murch built a field of crickets "layer by layer" from single recorded crickets (https://transom.org/2005/walter-murch/).
 
 **10. If it is not story, it is not in the track — Christopher Boyes**
 Boyes, on the discipline of mixing: "it's not part of the story, it doesn't belong in the track."
 Film: Avatar films.
 Use: the last pass on any sound plan is deletion. For each layer ask what story fact or feeling it carries. If none, cut it.
 [S, excerpt] (Boyes's own words; context of the sentence not read) https://www.mixonline.com/?p=137705
+
+**57. Let the characters listen — Randy Thom**
+Thom's heading: characters need to have "the opportunity to listen". When a character reacts to a sound, we learn who they are, just as we do when they look at something. He traces the Apocalypse Now mix back to the script, which gave the characters time to listen to the world around them.
+Film: essay "Designing a Movie for Sound"; Apocalypse Now as his example.
+Use: in any piece over 20 s, give one beat where the character stops, turns the head and hears. It tells the model, and the viewer, that the sound matters.
+Prompt line: "She stops and listens; far off, a dog barks twice, then nothing."
+[S] (Thom's own essay, read in full) https://filmsound.org/articles/designing_for_sound.htm
+
+**58. A sound that changes over time is worth more than a good sound — Randy Thom**
+Thom: a single sound has limited value, but "when a sound changes over time in response to elements in the larger story, its power and richness grow exponentially." His example: a mill's metal shear turns into the click-clack of a train across a time cut.
+Use: pick one sound and bring it back changed: nearer, slower, cleaner, or turned into another sound on the cut. In a 30 s film this can be the whole sound arc.
+Prompt line: "The steady clank of the factory press slowly becomes the click-clack of train wheels."
+[S] (Thom's own essay, read in full) https://filmsound.org/articles/designing_for_sound.htm
+
+**60. Leave room: no wall-to-wall dialogue, no "100% theory" — Randy Thom**
+Thom warns that "wall-to-wall dialog" makes it nearly impossible to hear anything else. He also names the "100% theory": each department assumes that making the film work is all its own job, and the result is a logjam of sound and image fighting for attention.
+Use: for each shot decide which one department leads (picture, voice, music or effects) and thin the others. Do not let voice-over run under every second of a reel.
+[S] (Thom's own essay, read in full) https://filmsound.org/articles/designing_for_sound.htm
 
 ### 2. Building a sound from layers
 
@@ -161,18 +214,18 @@ Prompt line: "Heavy stone lid scrapes open with a gritty ceramic grind."
 ### 3. Perspective and subjectivity
 
 **22. Always play the sound from the person you are with — Paul N.J. Ottosson**
-Ottosson: "we always played it from the perspective of the person we were with." He also kept it organic, with no "cool" over-the-top effects, and described a blast as something that kills by expanding air, so it is felt more than heard. The film gains suspense by holding back the expected movie explosion.
+Ottosson: "we always played it from the perspective of the person we were with." In a second interview: every cut was "played and mixed of the perspective of the person we were with". He kept it organic, with no "cool" over-the-top effects, because a showy sound would remind you that you are watching a movie. A blast kills by a shock wave of expanding air, so the victim feels it and is dead before the sound arrives. He played the first explosion that way, then returned to real sound as the others heard it. He calls this the hardest part: at every cut, where are we and how does this person perceive it?
 Film: The Hurt Locker (2008).
 Use: before writing any sound, write whose ears we have in this shot. Distance, muffling and loudness follow from that.
 Prompt line: "Heard from inside the helmet: his own breathing close and loud, the street muffled and far."
-[S, excerpt] (Ottosson's own words) https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847 · https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/
+[S] (Ottosson's own words, both pages read in full; quotes exact) https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847 · https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/ · Removed: an earlier line about "holding back the expected movie explosion" was this file's own gloss, not on either page.
 
 **23. The "sonic envelope" — John Krasinski, Erik Aadahl, Ethan Van der Ryn**
 Early on they decided to build a "sonic envelope" for the deaf daughter's point of view. With her cochlear implant on, the audience hears a low hum. Inside that envelope is a second one: complete silence, when she switches it off. A Neumann KU 100 binaural head is named for defining the implant sounds.
 Film: A Quiet Place (2018).
 Use: give one character a private sound state and cut into it hard, on a close-up. State it as a switch: world sound off, inner sound on.
 Prompt line: "Cut to her hearing: all outside sound drops away, leaving a faint low hum and her heartbeat."
-[S, excerpt] (makers' own words in press interviews) https://www.motionpictures.org/2018/04/the-a-quiet-place-sound-design-that-makes-audiences-afraid-of-their-own-noise/ · https://studiodaily.com/2018/04/sound-editors-ethan-van-der-ryn-erik-aadahl-quiet-place-s-seriously-scary-silent-sonic-experience
+[S, excerpt] (makers' own words in press interviews; pages not opened, so the phrase "sonic envelope" is still unverified) https://www.motionpictures.org/2018/04/the-a-quiet-place-sound-design-that-makes-audiences-afraid-of-their-own-noise/ · https://studiodaily.com/2018/04/sound-editors-ethan-van-der-ryn-erik-aadahl-quiet-place-s-seriously-scary-silent-sonic-experience · [S] support for the principle: Chion names the same device "null extension", where the sound world shrinks to what one character hears, and "internal sound" (breathing, heartbeat) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
 
 **24. Sound from inside the body — Nicolas Becker**
 Becker put sensitive mics on Riz Ahmed's body (chest, for breath and pulse-like sounds), on foley artist Heikki Kossi and on himself. He names a DIY stethoscope mic, hydrophones, contact mics, accelerometers and geophones. Mics were also placed inside a mouth and inside skulls and helmets.
@@ -200,7 +253,7 @@ In the opening, Willard looks at a ceiling fan but hears a helicopter. The idea 
 Film: Apocalypse Now (1979).
 Use: attach the sound of the thing the character cannot forget to a similar-looking object in the present. One such swap can carry a whole backstory in a 30 s film.
 Prompt line: "The ceiling fan turns silently; over it, slow heavy helicopter blades thump, dreamlike and far."
-[S, excerpt] (Murch's and Randy Thom's own accounts) https://cinemontage.org/walter-murch-apocalypse-now/ · https://blog.frame.io/2021/07/14/art-of-the-cut-audio-design-skywalker-sound-randy-thom/
+[S, excerpt] for the fan and helicopter account (Murch's and Randy Thom's own accounts; pages not opened) https://cinemontage.org/walter-murch-apocalypse-now/ · https://blog.frame.io/2021/07/14/art-of-the-cut-audio-design-skywalker-sound-randy-thom/ · [S] for the principle: Murch writes of sounds that "may be 'wrong' in the literal sense" but work as sonic metaphors, and warns that in most films everything is "see it = hear it" https://transom.org/2005/walter-murch/
 
 **28. A constant inner sound that music covers — Julian Slater**
 The film is heard from Baby's point of view: whenever he is not listening to music, the audience hears his tinnitus.
@@ -216,7 +269,7 @@ Nolan says the quiet at the Trinity test is "a very, very complicated set of atm
 Film: Oppenheimer (2023).
 Use: never write "silence" alone. Write what remains (breath, cloth, a far hum). For far events let light come first and sound arrive late. Plant a sound early and reveal its source later.
 Prompt line: "Blinding flash in near silence: only breathing and cloth rustle; seconds later a huge rolling shock-wave boom."
-[S, excerpt] (Nolan's and King's own words in interviews) https://www.asoundeffect.com/oppenheimer-film-sound/ · https://www.provideocoalition.com/sound-for-oppenheimer/ · https://ca.news.yahoo.com/boldest-sound-oppenheimer-silence-210000937.html
+[S] for the rule that silence must be built: Chion says the impression of silence "does not simply come from an absence of noise" and needs context and preparation https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · Murch: "You have to invoke the possibility of the sound" https://transom.org/2005/walter-murch/ · [S, excerpt] for the Oppenheimer details (Nolan's and King's own words in interviews; pages not opened) https://www.asoundeffect.com/oppenheimer-film-sound/ · https://www.provideocoalition.com/sound-for-oppenheimer/ · https://ca.news.yahoo.com/boldest-sound-oppenheimer-silence-210000937.html
 
 **30. Subtract until every remaining sound is dangerous — Ethan Van der Ryn and Erik Aadahl**
 Van der Ryn: most people think sound work is about how much you add, but here "It was about how much we could take out." Creature vocals were cut back; the clicks are based on animals that echolocate.
@@ -225,18 +278,18 @@ Use: in a suspense short, limit the scene to two or three tiny sounds (floorboar
 Prompt line: "Near silence: bare feet on sand, held breath; one wooden creak sounds dangerously loud."
 [S, excerpt] (makers' own words) https://www.motionpictures.org/2019/01/oscar-watch-a-quiet-places-sound-designers-on/ · https://qz.com/quartzy/1246604/how-the-sound-designers-of-a-quiet-place-created-primal-terror-out-of-total-silence
 
-**31. Contrast: loud only reads next to quiet — Gary Rydstrom**
-Reported view: effective sound design begins with contrast; to make a sound seem loud, sandwich it between quiet sounds; silence can be treated as a type of sound.
+**31. Contrast: loud only reads next to quiet — Michel Chion, Walter Murch; Gary Rydstrom as reported**
+Chion: silence "is the product of a contrast"; the simplest way to get it is to put a noise-filled sequence before it. Murch, on Apocalypse Now, describes cutting from the helicopters to a quiet schoolyard for the "visceral effect of a sudden transition" from loudness to silence. Reported view of Rydstrom (a blog's paraphrase, page not opened): sound design begins with contrast; to make a sound seem loud, sandwich it between quiet sounds.
 Use: mark the loudest moment of the short first, then plan the quiet on both sides of it. In a 15 s reel this is usually one peak only.
 Prompt line: "Very quiet room, then one sudden loud gunshot, then a ringing quiet again."
-[S, excerpt] (a blog's paraphrase of Rydstrom, not his own sentence) https://wrightonfilm.com/2008/10/22/from-here-on-in-absolute-silence/
+[S] (Chion's and Murch's own words, read in full) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · https://transom.org/2005/walter-murch/ · [S, excerpt] (a blog's paraphrase of Rydstrom, not his own sentence; not opened) https://wrightonfilm.com/2008/10/22/from-here-on-in-absolute-silence/
 
-**32. Cut from a crescendo to nothing — Gravity**
+**32. Cut from a crescendo to nothing — Gravity; Apocalypse Now**
 The film opens with an almost uncomfortably loud crescendo over the titles, then cuts to Earth and sudden silence. Sound drops out on wide shots of space and builds back gradually. Composer Steven Price: the score was to be "psychological and emotional", not descriptive.
 Film: Gravity (2013).
 Use: a hard cut from peak loudness to near silence is a reliable opener or closer for a reel. Put it on a cut, never on a fade.
 Prompt line: "Rising roar builds to a peak and cuts instantly to dead quiet on the wide shot."
-[S, excerpt] (analysis plus Price's own words) https://en.wikipedia.org/wiki/Gravity_(soundtrack) · https://www.fast-and-wide.com/more/wideangle/7417-case-study-gravity
+[S, excerpt] for Gravity (analysis plus Price's own words; pages not opened) https://en.wikipedia.org/wiki/Gravity_(soundtrack) · https://www.fast-and-wide.com/more/wideangle/7417-case-study-gravity · [S] for the device: Murch calls his cut from the Valkyries attack to a quiet schoolyard "locational silence"; it also puts the audience with the people about to be attacked https://transom.org/2005/walter-murch/
 
 **33. Dialogue as one more sound: a disputed choice — Christopher Nolan, Richard King**
 Nolan has defended mixing dialogue under or inside effects, using it like a sound effect to show how loud a place is, and says he aims for clarity of story and emotion through picture and sound together. King calls it a visceral, full-body approach. Critics and audiences complained about unintelligible lines, strongly for Tenet; a mixer told Variety that a mix made in a perfect room can translate very differently in other theatres.
@@ -244,28 +297,35 @@ Films: Interstellar (2014), Tenet (2020).
 Use: for shorts watched on phones, do the opposite unless the line is truly disposable: words that carry story stay clear. If a line is buried on purpose, the picture must carry its meaning.
 [S, excerpt] (Nolan's and King's own statements, reported; the complaints are reported too) https://www.yahoo.com/entertainment/nolan-movies-too-loud-look-221533682.html · https://www.gamesradar.com/tenet-sound-audio-issues-christopher-nolan
 
+**62. Suspension: remove the one sound the picture promises — Michel Chion**
+Chion: suspension is when a sound we expect from the scene is suppressed, "either insidiously or suddenly". It leaves a feeling of emptiness or mystery, and viewers often do not notice why. His examples: the spring that stops sounding in The Ballad of Narayama, and the silent snowstorm in Kurosawa's Dreams.
+Use: keep the image moving (wind in hair, rain, a crowd) and take its sound away for a few seconds. Cheaper and stranger than full silence.
+Prompt line: "Snow whips across the frame but the wind is silent; only his slow breathing is heard."
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
+
 ### 5. Ambience and space
 
 **34. Worldizing — Walter Murch**
-Play a finished recording through a speaker in a real place and record it again, so it takes on that place's acoustics. For American Graffiti Murch and Lucas played the radio show from one Nagra in a backyard and recorded it on a second Nagra about fifty feet away, moving the microphone while Lucas turned the speaker through 180 degrees. Lucasfilm says nearly every scene used it. Murch points to Welles's Touch of Evil as an earlier case.
+Play a finished recording through a speaker in a real place and record it again, so it takes on that place's acoustics. For American Graffiti Murch and Lucas played the radio show from one Nagra in a suburban backyard and recorded it on a second Nagra "fifty-or-so-feet away", moving the microphone while Lucas moved the speaker through 180 degrees. They did it twice. In the mix Murch blended the dry studio track with the two worldized tracks: the dry track gives power, the worldized tracks give atmosphere. He says he developed the idea in the late 1960s, and later found that Welles had done a simpler, static version for Touch of Evil. Lucasfilm says nearly every scene used it (page not opened).
+Limit, in Murch's own words: digital reverb units now do this "very easily in the studio"; he still values the hand-made version for its random "truth".
 Film: American Graffiti (1973); also THX 1138 and Apocalypse Now by reputation [K].
 Use: any music or voice that lives inside the scene must be described with its place and device: small speaker, next room, across a car park, drifting in and out.
 Prompt line: "Old rock-and-roll from a car radio across the parking lot, thin, echoing off buildings, drifting with the wind."
-[S, excerpt] (definition from filmsound.org; the backyard account is Murch's own, quoted there) https://filmsound.org/terminology/worldizing.htm · https://www.lucasfilm.com/news/walter-murch-american-graffiti/
+[S] (two pages read in full: the filmsound.org definition, which quotes Murch's interview, and Murch's own Transom text) https://filmsound.org/terminology/worldizing.htm · https://transom.org/2005/walter-murch/ · not opened: https://www.lucasfilm.com/news/walter-murch-american-graffiti/ [S, excerpt]
 
 **35. Room tone as the world itself — Alan Splet and David Lynch**
 Lynch describes the Eraserhead sound not as music but as tones: "room tones, tones of an industrial city". The pair listened to stock effects, then chose to record everything from scratch and re-pitch and re-edit it, close to musique concrète. They worked on the sound for many months.
 Film: Eraserhead (1977).
 Use: give every location one named, pitched tone (radiator hiss, far factory hum, fridge drone). Changing or removing that tone is a story move.
 Prompt line: "Constant low industrial drone and radiator hiss fill the small room; no music."
-[S, excerpt] (Lynch's own description plus journalism) https://www.dazeddigital.com/music/article/35200/1/eraserhead-soundtrack-40th-anniversary · https://en.wikipedia.org/wiki/Alan_Splet
+[S, excerpt] (Lynch's own description plus journalism; pages not opened) https://www.dazeddigital.com/music/article/35200/1/eraserhead-soundtrack-40th-anniversary · https://en.wikipedia.org/wiki/Alan_Splet · Small [S] support: Murch cites the dense background sounds of Eraserhead as effects that act like music https://transom.org/2005/walter-murch/
 
 **36. "Film 1 and Film 2": the film you see and the film you hear — Johnnie Burn and Jonathan Glazer**
 Burn: "We described it as Film 1 and Film 2, the film you see and the film you hear." The picture is a family drama; the sound, all off-screen, is the camp next door. He spent about a year and a half recording on location, wanted it to "feel like a found document", and the set had about 20 hidden microphones. A press headline mentions a 600-page research document.
 Film: The Zone of Interest (2023).
 Use: the strongest tool for a short with a limited image budget. Keep the picture calm and ordinary; put the real event in off-screen sound that no one on screen reacts to.
 Prompt line: "Quiet sunny garden; beyond the wall, faint distant shouting, dogs, machinery and a low furnace roar."
-[S, excerpt] (Burn's own words in interviews; the 600-page figure is a headline only) https://filmmakermagazine.com/?p=123965 · https://www.frieze.com/article/crafting-sound-the-zone-of-interest · https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/
+[S, excerpt] (Burn's own words in interviews; pages not opened on 2026-12-04, so the "Film 1 and Film 2" quote is still unverified; the 600-page figure is a headline only) https://filmmakermagazine.com/?p=123965 · https://www.frieze.com/article/crafting-sound-the-zone-of-interest · https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/
 
 **37. Immersion is credibility, not volume — Johnnie Burn**
 Burn: immersive sound "isn't big wooshing noises and using all the speakers in the room and being very loud, it's about credibility and authenticity."
@@ -279,7 +339,7 @@ Morricone had written music for the long station opening. Leone judged it wrong 
 Film: Once Upon a Time in the West (1968).
 Use: for waiting and tension, choose three or four small repeating sounds, each with its own rhythm, each louder than life. No score.
 Prompt line: "Hot empty station: a rusty windmill squeaks in rhythm, water drips on a hat, a fly buzzes."
-[S, excerpt] (film history sources quoting Simi and Morricone) https://scrapsfromtheloft.com/movies/ennio-morricone-scoring-once-upon-a-time-in-the-west/ · https://www.tcm.com/articles/12473/once-upon-a-time-in-the-west
+[S, excerpt] for the Morricone and Simi stories (film history sources; pages not opened) https://scrapsfromtheloft.com/movies/ennio-morricone-scoring-once-upon-a-time-in-the-west/ · https://www.tcm.com/articles/12473/once-upon-a-time-in-the-west · [S] that the opening runs without music on a few sparse sounds: Chion writes that Leone "made do with the occasional creaking of a weather vane or a noria" (analysis, not Leone's words) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
 
 **39. Place music in the space; let distance set the level — Alfred Hitchcock**
 Almost all sound in the film comes from inside its world. Music drifts across the courtyard; it is made thinner and tinnier as though it came from across the yard, and its source is later shown. Sounds get louder or softer with distance.
@@ -302,6 +362,24 @@ Use: in a tense dialogue or stand-off, pick one small close sound and give it th
 Prompt line: "Silent shop; a candy wrapper slowly uncrinkles on the counter, close and crisp."
 [S, excerpt] (Lievsay's own phrase plus critics' analysis) https://designingsound.org/2007/11/no-country-for-old-men-exclusive-interview-with-sound-designerre-r · https://nofilmschool.com/no-country-sound
 
+**59. Show the source once, then let the sound carry the place; play far against near — Randy Thom**
+Thom: feature a sound over one shot of its source, and then "we never have to see it again"; each time it returns, even low under dialogue, the audience knows what and where it is. He adds that the contrast between a sound heard far away and the same sound close up "can be a very powerful element".
+Use: spend one early shot on the machine, bell or sea. After that, use its sound alone to say "we are still here" or "we are getting closer".
+Prompt line: "The mill's heavy rhythmic pounding, heard faintly from several streets away."
+[S] (Thom's own essay, read in full) https://filmsound.org/articles/designing_for_sound.htm
+
+**64. Two kinds of ambience: the ground and the small touches — Michel Chion**
+"Territory sounds" are continuous and are the place itself (birdsong, surf, church bells). "Elements of auditory setting" are short sounds from a point source that come and go: Chion's examples are a far dog bark, a phone ringing next door, a police siren.
+Use: for each location write one territory sound and two or three intermittent touches. The touches make a generated ambience feel inhabited.
+Prompt line: "Steady evening crickets; now and then a distant dog barks and a phone rings next door."
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
+
+**66. Sonic depth of field — Walter Murch**
+Murch gives the reason for worldizing: it is "the acoustic equivalent of depth of field in photography". Background music that is diffuse has no sharp edges for the ear to catch, so the voice in front stays in focus. Music that is only turned down keeps its edges and fights the dialogue.
+Use: when music or a crowd sits behind speech, ask for it to be distant, echoing and soft-edged, not just quiet.
+Prompt line: "Her voice close and dry; the party music behind is blurred and echoing, as if through two rooms."
+[S] (Murch's own words on two pages read in full) https://transom.org/2005/walter-murch/ · https://filmsound.org/terminology/worldizing.htm
+
 ### 6. Foley and bodies
 
 **42. Foley is a performance to picture — Jack Foley**
@@ -323,19 +401,25 @@ Use: for comedy and brand films without dialogue: mumbled voices as texture, one
 Prompt line: "Indistinct mumbled chatter; her high heels clack sharply on tile; a rubbery door thunk punctuates the gag."
 [S, excerpt] (analysis and encyclopedia summaries) https://philipbrophy.com/projects/mediaarts/modernsoundtrack1/03.html · https://wikipedia.com/wiki/Mon_oncle
 
+**61. Materializing sound indices: how much "matter" a sound carries — Michel Chion**
+These are the details in a sound that make us feel what it is made of and how it is produced: wood, metal, paper or cloth; friction, impact, uneven movement. Many of them pull a scene "toward the material and concrete"; few of them make characters and story feel "ethereal, abstract and fluid".
+Use: a dial for the Sound department. Gritty realism: ask for scrape, breath, cloth, grit, small flaws. Dream, luxury, memory: ask for clean, smooth sounds with those details removed.
+Prompt line: "Every footstep has grit and a slight leather creak; the chair scrapes roughly on stone."
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
+
 ### 7. Sound against or with picture
 
 **45. Anempathetic sound — Michel Chion**
 Sound, usually music inside the scene, that shows "conspicuous indifference" to what is happening, which makes the moment more tragic. Chion's example: a radio keeps playing a happy tune after the person who switched it on has died. The opposite, empathetic sound, matches the mood.
 Use: for a death, break-up or shock, keep a cheerful source running (radio, toy, ringtone) and do not let it react.
 Prompt line: "A cheerful pop song keeps playing from a small kitchen radio over the still, silent room."
-[S, excerpt] (Chion's glossary as reproduced online) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · https://en.wikipedia.org/wiki/Anempathetic_sound
+[S] (Chion's own book, full text read; the definition and the radio example are in his glossary. He notes the effect intensifies emotion and does not freeze it) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · http://filmsound.org/presentation/1997.htm · not opened: https://en.wikipedia.org/wiki/Anempathetic_sound
 
 **46. The acousmêtre: a voice with no body — Michel Chion**
-Acousmatic sound is heard without its cause being seen. An acousmêtre is, in the glossary's words, a kind of invisible voice-character with mysterious powers. The power lasts while the source stays unseen; showing the body ("de-acousmatization") ends it. The usual examples, the Wizard of Oz and Mother in Psycho, are from memory here [K].
+Acousmatic sound is heard without its cause being seen. An acousmêtre is, in the glossary's words, a kind of invisible voice-character with mysterious powers. The power lasts while the source stays unseen; showing the body ("de-acousmatizing", Chion's word for Lang's M) ends it. Murch's foreword to the book gives the usual examples: the wizard in The Wizard of Oz, Hal in 2001 and the mother in Psycho. Limit: Chion himself says multitrack sound puts the acousmêtre "on shakier ground" and that recent cinema has fewer of them.
 Use: keep a threatening or all-knowing speaker off-screen for the whole short, or reveal them only in the last shot.
 Prompt line: "A calm male voice speaks from somewhere unseen in the room, close and dry; nobody is visible."
-[S, excerpt] (glossary paraphrase) http://filmsound.org/presentation/1997.htm · https://en.wikipedia.org/wiki/Acousmatic_sound
+[S] (glossary page and Chion's book, both read in full) http://filmsound.org/presentation/1997.htm · https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · not opened: https://en.wikipedia.org/wiki/Acousmatic_sound
 
 **47. No score: designed sound and the quiet between — Alfred Hitchcock, Oskar Sala, Remi Gassmann**
 The Birds has no conventional score. Bird cries and wing-beats were produced electronically, mostly on Sala's Mixtur-Trautonium, with Gassmann. Bernard Herrmann is credited as sound consultant. Critics stress the screeches and "the eerie quiet in between".
@@ -343,6 +427,18 @@ Film: The Birds (1963).
 Use: for horror and unease, replace music with one slightly unnatural version of a natural sound, and leave gaps.
 Prompt line: "No music. Harsh, slightly electronic bird shrieks and wing-beats swell, then stop dead."
 [S, excerpt] (film history and scholarship; Herrmann's real role is disputed, see Corrections) https://the.hitchcock.zone/wiki/Oskar_Sala · https://core.ac.uk/download/212687589.pdf
+
+**63. Uneven sound brings a still image to life — Michel Chion (temporalization)**
+Sound changes how time is felt in a picture. Chion: a smooth, continuous sound is "less 'animating'" than an uneven or fluttering one. An irregular sound, such as dripping water, keeps the ear on alert. What counts is regularity, more than musical tempo.
+Use: AI shots are often static or slow. Put a slightly irregular sound under them (drips, a flickering tube, uneven wind) to add tension and time. Use a smooth drone when the image should feel frozen.
+Prompt line: "Still room; water drips at uneven intervals, a fluorescent tube flickers and buzzes."
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
+
+**65. Plan the sync points like accents in music — Michel Chion**
+A sync point is a salient moment where a sound event and a visual event meet. Chion compares it to "an accented chord in music". The punch is his emblem: in life it may be silent, on screen the impact sound is close to obligatory.
+Use: mark two to four sync points in a short (a hit, a door, a cut, a title) and give each a clear sound. Let the rest of the track float more loosely.
+Prompt line: "Exactly on the cut to black, one heavy door slam."
+[S] (Chion's own book, full text read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf
 
 ### 8. Music and effects together
 
@@ -367,9 +463,9 @@ Use: choose or generate the track before the video generations. Time shot length
 [S, excerpt] (film history sources) https://www.tcm.com/articles/12473/once-upon-a-time-in-the-west · https://www.Wikipedia.com/wiki/Once_Upon_a_Time_in_the_West
 
 **51. Play every scene as if there will be no music — Paul N.J. Ottosson**
-On The Hurt Locker the sound team did not know which scenes would get music, so each scene had to work with sound alone and sound real.
+Bigelow told Ottosson at their first meeting that she did not intend to have music beyond the credit roll, so it would be up to him "to design the entire thing". He built pacing with placed background sounds "to do what music otherwise would have done". The finished film does have a sparse score (Beltrami and Sanders); Ottosson says it feels powerful because so little music came before it.
 Use: write the sound plan so the short works with the music muted. Music is then a choice, not a patch.
-[S, excerpt] (Ottosson's own account, summarised) https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/
+[S] (Ottosson's own words, both pages read in full) https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/ · https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847 · Corrected: the earlier wording, that the team "did not know which scenes would get music", is not on either page.
 
 **52. Period patina: sound and music as one texture — Ren Klyce and David Fincher**
 For Mank, Klyce booked an empty cinema to make the track "sound old", and Fincher wanted a hissing, crackling track for the period. Klyce says sound and music can co-exist as one texture, and admits deliberately muddying audio frightened him.
@@ -389,7 +485,7 @@ Use: for a series or brand world, generate and save a small house library early 
 Causal listening asks what made the sound. Semantic listening reads its code (speech, alarms). Reduced listening hears the sound itself: volume, pitch, timbre. Sonnenschein uses these in his teaching and built his "Sound Spheres" model on them.
 Use: write each prompt sound in two parts: the cause (what) and the reduced qualities (pitch, length, texture, loudness). Models often miss the second part unless it is written.
 Prompt line: "A door buzzer: harsh, low-pitched, two short bursts, slightly distorted."
-[S, excerpt] (Chion's text and Sonnenschein's own article, via excerpts) https://designingsound.org/2011/05/10/david-sonnenschein-special-sound-spheres/ · Sonnenschein's book steps were not found.
+[S] for Chion's three modes (his own book, chapter "The Three Listening Modes", read) https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf · [S, excerpt] for Sonnenschein (page not opened) https://designingsound.org/2011/05/10/david-sonnenschein-special-sound-spheres/ · Sonnenschein's book steps were not found.
 
 **55. Objects and beds — Dolby Atmos**
 In Atmos a "bed" is channel-based, like wider surround with height. An "object" is a single sound that can be placed and moved freely; the cinema processor decides which speakers play it. Dolby keeps both: beds for wide textures, objects for point sounds.
@@ -406,12 +502,12 @@ Use: reels are heard on phone speakers: little bass, small dynamic range. Keep s
 
 ## Toolkit named by the makers
 
-Only gear and software that a source excerpt names. Nothing here was checked on the maker's full page.
+Only gear and software that a source excerpt names. The Nagra row was checked on the full filmsound.org page on 2026-12-04 and is [S]. One tool was added from a page read: Ottosson says he used "a lot of band compressing" and "MacDSP plug-ins" (his spelling; probably McDSP) on The Hurt Locker [S]. Nothing else here was checked on the maker's full page.
 
 | Tool | Who / where | Mark and source |
 |---|---|---|
 | Kyma (Symbolic Sound) | Ben Burtt, WALL-E's voice; a 2024 interview with Burtt on the maker's site | [S, excerpt] https://news.symbolicsound.com/?p=4035 · https://news.disney.com/fun-facts-wall-e-sound |
-| Two Nagra tape recorders, a speaker and a moving microphone | Murch and Lucas, worldizing for American Graffiti | [S, excerpt] https://filmsound.org/terminology/worldizing.htm |
+| Two Nagra tape recorders, a speaker and a moving microphone | Murch and Lucas, worldizing for American Graffiti | [S] https://filmsound.org/terminology/worldizing.htm |
 | Mixtur-Trautonium | Oskar Sala, bird sounds for The Birds | [S, excerpt] https://the.hitchcock.zone/wiki/Oskar_Sala |
 | ANS synthesizer; EMS Synthi 100 | Eduard Artemyev, Solaris; Stalker | [S, excerpt] https://en.wikipedia.org/wiki/Eduard_Artemyev |
 | Neumann KU 100 binaural head | A Quiet Place, the cochlear-implant sounds | [S, excerpt] https://studiodaily.com/2018/04/sound-editors-ethan-van-der-ryn-erik-aadahl-quiet-place-s-seriously-scary-silent-sonic-experience |
@@ -431,6 +527,16 @@ Not found named by any source in this pass: iZotope RX (one article about Sound 
 
 ## Corrections and myths
 
+Fixed on 2026-12-04 after reading the pages:
+- **"Starve the eye to energize the ear" (item 2).** Not Thom's wording in the essay as read on two hosts. His sentence is: "Starving the eye will inevitably bring the ear, and therefore the imagination, more into play." Use that.
+- **Murch's "doorbell" (item 1).** Not in the Transom text. His example of an effect that works like a word is a door-knock, and footsteps that say "Step! Step! Step!".
+- **The Hurt Locker and music (item 51).** The earlier claim, that the team did not know which scenes would get music, is on neither interview page. Ottosson says Bigelow planned no music beyond the credits when they met; the released film has a sparse score.
+- **The Hurt Locker "holds back the movie explosion" (item 22).** This was the file's own gloss. What Ottosson says: the victim never hears the blast, so he played the shock wave first and the real explosion after.
+- **Worldizing "invented by Murch" (item 34).** filmsound.org calls it a concept created by Murch. Murch himself says he developed it in the late 1960s and later learned that Welles had re-recorded music through an alley for Touch of Evil. Say "named and developed by Murch".
+- **"Sound is a heart thing".** Thom credits this line to Alan Splet. Do not give it to Thom.
+- **Who invented "sound design".** Thom's essay credits the term to both Ben Burtt and Walter Murch. See also the Murch note below.
+
+Earlier notes (from excerpts, not re-checked):
 - **Blaster and the Golden Gate Bridge.** A common story says the blaster came from Golden Gate Bridge cables. The Tufts page says no: it is a hammered wire on a radio tower. Stories of how Burtt found it differ (a search around Los Angeles, or a backpack catching a wire on a hike). https://sites.tufts.edu/starwarssound/?p=11
 - **T. rex roar recipe.** All sources agree on the baby elephant. The low layer is given as a tiger in one source and an alligator in another; one lists all three. Do not state one fixed recipe. The "male dolphin" raptor layer rests on a single secondary source.
 - **Dune sandworm "swallowed microphone".** Headlines say swallowed. The fuller accounts say Mangini half-swallowed a mic or put it in his mouth and inhaled. The "Rice Krispies on sand" story was found only on a student blog: unverified. No source found for a hydrophone in sand or for Kyma on Dune.
@@ -457,21 +563,28 @@ Not found named by any source in this pass: iZotope RX (one article about Sound 
 
 ## Sources read
 
-"Read" here means a search excerpt only. No page was opened in full.
+### Read in full on 2026-12-04 (8 pages)
+
+- https://filmsound.org/articles/designing_for_sound.htm — Randy Thom, "Designing a Movie for Sound" (copyright 1999). Items 2, 3, 57, 58, 59, 60.
+- https://www.asoundeffect.com/designing-a-movie-for-sound/ — the same essay with Thom's note that he wrote it in the mid-1990s. Same text, so it is not an independent source.
+- https://transom.org/2005/walter-murch/ — Walter Murch, "Womb Tone", "Dense Clarity – Clear Density" and his answers to readers. Items 1, 27, 29, 31, 32, 34, 35, 66.
+- https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf — Michel Chion, "Audio-Vision: Sound on Screen", translated by Claudia Gorbman, foreword by Walter Murch (full text; the scan has some OCR errors). Items 4, 5, 23, 29, 31, 38, 45, 46, 54, 61 to 65.
+- https://filmsound.org/terminology/worldizing.htm — definition of worldizing; quotes Murch's interview and Nick Peck. Item 34, 66.
+- http://filmsound.org/presentation/1997.htm — filmsound.org's first glossary of Chion's terms. Items 6, 45, 46.
+- https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847 — Ottosson interview (Martin A. Grove, 18 February 2010). Items 22, 51.
+- https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/ — Ottosson's written answers. Items 22, 51.
+
+### Excerpt only (search excerpt read, page not opened)
 
 - https://designingsound.org/2009/10/15/walter-murch-special-womb-tone-and-dense-clarityclear-density/ — Murch, encoded/embodied spectrum (excerpt)
-- https://filmsound.org/terminology/worldizing.htm — definition of worldizing, Murch's backyard account (excerpt)
 - https://www.lucasfilm.com/news/walter-murch-american-graffiti/ — worldizing used in nearly every scene; Murch's credit on the film
 - https://en.wikipedia.org/wiki/Walter_Murch — first "Sound Designer" credit; 5.1
 - https://cinemontage.org/walter-murch-apocalypse-now/ — Murch on the opening, no fan sound
 - https://blog.frame.io/2021/07/14/art-of-the-cut-audio-design-skywalker-sound-randy-thom/ — Thom on the fan/helicopter idea
-- https://www.asoundeffect.com/designing-a-movie-for-sound/ — Thom's essay, background and "starve the eye"
 - https://people.willamette.edu/~gorr/classes/ids252/lectures/DesigningSoundRandyThom.pdf — copy of Thom's essay (excerpts)
 - https://randythom.blog/2021/05/01/notes-on-designing-visuals-for-sound/ — Thom on shots that help sound
 - https://span2910.commons.gc.cuny.edu/wp-content/blogs.dir/8374/files/2019/08/Chion_Michel_Audio-Vision-edited.pdf — Chion, added value
 - https://econtact.ca/19_2/basanta_synchresis.html — Chion, synchresis
-- http://filmsound.org/presentation/1997.htm — glossary: rendering, acousmêtre
-- https://monoskop.org/images/6/6d/Chion_Michel_Audio-Vision.pdf — Chion glossary: anempathetic sound, audiovisual contract
 - https://www.newleftreview.org/issues/ii104/articles/emma-fajgenbaum-an-aphorist-of-the-cinema — Bresson's lines on eye and ear
 - https://danhowescinephile.blogspot.com/2009/12/critique-conversation-of-blood-how.html — Kurosawa autobiography excerpt
 - https://starwars.com/news/empire-at-40-ben-burtt-interview — Burtt on organic sound
@@ -489,7 +602,6 @@ Not found named by any source in this pass: iZotope RX (one article about Sound 
 - https://musicradar.com/news/dune-sound-designer-reveal-how-created-sound-of-sandworms, https://thewrap.com/dune-sound-mark-mangini-giant-worm-magic-voice, https://www.motionpictures.org/2022/03/dune-oscar-nominated-sound-team-on-sandworms-ornithopters-more/ — Dune
 - https://laist.com/news/entertainment/first-man-created-space-flight-anxiety-with-lion-and-snake-sounds and https://www.asoundeffect.com/first-man-sound/ — First Man
 - https://designingsound.org/2009/08/06/dane-a-davis-special-the-matrix-part-1/ and https://tonebenderspodcast.com/188-the-sound-of-matrix-resurrections/2/ — Dane Davis
-- https://www.hollywoodreporter.com/news/sound-policy-hurt-locker-20847 and https://designingsound.org/2010/03/31/the-hurt-locker-exclusive-interview-with-supervising-sound-editorre-recording-mixer-paul-ottosson/ — Ottosson
 - https://www.motionpictures.org/2018/04/the-a-quiet-place-sound-design-that-makes-audiences-afraid-of-their-own-noise/, https://www.motionpictures.org/2019/01/oscar-watch-a-quiet-places-sound-designers-on/, https://studiodaily.com/2018/04/sound-editors-ethan-van-der-ryn-erik-aadahl-quiet-place-s-seriously-scary-silent-sonic-experience — A Quiet Place
 - https://www.mixonline.com/sfp/films-tv/the-resonating-body-in-sound-of-metal and https://www.yahoo.com/entertainment/sound-designer-nicolas-becker-gets-180032832.html — Sound of Metal
 - https://www.slashfilm.com/958573/gravitys-crew-had-to-get-creative-to-make-sound-work-in-space, https://www.fast-and-wide.com/more/wideangle/7417-case-study-gravity, https://en.wikipedia.org/wiki/Gravity_(soundtrack) — Gravity
@@ -517,16 +629,17 @@ Not found named by any source in this pass: iZotope RX (one article about Sound 
 
 ## Not reached
 
-- **Any full page.** filmsound.org, transom.org, designingsound.org, en.wikipedia.org did not resolve from this session (they need to be allowed in the session's network settings); web.archive.org was refused by the fetch tool; Firecrawl had no credits until 14:16 UTC on 2026-12-04; the Perplexity page reader returned a network error. To raise these items to [S], re-run with those hosts allowed, starting with Thom's essay, Murch's Transom essay, the Chion glossary and the A Sound Effect interviews.
-- Murch's Transom essay itself ("Dense Clarity, Clear Density") and The Conversation.
-- Thom's full essay text (the "starve the eye" sentence is from summaries).
-- Chion: "materialising sound indices" (no definition found); the acousmêtre examples.
-- Sonnenschein's book method; Tomlinson Holman "Sound for Film and Television"; Ric Viers "The Sound Effects Bible"; Vanessa Theme Ament "The Foley Grail" — none reached.
+- **About 37 of the planned 45 page reads.** The Firecrawl daily allowance ran out after eight pages on 2026-12-04; it resets on 2026-12-05 at 14:16 UTC. No other reader was allowed in this pass. To raise the remaining items to [S], re-run and open first: the A Quiet Place pages (item 23, 30), Filmmaker Magazine on Johnnie Burn (36), Sleek (37), A Sound Effect on Oppenheimer (29), the Rydstrom blog (31), NPR on Jurassic Park (13), starwars.com on Burtt (9), Mix on Boyes (10) and on Sound of Metal (24).
+- **The refutation searches.** No search for second sources or for critics could run. The "confirmed by N" notes use only the eight pages read.
+- **The completeness check beyond Thom, Murch and Chion.** Not reached at all: Tomlinson Holman "Sound for Film and Television"; David Sonnenschein "Sound Design"; Ric Viers "The Sound Effects Bible"; Vanessa Theme Ament "The Foley Grail"; the documentary "Making Waves"; MPSE, CAS and AMPS guidance; NFTS, USC and AFI syllabi. Topics these sources are known to stress and this file still lacks [K, unchecked]: the dialogue edit and ADR workflow, room tone fill under every cut, the split into dialogue, music and effects stems, foley's three passes (feet, moves, specifics), recording with perspective (close and distant takes of the same source), and Sonnenschein's exercises. Add them only after a page is read.
+- Thom's later "Notes on Designing Visuals for Sound" and the Iris no. 27 print reference.
+- Murch on The Conversation; the full "Touch of Silence" lecture.
+- Chion's chapter "The Real and the Rendered" was located but not read closely; his notes on Tati's speech were not found by keyword.
 - John Roesch's views on foley; specific props for punches, snow, cloth, horse hooves.
 - Ren Klyce on Fight Club punches and the Social Network club scene.
-- Skip Lievsay's own words on Gravity; Chris Scarabosio; Lon Bender; Eugene Gearty — nothing found.
+- Skip Lievsay's own words on Gravity; Chris Scarabosio; Lon Bender; Eugene Gearty: nothing found.
 - Richard King on recording real Spitfires and his field kit.
 - Johnnie Burn on Under the Skin's recording method in detail.
-- Soundworks Collection videos, Dolby "The Sound of…" episodes, "Making Waves" documentary, Tonebenders and Twenty Thousand Hertz transcripts, MPSE, CAS, BAFTA Guru — known to exist [V], not read.
+- Soundworks Collection videos, Dolby "The Sound of…" episodes, Tonebenders and Twenty Thousand Hertz transcripts, BAFTA Guru: known to exist [V], not read.
 - Cinema loudness practice and the "loudness war" in theatres.
-- Sound motifs and sound bridges with a named origin (only the Oppenheimer stomping motif was sourced).
+- Sound motifs and sound bridges with a named origin (only the Oppenheimer stomping motif was sourced, from an excerpt; Thom's essay gives the idea in item 58).

@@ -1,18 +1,24 @@
 # Handoff log
 
-## 2026-12-04 — Cloud (sound design research, draft level)
+## 2026-12-04 — Cloud (sound design research, partly verified)
 
 **Did:** Tigran asked for the techniques, tools and rules of the best sound designers in film, advertising and
-animation, and to make sure the rules found are the best ones. Two helper passes finished and are saved in
-`film-crew/references/masters/`: `sound-film.md` (56) and `sound-ads.md` (50). Both rest on search excerpts only;
-the README there says so.
+animation, and to make sure the rules found are the best ones. Three files are in
+`film-crew/references/masters/`: `sound-film.md` (66), `sound-ads.md` (54), `sound-animation.md` (52). Each opens
+with "Top rules, verified". Three independent fact-checkers opened source pages: 8 pages for film, 9 for ads,
+3 for animation, plus 3 more through Apify. About 15 wordings and numbers were corrected (for example Thom's
+"starve the eye" sentence, Ipsos 6% not 8%, trailer "silence" is a low filtered bed). `film-crew/SKILL.md` now
+points the Sound department to the three files; the masters README has the counts.
 
 **Left:**
-- Verification pass: open the source pages for the key rules, upgrade or drop marks. Firecrawl's daily allowance
-  returns about 14:16 UTC; WebFetch, web.archive.org and Perplexity were refused by the session network, and
-  filmsound.org, transom.org, designingsound.org and wikipedia did not resolve.
-- Animation sound: the helper stopped at a permission prompt and wrote nothing yet.
-- `film-crew/SKILL.md` does not point the Sound department to these two files yet; add that after verification.
+- The check is not finished, so it is not yet proven these are the best rules. Firecrawl's daily allowance ran
+  out twice (three parallel checkers spend it in minutes; run them one at a time). It resets about 14:16 UTC on
+  2026-12-05. Still to do: read the pages of about 80 excerpt-only items, search a second independent source for
+  the top rules, and compare with the canon (Holman, Sonnenschein, Viers, Ament, Beauchamp, award criteria,
+  trailer houses, research on children and sound). Each file lists this under "Not reached".
+- Apify's `apify/rag-web-browser` reads pages without the allowance, but each page costs a lot of context in the
+  main session, and Tigran declined one of those calls.
+- Tigran has not read the three files.
 
 ## 2026-12-03 — Cloud (film-crew: narrated-reel rules and audience-grab rules)
 
