@@ -1,5 +1,19 @@
 # Handoff log
 
+## 2026-12-04 — Cloud (sound design research, draft level)
+
+**Did:** Tigran asked for the techniques, tools and rules of the best sound designers in film, advertising and
+animation, and to make sure the rules found are the best ones. Two helper passes finished and are saved in
+`film-crew/references/masters/`: `sound-film.md` (56) and `sound-ads.md` (50). Both rest on search excerpts only;
+the README there says so.
+
+**Left:**
+- Verification pass: open the source pages for the key rules, upgrade or drop marks. Firecrawl's daily allowance
+  returns about 14:16 UTC; WebFetch, web.archive.org and Perplexity were refused by the session network, and
+  filmsound.org, transom.org, designingsound.org and wikipedia did not resolve.
+- Animation sound: the helper stopped at a permission prompt and wrote nothing yet.
+- `film-crew/SKILL.md` does not point the Sound department to these two files yet; add that after verification.
+
 ## 2026-12-03 — Cloud (film-crew: narrated-reel rules and audience-grab rules)
 
 **Did:** Tigran asked how the strongest AI films are made, then narrowed to one creator (Instagram @ilyafiltih)

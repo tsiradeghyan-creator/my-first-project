@@ -13,6 +13,12 @@ borrow, never a film to copy. For a whole piece in one director's manner, use th
 | `light.md` | DP | 62: faces, rooms and windows, night and fire, daylight, colour, texture and exposure. Each has a prompt line | 57 |
 | `editing.md` | Editor, Sound | 66: where to cut, rhythm with measured numbers, kinds of cut, sound in the cut, openings and trailers, action, working method | 61 |
 
+**Sound, draft level (added 2026-12-04):** `sound-film.md` (56 techniques, toolkit table, 19 corrections) and
+`sound-ads.md` (50 techniques for sonic branding, ads, trailers and short social video, 17 corrections). In both,
+**no page was opened**: every line is [S, excerpt], read only from search results, because page reads were blocked
+that day. Treat them as leads and check a line on its page before quoting a number or a name. A verification pass
+is planned; animation sound is not written yet.
+
 **Status marks inside the files:** [S] a source was read and says it · [S, excerpt] / [S2] only an excerpt or a
 secondary page quoting the primary was read · [V] a video or page exists, content not read · [K] from knowledge,
 unchecked. Use [V] and [K] lines as leads, not as rules. Each file ends with "Corrections and myths", "Sources
