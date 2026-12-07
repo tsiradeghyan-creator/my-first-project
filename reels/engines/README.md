@@ -1,0 +1,23 @@
+# Code engines for reels and carousels (Maghakian)
+
+Built 2026-12-06/07 in Cloud. Python + Pillow + numpy + OpenCV + ffmpeg, no paid generators.
+The `editor` agent of `.claude/skills/ig-agents` uses these.
+
+## reel/ — beat-locked 1080x1920 reel engine
+- `engine.py` — text/anim helpers (`anim` kinds pop/stamp/left/right/up/cut/fade, `qb()` snaps to the beat grid), clips, grain, brand colours. Set `BPM` for the chosen track.
+- `transitions.py` — seam transitions centred on cuts: flash, whip, iris, portal, paper, zoom, leak, glitch, stripes, wipe, cut.
+- `render.py` — `python3 render.py preview` (contact sheets) / `python3 render.py render` (scene MP4s → video_only.mp4 + events.json). Impact camera (shake + punch-in + RGB split) on `boom/braam/end` events.
+- `audio_mix.py` — music edit on its own beat grid + Freesound CC0 SFX placed by energy peak (AAC priming offset −1024 samples), loudness −14 LUFS.
+- `scenes_example_gaghaparits.py` — the «Գաղափարից մինչև եթեր» reel (v2) as a worked example: copy to `scenes.py` and rewrite.
+- `prep_shots.sh` — example of cutting cinemascope 1080x452 bands from YouTube trailers (crop removes channel logos) with one film grade. Paths inside are examples.
+- `audio/fs-523339.mp3` — "Epic Symphonic Dubstep", SoundFlakes, CC BY 4.0 (credit in caption!). `audio/sfx*/` — CC0 SFX with manifests and credits.
+
+Sound rules from Tigran (2026-12-07): no 8-bit/"Dendy" music, no synth blips or bright chimes ("ծնգլ-ծնգլ"). Trailer-style sound: low hits, braams, sub-booms, risers; few slams.
+
+## carousel-shatter/ — seamless panorama carousel with shattered-glass frames
+- `make.py` — 10 × 1080x1350 slides cut from one 10800px panorama; `shatter()` breaks a real frame into Voronoi glass from an impact point; border shards fly off and cross slide seams. Glyph check for Armenian at the end.
+- `slide1_video.py` — slide 1 as a 6 s video (intact → impact → glass breaks, headline stamps, glass SFX).
+- Needs `frames/` and `mosaic/` with source frames (not committed: footage belongs to the broadcasters).
+
+## fonts/ and logo/
+Montserrat Armenian + Bebas Armenian (from fonter.am), real Maghakian signature logo (light).

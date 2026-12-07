@@ -67,6 +67,7 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | `mini-scenario` | Instagram series: format, episode scripts, calendar, season arc, KPI | For serial content |
 | `anthropic-skills:ani-digital-marketing` | Studio/Ani posts, calendars, bios, press, IMDb, SEO | Knows the studio's facts and voice |
 | `trend-scout` | What is trending worldwide now (formats, audio, AI tools) | Run before planning a content batch |
+| `ig-agents` | The agent team for @maghakianscripts and @ani_maghaqia: ideas from peers' outliers, scripts, edit, weekly analytics, comment replies and keyword DMs | Scheduled Mon/Wed/Fri ideas + Monday analytics; Tigran approves by number |
 | archive: `content-strategy`, `content-engine`, `crosspost`, `content-creator` | | via `skill-library` |
 
 ### Marketing / sales / copy / SEO

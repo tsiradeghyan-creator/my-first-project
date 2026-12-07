@@ -1,0 +1,24 @@
+# Apify for the IG agents — actors, inputs, caps
+
+Account: Free plan, $5 platform credit per month, does not roll over (as of 2026-12). On 2026-12-07 the balance
+was almost empty (~$0.06) until the monthly reset. If a run hits the limit, say so in the summary and fall back to
+web tools; don't retry in a loop. Always pass `callOptions.maxTotalChargeUsd`.
+
+Budget per month on Free: ideas runs 3×/week × 2 pages ≈ $3–3.5 at the caps below, analytics weekly ≈ $0.5.
+If Tigran wants more peers or daily runs, the Starter plan is needed.
+
+| Job | Actor | Input (essentials) | Cap |
+|---|---|---|---|
+| Peer reels (agent 1) | `apify/instagram-reel-scraper` | `username: [peers…]`, `resultsLimit: 8` per account, max 8 accounts per page | $0.15 per page per run |
+| Own posts (agent 4) | `apify/instagram-scraper` | `directUrls: [page URL]`, `resultsType: "posts"`, `resultsLimit: 30` | $0.10 per page |
+| Comments (agent 4) | `apify/instagram-comment-scraper` | `directUrls: [last 10 post URLs]`, `resultsLimit: 50` | $0.10 per page |
+| One post / reel link | `apify/instagram-scraper` | `directUrls: [post URL]`, `resultsType: "posts"`, `resultsLimit: 1` | $0.03 |
+| YouTube metadata/search | `streamers/youtube-scraper` | `searchQueries`, `maxResults: 12` | $0.06 |
+| YouTube video file | `epctex/youtube-video-downloader` | `startUrls`, `quality: "720"`, `storageType: "apify"` — $0.00045 per second of video; full episodes are expensive, prefer trailers/anons | set per job |
+
+Notes
+- Records in a run's key-value store download through the MCP resource read of
+  `https://api.apify.com/v2/key-value-stores/<id>/records/<key>`: it returns a signed URL; fetch that with curl.
+- Instagram CDN links (`videoUrl`, `displayUrl`, `images[]`) download with plain curl from the cloud shell.
+- Speech in a reel: download the video, transcribe locally with faster-whisper large-v3 (`language="hy"`);
+  pass a numpy array, not the file path (PyAV in this image rejects `metadata_errors`).

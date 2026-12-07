@@ -1,5 +1,27 @@
 # Handoff log
 
+## 2026-12-07 — Cloud (IG agent team for two pages)
+
+**Did:** Tigran asked for a system like @harutyunyan_ed's 6-agent Instagram reel (read and transcribed it: editor,
+trend finder, idea writer, scriptwriter, comment replier, analyst; keyword CTA «ՍԻՍՏԵՄ», 17.5 k plays, 552 comments).
+His choices: pages @maghakianscripts + @ani_maghaqia; agents trends+ideas, scriptwriter, editor/designer,
+analytics+comments; automatic on a schedule; free comment/DM tooling.
+- New skill `.claude/skills/ig-agents/` (SKILL.md, page profiles, four agent procedures, apify.md with caps).
+- Data in `ig/`: two boards (Maghakian board lists the four finished pieces from Dec 5–7), `learnings.md` seeded with
+  his corrections (no 8-bit music/chimes, no agency-page footage, keyword CTA, wrong «Բեկորներ» logline on the site),
+  `analytics.md`, `comments/ՍՑԵՆԱՐ.md` (DM text draft for the keyword, needs his approval).
+- Engines committed in `reels/engines/` (beat-locked reel engine, shattered-glass panorama carousel, fonts, logo,
+  CC0/CC BY audio) with a README. Footage not committed.
+- Scheduled tasks: "IG ideas (Mon/Wed/Fri)" 09:36 and "IG analytics + comments (Mon)" 11:13, Yerevan; push on.
+- skill-router map and CLAUDE.md updated.
+
+**Left:**
+- Apify Free has ~$0.06 left until the monthly reset; runs will fall back to web tools until then. $5/month covers
+  the caps in apify.md only just; more peers or daily runs need the Starter plan.
+- The trend-scout run on 2026-12-07 failed with "usage limit reached" (not a code problem).
+- Free automatic DMs need Instagram Graph API setup by Tigran (Meta app in dev mode); ManyChat Free = 25 contacts/month.
+- «Բեկորներ» carousel waits for the correct logline (slides 3–4); approve the ՍՑԵՆԱՐ DM text.
+
 ## 2026-12-04 — Cloud (YouTube kids' style research)
 - Measured 119 top YouTube kids' videos (8 searches, sorted by views) for which cartoon styles reach millions. Saved in memory/youtube-kids-styles-2026-12.md.
 - Main points: songs beat stories about 10x; bright soft 3D leads; faithful painted picture-book also reaches 300 M; tales do best at 6-12 min; Armenian ceiling about 13 M; nothing dark.
