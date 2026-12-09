@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-09 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1209-1…5) and ig/ani_maghaqia/board.md (A-1209-1…5), web research only: Apify at $5.01/$5 until 2026-12-30, Firecrawl daily credits and Perplexity key both failed, memory/trends-radar.md does not exist yet (trend-scout has not written it). Peer handles proposed but not verified. Left: Tigran answers by numbers; then agents 2–3.
+
 ## 2026-12-07 — Cloud (IG agent team for two pages)
 
 **Did:** Tigran asked for a system like @harutyunyan_ed's 6-agent Instagram reel (read and transcribed it: editor,
