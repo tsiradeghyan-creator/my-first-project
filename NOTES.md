@@ -1,5 +1,28 @@
 # Handoff log
 
+## 2026-12-10 — Cloud (short-drama conveyor)
+
+**Did:** Tigran said his time goes into conversations with Claude and asked for a system that carries most of the
+work. He rejected a sales/Gmail system («էս համակարգը ինձ պետք չի») and said he is focused on a short drama: fully
+AI, in generation, casting characters now; his time goes into prompts and generation, edit/sound/subtitles and
+release; own pages (IG, TikTok, YouTube).
+- New skill `.claude/skills/short-drama/` (four gates answered by number: show lock, episode plan, rough cut,
+  release pack; budget mode through `credit cap per episode` in `show.md`).
+- Template `projects/_short-drama-template/` (show, cast, ledger, board, ep01 shots.csv and edit.csv).
+- `tools/shortdrama/sheet.py` (numbered contact sheets, `--video` for takes) and `tools/shortdrama/assemble.py`
+  (edit.csv → 1080x1920 with burned Armenian subtitles, clean version, .srt, -14 LUFS). Both tested on synthetic
+  clips only, not yet on real takes.
+- skill-router map and CLAUDE.md updated. No scheduled tasks created, nothing generated, no credits spent
+  (Higgsfield balance seen: 1,676 credits, Ultra plan).
+
+**Left:**
+- The show itself is not in the repo: Tigran has to give the title, the script (or episode 1) and the character
+  list; then G0 casting sheets. Which show it is was not confirmed (recent Higgsfield runs are 4th-century Armenia
+  stills, 16:9).
+- His credit cap per episode (without it every prompt is still shown before generation).
+- Voice decision (model's own speech, ElevenLabs, or dubbing) and Armenian speech quality are untested.
+- Still open from before: Ulik's four decisions, «Բեկորներ» logline, the ՍՑԵՆԱՐ DM text, the 5+5 IG ideas of Dec 9.
+
 ## 2026-12-09 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1209-1…5) and ig/ani_maghaqia/board.md (A-1209-1…5), web research only: Apify at $5.01/$5 until 2026-12-30, Firecrawl daily credits and Perplexity key both failed, memory/trends-radar.md does not exist yet (trend-scout has not written it). Peer handles proposed but not verified. Left: Tigran answers by numbers; then agents 2–3.
 
