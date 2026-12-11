@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-11 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1211-1…5) and ig/ani_maghaqia/board.md (A-1211-1…5). Apify still over its monthly limit; peers and both own pages measured instead with Firecrawl's ScrapeCreators provider (11 Firecrawl credits in all, noted in ig-agents/apify.md). Peer handles checked (studiobinder ✅, nofilmschool ❌). memory/trends-radar.md still missing. Left: Tigran answers M-1209/A-1209 and M-1211/A-1211 by number; then agents 2–3.
+
 ## 2026-12-10 — Cloud (short-drama conveyor)
 
 **Did:** Tigran said his time goes into conversations with Claude and asked for a system that carries most of the

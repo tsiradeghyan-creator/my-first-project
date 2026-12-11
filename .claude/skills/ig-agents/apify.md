@@ -22,3 +22,10 @@ Notes
 - Instagram CDN links (`videoUrl`, `displayUrl`, `images[]`) download with plain curl from the cloud shell.
 - Speech in a reel: download the video, transcribe locally with faster-whisper large-v3 (`language="hy"`);
   pass a numpy array, not the file path (PyAV in this image rejects `metadata_errors`).
+
+## Fallback when Apify is over its limit (tested 2026-12-11)
+The Firecrawl connector's Alexandria provider `scrapecreators` returns the same fields: `instagram/user-reels`
+(`handle`, `trim: true`; 12 reels with play/like/comment counts) and `instagram/user-posts` (12 posts incl. carousels,
+follower count, `video_url`). Billed about 1 Firecrawl credit per handle (8 handles = 8 credits on 2026-12-11; cache hits are free); run up to 10 handles in one
+`alexandria_library_read` call, then read the retained result with the `firecrawl/bash` capability (jq) instead of
+re-running.
