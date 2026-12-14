@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-14 — Cloud (scheduled IG analytics)
+- First agent-4 run: ig/analytics.md (both pages vs median), 4 patterns in ig/learnings.md, ig/comments/replies-2026-12-14.md (4 Ani comments + 2 old Maghakian questions, 2 variants each), ՍՑԵՆԱՐ-queue.md (0 requests). Apify at hard limit → Firecrawl ScrapeCreators, 22 credits. @maghakianscripts silent 108 days; Ani has an unanswered request for individual screenwriting lessons (11-17). Left: Tigran posts replies, sends Insights screenshot (saves/shares/reach of Ani's 12-09 and 12-12 reels), publishes M-1206-1.
+
 ## 2026-12-14 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1214-1…5) and ig/ani_maghaqia/board.md (A-1214-1…5). Apify still at its hard limit; peers and both pages measured with Firecrawl ScrapeCreators (7 credits). New peer outlier: @ac2.film «Кто создает кино?» 16,240 (≈20× median) — same theme as our ready M-1206-1. @maghakianscripts feed still has nothing after 2026-08-28. memory/trends-radar.md still missing. Left: Tigran answers M/A-1209, -1211, -1214 by number; then agents 2–3.
 

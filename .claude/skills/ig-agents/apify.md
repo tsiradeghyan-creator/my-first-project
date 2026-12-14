@@ -28,4 +28,4 @@ The Firecrawl connector's Alexandria provider `scrapecreators` returns the same 
 (`handle`, `trim: true`; 12 reels with play/like/comment counts) and `instagram/user-posts` (12 posts incl. carousels,
 follower count, `video_url`). Billed about 1 Firecrawl credit per handle (8 handles = 8 credits on 2026-12-11; cache hits are free); run up to 10 handles in one
 `alexandria_library_read` call, then read the retained result with the `firecrawl/bash` capability (jq) instead of
-re-running. Spend log: 2026-12-14 ideas run 7 credits (6 user-reels + 1 user-posts).
+re-running. Spend log: 2026-12-14 ideas run 7 credits (6 user-reels + 1 user-posts); 2026-12-14 analytics run 22 credits (user-posts 3 pages × 2 handles = 6, `instagram/post-comments` first page × 16 posts = 16). Note: user-posts and user-reels return different play counts for the same reel; compare like with like.
