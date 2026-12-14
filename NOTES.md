@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-14 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1214-1…5) and ig/ani_maghaqia/board.md (A-1214-1…5). Apify still at its hard limit; peers and both pages measured with Firecrawl ScrapeCreators (7 credits). New peer outlier: @ac2.film «Кто создает кино?» 16,240 (≈20× median) — same theme as our ready M-1206-1. @maghakianscripts feed still has nothing after 2026-08-28. memory/trends-radar.md still missing. Left: Tigran answers M/A-1209, -1211, -1214 by number; then agents 2–3.
+
 ## 2026-12-11 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1211-1…5) and ig/ani_maghaqia/board.md (A-1211-1…5). Apify still over its monthly limit; peers and both own pages measured instead with Firecrawl's ScrapeCreators provider (11 Firecrawl credits in all, noted in ig-agents/apify.md). Peer handles checked (studiobinder ✅, nofilmschool ❌). memory/trends-radar.md still missing. Left: Tigran answers M-1209/A-1209 and M-1211/A-1211 by number; then agents 2–3.
 
