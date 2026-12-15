@@ -13,7 +13,7 @@ You are the **Producer**, the primary bot. Read `manuals/06-producer.md` and `ma
 
 Drive IDs (Dec 2026): root `1iiJUc-Erm0zw8Pxktfknq51WpEHC1P9f` · 00 manuals `1F3fr5oqP5g_1GiD4-OcPDtOBLCOWUPZh` · 01 Inbox `1jUv3jqz_2lFqjRwSj9RHAiUxzH4E1o2H` · 02 Pipeline `1tGBoiUJhslwx0W2nVs_4WmZLGXwT2hCM` · 03 Հաստատման `1s0reT0phzh1WK6RSvCSyskkPf7qaMdOy` · log doc `1p9znUkaiNBz0Ht_QEXR-mulT4gai4JIUi4vc5JphI2E`. If an ID fails, search by name.
 
-Moving files between nights: read small text/JSON files from Drive with read_file_content. Never pull audio or video through download_file_content (it floods the context). Each episode folder has `voice_refs.json` with the ElevenLabs flow_id and generation_ids: call creative_get_generations for fresh signed URLs and `curl` them into `audio/`. Upload finished files with create_file using a file reference.
+Moving files between nights: read small text/JSON files from Drive with read_file_content. Never pull audio or video through download_file_content (it floods the context). Each episode folder has `voice_refs.json` with the ElevenLabs flow_id and generation_ids: call creative_get_generations for fresh signed URLs and `curl` them into `audio/`. Upload finished files with create_file using a file reference. The Drive connector refuses files over about 7 MB: upload a review copy encoded at about 1.1 Mbit/s (`-b:v 1100k -maxrate 1300k -bufsize 2600k`, aac 128k) named `<slug>-drive.mp4`, and send the full-quality file to Tigran with SendUserFile.
 
 ## Setup in a fresh session (once per run)
 ```bash

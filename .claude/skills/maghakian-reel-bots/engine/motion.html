@@ -419,7 +419,7 @@ function ambient(t) {
   for (let y = -90 + off; y < H; y += 90) for (let x = 0; x < W; x += 90) ctx.fillRect(x, y, 3, 3);
   if (!grain) { grain = document.createElement("canvas"); grain.width = 540; grain.height = 960; }
   const g = grain.getContext("2d"), id = g.createImageData(540, 960), seed = Math.floor(t * 24);
-  for (let i = 0; i < id.data.length; i += 4) { const v = rand(i * 0.37 + seed * 101.3) * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 14; }
+  for (let i = 0; i < id.data.length; i += 4) { const v = rand(i * 0.37 + seed * 101.3) * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 9; }
   g.putImageData(id, 0, 0); ctx.drawImage(grain, 0, 0, W, H);
 }
 

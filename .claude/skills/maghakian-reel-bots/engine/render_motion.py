@@ -146,7 +146,7 @@ def main():
     wav = mix_audio(ep, tl, a.out, base)
     final = os.path.join(a.out, ep["slug"] + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-profile:v", "high", "-pix_fmt", "yuv420p",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M", "-profile:v", "high", "-pix_fmt", "yuv420p",
                     "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
                     "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final + ".part.mp4"], check=True)
