@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8"><title>Storyboard style</title>
+<style>html,body{margin:0;background:#fff;overflow:hidden}canvas{display:block;width:540px;height:960px}</style>
+<style>/*FONTS*/</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/*CORE*/
+// ------------------------------------------------------------ Storyboard style (style test, ep01 beats 1-2)
+const INK = "#2f2f2f", SOFT = "#8c8c8c";
+const PX = 95, PW = 860, PH = 600, PY = 500, DY = 58;            // panel frame
+
+// panels: [start ref, label, shot, note, draw(lt, t)]
+let PANELS = [];
+function setup() {
+  PANELS = [
+    { at: T([1, 1]) - .3, id: "1A", shot: "ԸՆԴՀԱՆՈՒՐ ՊԼԱՆ · 35 մմ", note: "Սեղանին սցենարն է։ Դեռ ոչ ոք չի կարդացել։", draw: p1 },
+    { at: T([1, 4]) - .12, id: "1B", shot: "ՄԻՋԻՆ ՊԼԱՆ · ԹԻԿՈՒՆՔԻՑ", note: "Պրոդյուսերը թերթում է ու հաշվում էջերը։", draw: p2 },
+    { at: T([2, 1]) - .2, id: "2A", shot: "ԽՈՇՈՐ ՊԼԱՆ · ԷՋ", note: "Մեկ էջ սցենար։", draw: p3 },
+    { at: T([2, 5]) - .12, id: "2B", shot: "ԷԿՐԱՆ · PUSH IN", note: "Էջը դառնում է էկրան՝ մոտ մեկ րոպե։", draw: p4 },
+  ];
+}
+
+function header(t) {
+  const a = eOut(prog(t, 0, .5));
+  font(28, 400, MONO); ctx.letterSpacing = "4px";
+  txt("STORYBOARD", PX, 420, INK, "left", a);
+  txt("ՍՑ. 01", PX + PW, 420, INK, "right", a);
+  ctx.letterSpacing = "0px";
+  pencilLine(PX, 444, PX + PW, 444, eOut(prog(t, .1, .8)), 5, INK, 2.2, 1);
+}
+
+// --- panel 1: desk, script stack, eye then red X
+function p1(lt, t) {
+  const p = k => eOut(prog(t, k, .5));
+  pencilLine(PX + 40, PY + 360, PX + PW - 40, PY + 372, p(T([1, 1]) - .25), 11, INK, 3.4);         // desk edge
+  hatch(PX + 40, PY + 372, PW - 80, 90, p(T([1, 1])), 18, "#a8a8a8");                               // desk front
+  for (let i = 0; i < 3; i++) {                                                                       // stack of pages
+    const y = PY + 330 - i * 26, x = PX + 280 + i * 8;
+    pencilRect(x, y - 120, 300, 150 - 2 * i, p(T([1, 1]) - .15 + i * .1), 20 + i * 4, INK, 2.6);
+  }
+  font(34, 800); txt("ՍՑԵՆԱՐ", PX + 445, PY + 225, INK, "center", p(T([1, 1]) + .25));
+  hatch(PX + 580, PY + 250, 40, 110, p(T([1, 1]) + .2), 10, "#9a9a9a");                              // shadow side
+  // eye
+  const e0 = T([1, 2]) - .08, ex = PX + 430, ey = PY + 110;
+  const arcs = (s) => { const top = [], bot = []; for (let i = 0; i <= 24; i++) { const u = i / 24; top.push([ex - 110 + 220 * u, ey - Math.sin(u * Math.PI) * 52]); bot.push([ex - 110 + 220 * u, ey + Math.sin(u * Math.PI) * 52]); } return [top, bot]; };
+  const [top, bot] = arcs(); strokePts(top, prog(t, e0, .45), INK, 4); strokePts(bot, prog(t, e0 + .1, .45), INK, 4);
+  pencilCircle(ex, ey, 26, prog(t, e0 + .3, .4), 77, INK, 3.2);
+  if (t > e0 + .35) { ctx.globalAlpha = .85; ctx.beginPath(); ctx.arc(ex, ey, 12, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.globalAlpha = 1; }
+  // red X on "առաջ"
+  const x0 = T([1, 3]) - .05;
+  marker([[ex - 140, ey - 80], [ex + 140, ey + 80]], prog(t, x0, .22), 12);
+  marker([[ex + 140, ey - 80], [ex - 140, ey + 80]], prog(t, x0 + .16, .22), 12);
+}
+
+// --- panel 2: producer from behind, pages flying, red count
+function p2(lt, t) {
+  const s0 = T([1, 4]) - .1, p = k => eOut(prog(t, k, .5));
+  pencilLine(PX + 40, PY + 380, PX + PW - 40, PY + 390, p(s0), 12, INK, 3.4);
+  // producer: shoulders + head, from the back, hatched
+  const hx = PX + 250, hy = PY + 190;
+  pencilCircle(hx, hy, 62, p(s0 + .05), 31, INK, 3.6);
+  const sh = []; for (let i = 0; i <= 30; i++) { const u = i / 30; sh.push([hx - 170 + 340 * u, PY + 400 - Math.sin(u * Math.PI) * 150]); }
+  strokePts(sh, p(s0 + .15), INK, 4);
+  hatch(hx - 150, PY + 280, 300, 110, p(s0 + .3), 12, "#6d6d6d");
+  hatch(hx - 50, hy - 55, 100, 110, p(s0 + .35), 11, "#7a7a7a");
+  // stack on desk (right)
+  pencilRect(PX + 470, PY + 290, 230, 90, p(s0 + .1), 41, INK, 2.8);
+  // pages fly from the stack to the right on "էջերն"
+  const f0 = T([1, 5]) - .05;
+  for (let i = 0; i < 6; i++) {
+    const q = prog(t, f0 + i * .12, .55); if (q <= 0) continue;
+    const x = lerp(PX + 560, PX + 760 + i * 40, eOut(q)), y = lerp(PY + 300, PY + 250 + i * 20, eOut(q));
+    ctx.save(); ctx.translate(x, y); ctx.rotate((-.4 + i * .15) * eOut(q));
+    pencilRect(-55, -36, 110, 72, clamp(q * 2), 60 + i, INK, 2.2); ctx.restore();
+    pencilLine(x - 90, y + 30, x - 40, y + 10, clamp(q * 2 - .3), 70 + i, SOFT, 2, 1);     // speed line
+  }
+  // red count, written in marker on the panel
+  const c0 = T([1, 5]), c1 = T([1, 7, "e"]), v = Math.round(lerp(1, 104, eIO(prog(t, c0, c1 - c0))));
+  if (t > c0 - .05) {
+    font(150, 800); txt(String(v), PX + 640, PY + 150, RED, "right");
+    font(44, 800); txt("էջ", PX + 660, PY + 150, RED, "left");
+    if (t > c1) pencilCircle(PX + 560, PY + 95, 125, prog(t, c1, .35), 88, RED, 6);
+  }
+}
+
+// --- panel 3: one page close, film strip sketched on top
+function p3(lt, t) {
+  const s0 = T([2, 1]) - .2, p = k => eOut(prog(t, k, .5));
+  const x = PX + PW / 2 - 140, y = PY + 60;
+  pencilRect(x, y, 280, 360, p(s0), 101, INK, 3);
+  for (let i = 0; i < 9; i++) { const len = i % 3 === 0 ? 120 : 200 - (i * 13) % 50; pencilLine(x + 40, y + 60 + i * 30, x + 40 + len, y + 60 + i * 30, prog(t, s0 + .3 + i * .05, .25), 120 + i, SOFT, 2.2, 1); }
+  font(44, 800); txt("1", x + 250, y + 340, RED, "right", p(T([2, 3])));
+  // film strip across the top (kino)
+  const f0 = T([2, 2]) - .05;
+  pencilLine(PX + 30, PY + 22, PX + PW - 30, PY + 22, p(f0), 130, INK, 2.6, 1);
+  pencilLine(PX + 30, PY + 50, PX + PW - 30, PY + 50, p(f0 + .05), 131, INK, 2.6, 1);
+  for (let i = 0; i < 16; i++) { const q = prog(t, f0 + i * .025, .2); if (q > 0) pencilRect(PX + 48 + i * 50, PY + 28, 18, 16, q, 140 + i, INK, 1.6); }
+}
+
+// --- panel 4: page -> screen with red arrow, stopwatch to 1:00
+function p4(lt, t) {
+  const s0 = T([2, 5]) - .12, p = k => eOut(prog(t, k, .45));
+  pencilRect(PX + 50, PY + 150, 150, 195, p(s0), 201, INK, 2.6);                         // small page
+  for (let i = 0; i < 5; i++) pencilLine(PX + 72, PY + 185 + i * 28, PX + 170 - (i % 2) * 30, PY + 185 + i * 28, p(s0 + .1 + i * .04), 210 + i, SOFT, 1.8, 1);
+  // screen 16:9
+  const sx = PX + 300, sy = PY + 120, sw = 380, sh = 214;
+  pencilRect(sx, sy, sw, sh, p(s0 + .15), 230, INK, 3.4);
+  pencilLine(sx + sw / 2 - 40, sy + sh + 10, sx + sw / 2 + 40, sy + sh + 10, p(s0 + .45), 240, INK, 3, 1);
+  ctx.globalAlpha = .9; ctx.beginPath(); const c = [sx + sw / 2, sy + sh / 2]; ctx.moveTo(c[0] - 24, c[1] - 34); ctx.lineTo(c[0] + 36, c[1]); ctx.lineTo(c[0] - 24, c[1] + 34); ctx.closePath();
+  ctx.fillStyle = INK; if (t > s0 + .5) ctx.fill(); ctx.globalAlpha = 1;
+  // red marker arrow page -> screen
+  const a = prog(t, s0 + .25, .35); marker([[PX + 215, PY + 250], [PX + 255, PY + 240], [PX + 290, PY + 228]], a, 9);
+  if (a >= 1) arrowHead(PX + 292, PY + 228, -.3, 30);
+  // stopwatch
+  const cx = PX + PW - 110, cy = PY + 230, r = 72, t0 = T([2, 6]), t1 = T([2, 8, "e"]);
+  pencilCircle(cx, cy, r, p(t0 - .2), 250, INK, 3.4);
+  pencilRect(cx - 14, cy - r - 26, 28, 18, p(t0 - .1), 255, INK, 2.4);
+  const q = eIO(prog(t, t0, t1 - t0));
+  if (q > 0) { ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r - 12, -Math.PI / 2, -Math.PI / 2 + q * Math.PI * 2); ctx.closePath(); ctx.globalAlpha = .85; ctx.fillStyle = RED; ctx.fill(); ctx.globalAlpha = 1; }
+  font(34, 400, MONO); txt(`${q >= 1 ? "1:00" : "0:" + String(Math.floor(q * 60)).padStart(2, "0")}`, cx, cy + r + 50, INK, "center", p(t0));
+  font(48, 800); txt("≈ 1 րոպե", PX + 300, PY + 410, RED, "left", p(T([2, 6])));
+  // margin direction note
+  font(26, 400, MONO); txt("CAM: PUSH IN →", PX + 30, PY + PH - 24, SOFT, "left", p(s0 + .3));
+}
+
+function panelFrame(P, t, yoff) {
+  const a = 1;
+  ctx.save(); ctx.translate(0, yoff);
+  // frame + id box + shot label
+  ctx.fillStyle = "#fff"; ctx.fillRect(PX, PY, PW, PH);
+  pencilRect(PX, PY, PW, PH, eOut(prog(t, P.at, .45)), P.id.charCodeAt(0) * 3 + P.id.charCodeAt(1), INK, 4);
+  ctx.strokeStyle = RED; ctx.lineWidth = 3; ctx.strokeRect(PX, PY - 64, 86, 50);
+  font(32, 800); txt(P.id, PX + 43, PY - 27, RED, "center", a);
+  font(28, 700); ctx.letterSpacing = "2px"; txt(P.shot, PX + PW, PY - 26, INK, "right", a); ctx.letterSpacing = "0px";
+  ctx.save(); ctx.beginPath(); ctx.rect(PX, PY, PW, PH); ctx.clip(); ctx.translate(0, DY); P.draw(t - P.at, t); ctx.restore();
+  // note lines under the panel
+  font(26, 700); ctx.letterSpacing = "3px"; txt("ԳՈՐԾՈՂՈՒԹՅՈՒՆ", PX, PY + PH + 48, SOFT, "left", a); ctx.letterSpacing = "0px";
+  font(40, 600); txt(P.note, PX, PY + PH + 100, INK, "left", eOut(prog(t, P.at + .2, .4)));
+  pencilLine(PX, PY + PH + 128, PX + PW, PY + PH + 128, eOut(prog(t, P.at + .1, .6)), 300, "#cfcfcf", 1.8, 1);
+  ctx.restore();
+}
+
+window.seek = function (t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); paper("#fbfaf7", 9);
+  header(t);
+  // current + previous panel (sheet slides up between panels)
+  let idx = -1; PANELS.forEach((P, i) => { if (t >= P.at) idx = i; });
+  if (idx >= 0) {
+    const P = PANELS[idx], s = eIO(prog(t, P.at, .45));
+    if (idx > 0 && s < 1) panelFrame(PANELS[idx - 1], t, -s * 1500);
+    panelFrame(P, t, idx > 0 ? (1 - s) * 1500 : 0);
+  }
+  // end: real logo (dark) on paper
+  if (t >= TL.end_card_start) {
+    const p = eIO(prog(t, TL.end_card_start, .7)), lw = 560, lh = LOGO.height * lw / LOGO.width;
+    ctx.fillStyle = "#fbfaf7"; ctx.globalAlpha = p; ctx.fillRect(0, 460, W, 1000); ctx.globalAlpha = 1;
+    ctx.save(); ctx.beginPath(); ctx.rect(CX - lw / 2 - 10, 0, (lw + 20) * p, H); ctx.clip(); ctx.drawImage(LOGO, CX - lw / 2, 820 - lh / 2, lw, lh); ctx.restore();
+  }
+  captionsLight(t);
+  return true;
+};
+</script></body></html>

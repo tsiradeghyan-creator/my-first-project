@@ -26,8 +26,11 @@ def build_page(ep, tl, out_dir):
         css += f"@font-face{{font-family:'MArm';font-weight:{weight};src:url(data:font/otf;base64,{b64(os.path.join(fonts, f))}) format('opentype');}}\n"
     css += f"@font-face{{font-family:'MonoX';font-weight:400;src:url(data:font/ttf;base64,{b64(os.path.join(fonts, 'FreeMono.ttf'))}) format('truetype');}}\n"
     css += f"@font-face{{font-family:'MonoX';font-weight:600;src:url(data:font/ttf;base64,{b64(os.path.join(fonts, 'FreeMono.ttf'))}) format('truetype');}}\n"
-    logo = "data:image/svg+xml;base64," + b64(os.path.join(ROOT, "assets", "logo", "maghakian-logo-reversed.svg"))
-    html = open(os.path.join(HERE, "motion.html"), encoding="utf-8").read()
+    logo = "data:image/svg+xml;base64," + b64(os.path.join(ROOT, "assets", "logo", ep.get("logo", "maghakian-logo-reversed.svg")))
+    css += f"@font-face{{font-family:'MArm';font-weight:500;src:url(data:font/otf;base64,{b64(os.path.join(fonts, 'Montserratarm-Medium.otf'))}) format('opentype');}}\n"
+    html = open(os.path.join(HERE, ep.get("template", "motion.html")), encoding="utf-8").read()
+    if "/*CORE*/" in html:
+        html = html.replace("/*CORE*/", open(os.path.join(HERE, "core.js"), encoding="utf-8").read())
     html = html.replace("/*FONTS*/", css)
     html = html.replace("/*EPISODE*/null", json.dumps(ep, ensure_ascii=False))
     html = html.replace("/*TIMELINE*/null", json.dumps(tl, ensure_ascii=False))

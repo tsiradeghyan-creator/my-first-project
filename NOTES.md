@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-15 — Cloud (reel-bots: style tests)
+- Tigran: motion is fine but the design is weak and the black screen is bad; asked for ~20 styles to choose from. Showed 18 real web references (+2 described). He picked №2 storyboard and №15 set/lighting plan.
+- Built two style templates on a shared core (`engine/core.js`: pencil strokes, hatching, red marker, paper, light-ground karaoke captions): `style_storyboard.html` (pencil panels 1A/1B/2A/2B sliding like a storyboard sheet, red marker counts and arrows) and `style_setplan.html` (top-down set plan on a grid: desk, people marks, camera on a dolly with red FOV cone, KEY/FILL lights, screen, timer). `render_motion.py` takes `template` and `logo` from episode.json. Two 11 s tests of ep01 beats 1–2 sent to Tigran.
+- Left: his pick (or a mix); then generalise the chosen style into kits so the night shift can use it for any topic; nightly scheduled task still waits for his yes.
+
 ## 2026-12-15 — Cloud (reel-bots v2: motion graphics)
 - Tigran on ep01 v1: idea good, but «մոուշն գրաֆիկա պետք… ամեն բառից մի վիզուալ, թվեր… սա ստիլ չի». Built a new engine in the skill: `engine/align.py` (word timings from silencedetect + DP grouping, no speech model), `engine/motion.html` (17 kits drawn from time, red sweep between beats, camera kicks, drifting grid + grain, karaoke captions, real logo wipe), `engine/render_motion.py` (Chrome via playwright, canvas JPEG frames → x264, voice + CC0 SFX, ≈ −14.5 LUFS, peak −1.8 dB). Manual 04 rewritten (repo + Drive doc), 00 updated.
 - ep01 v2 rendered with all 6 lines (ElevenLabs worked this time), 42.5 s, uploaded to Drive 03. Board + learnings updated.

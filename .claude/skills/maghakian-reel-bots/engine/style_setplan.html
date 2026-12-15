@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8"><title>Set plan style</title>
+<style>html,body{margin:0;background:#fff;overflow:hidden}canvas{display:block;width:540px;height:960px}</style>
+<style>/*FONTS*/</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/*CORE*/
+// ------------------------------------------------------------ Set plan / lighting diagram style (style test, ep01 beats 1-2)
+const INK = "#1d1d1d", MID = "#6f6f6f", GRID = "#e6e6e6", GRID2 = "#d2d2d2";
+const AX = 90, AY = 470, AW = 870, AH = 780;          // plan area
+
+function grid(t) {
+  ctx.fillStyle = "#fcfcfc"; ctx.fillRect(AX, AY, AW, AH);
+  const p = eOut(prog(t, 0, .9));
+  for (let x = AX, i = 0; x <= AX + AW; x += 30, i++) { ctx.fillStyle = i % 5 ? GRID : GRID2; ctx.fillRect(x, AY, 1.5, AH * p); }
+  for (let y = AY, i = 0; y <= AY + AH; y += 30, i++) { ctx.fillStyle = i % 5 ? GRID : GRID2; ctx.fillRect(AX, y, AW * p, 1.5); }
+  ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(AX, AY, AW, AH);
+  // title block (CAD style)
+  font(24, 400, MONO); ctx.letterSpacing = "3px";
+  txt("SET PLAN · 1:50", AX, AY - 22, INK); txt("ՍՑ. 01 · ՆԵՐՍ. ՍՏՈՒԴԻԱ", AX + AW, AY - 22, INK, "right");
+  ctx.letterSpacing = "0px";
+}
+function label(s, x, y, col = INK, a = 1, bg = "#fff", size = 26) {
+  if (a <= 0) return;
+  font(size, 700); ctx.letterSpacing = "2px"; const w = ctx.measureText(s).width;
+  ctx.globalAlpha = a; ctx.fillStyle = bg; rrect(x - w / 2 - 14, y - size, w + 28, size + 18, 6); ctx.fill();
+  ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
+  txt(s, x, y, col, "center", a); ctx.letterSpacing = "0px"; ctx.globalAlpha = 1;
+}
+function person(x, y, ang, a, col = INK) {
+  if (a <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(1.35, 1.35); ctx.globalAlpha = a;
+  ctx.beginPath(); ctx.ellipse(0, 0, 46, 30, 0, 0, 7); ctx.fillStyle = "#fff"; ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.stroke();   // shoulders
+  ctx.beginPath(); ctx.arc(0, 0, 20, 0, 7); ctx.fillStyle = col; ctx.fill();                                                                        // head
+  ctx.beginPath(); ctx.moveTo(18, -10); ctx.lineTo(34, 0); ctx.lineTo(18, 10); ctx.closePath(); ctx.fill();                                      // facing
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+function cone(x, y, ang, len, half, a, col = RED, fillA = .1, dash = true) {
+  if (a <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.globalAlpha = a;
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(len, -len * Math.tan(half)); ctx.lineTo(len, len * Math.tan(half)); ctx.closePath();
+  ctx.fillStyle = col; ctx.globalAlpha = a * fillA; ctx.fill(); ctx.globalAlpha = a;
+  if (dash) ctx.setLineDash([12, 10]); ctx.strokeStyle = col; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(len, -len * Math.tan(half)); ctx.moveTo(0, 0); ctx.lineTo(len, len * Math.tan(half)); ctx.stroke(); ctx.setLineDash([]);
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+function camera(x, y, ang, a) {
+  if (a <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.globalAlpha = a;
+  ctx.fillStyle = INK; rrect(-46, -30, 72, 60, 6); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(26, -16); ctx.lineTo(58, -26); ctx.lineTo(58, 26); ctx.lineTo(26, 16); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(-28, -14, 6, 0, 7); ctx.fill();
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+function lamp(x, y, ang, a, beamA) {
+  cone(x, y, ang, 330, .36, beamA, "#9a9a9a", .16, false);
+  if (a <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.globalAlpha = a;
+  ctx.fillStyle = "#fff"; ctx.strokeStyle = INK; ctx.lineWidth = 3; rrect(-30, -24, 52, 48, 5); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = INK; ctx.fillRect(22, -20, 8, 40);
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+function pageIcon(x, y, w, h, a, rot = 0, num) {
+  if (a <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha = a;
+  ctx.fillStyle = "#fff"; ctx.strokeStyle = INK; ctx.lineWidth = 2.5; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = "#bdbdbd"; for (let i = 0; i < 4; i++) ctx.fillRect(-w / 2 + 8, -h / 2 + 10 + i * (h - 20) / 4, (w - 16) * (i === 3 ? .5 : .9), 3);
+  if (num) { font(20, 400, MONO); txt(num, w / 2 - 6, h / 2 - 6, MID, "right"); }
+  ctx.restore(); ctx.globalAlpha = 1;
+}
+function dashLine(x1, y1, x2, y2, p, col = INK, lw = 2.5, dash = [14, 10]) {
+  if (p <= 0) return; ctx.setLineDash(dash); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(lerp(x1, x2, p), lerp(y1, y2, p)); ctx.stroke(); ctx.setLineDash([]);
+}
+
+// ------------------------------------------------------------ beat 1: script on a desk, reader, producer, pages fan
+function beat1(t) {
+  const out = 1 - eIn(prog(t, T("b2") - .3, .3)); if (out <= 0) return;
+  ctx.save(); ctx.globalAlpha = out;
+  const dx = CX, dy = 800, s0 = T([1, 1]) - .15;
+  const d = eOut(prog(t, s0, .45));
+  // desk (hatched)
+  ctx.save(); ctx.beginPath(); ctx.rect(dx - 190, dy - 90, 380 * d, 180); ctx.clip();
+  ctx.fillStyle = "#f1f1f1"; ctx.fillRect(dx - 190, dy - 90, 380, 180);
+  ctx.strokeStyle = "#c4c4c4"; ctx.lineWidth = 1.5; for (let i = -200; i < 400; i += 16) { ctx.beginPath(); ctx.moveTo(dx - 190 + i, dy - 90); ctx.lineTo(dx - 190 + i - 180, dy + 90); ctx.stroke(); }
+  ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(dx - 190, dy - 90, 380, 180); ctx.restore();
+  for (let i = 0; i < 3; i++) pageIcon(dx - 10 + i * 8, dy - i * 8, 120, 150, eOut(prog(t, s0 + .2 + i * .08, .3)));
+  label("ՍՑԵՆԱՐ", dx, dy + 140, INK, eOut(prog(t, s0 + .35, .3)));
+  // reader + gaze; stopped on "առաջ"
+  const r0 = T([1, 2]) - .08, rx = dx - 300, ry = dy + 220, ra = Math.atan2(dy - ry, dx - rx);
+  const rOut = 1 - eIn(prog(t, T([1, 4]), .3));
+  person(rx, ry, ra, eOut(prog(t, r0, .35)) * rOut);
+  cone(rx, ry, ra, 300, .22, eOut(prog(t, r0 + .1, .35)) * rOut, t > T([1, 3]) ? RED : "#7a7a7a", .1);
+  const x0 = T([1, 3]) - .03, mx = rx + Math.cos(ra) * 170, my = ry + Math.sin(ra) * 170, xs = eOut(prog(t, x0, .25)) * rOut;
+  if (xs > 0) { ctx.strokeStyle = RED; ctx.lineWidth = 9; ctx.lineCap = "round"; ctx.globalAlpha = xs * out; ctx.beginPath(); ctx.moveTo(mx - 34, my - 34); ctx.lineTo(mx + 34, my + 34); ctx.moveTo(mx + 34, my - 34); ctx.lineTo(mx - 34, my + 34); ctx.stroke(); ctx.globalAlpha = out; }
+  // producer slides in, faces the desk
+  const p0 = T([1, 4]) - .1, pe = eOut(prog(t, p0, .45)), px = lerp(AX + AW + 60, dx + 300, pe), py = dy + 220;
+  person(px, py, Math.atan2(dy - py, dx - px), pe);
+  label("ՊՐՈԴՅՈՒՍԵՐ", px, py + 80, RED, pe);
+  // pages fan out from the stack on "էջերն"
+  const f0 = T([1, 5]) - .05;
+  for (let i = 0; i < 11; i++) {
+    const q = eOut(prog(t, f0 + i * .07, .4)); if (q <= 0) continue;
+    const ang = -Math.PI * .92 + i * (Math.PI * .84 / 10), R = 260;
+    pageIcon(lerp(dx, dx + Math.cos(ang) * R * 1.35, q), lerp(dy, dy - 40 + Math.sin(ang) * R, q), 70, 90, q, ang + Math.PI / 2, String(1 + i * 10));
+  }
+  const c0 = T([1, 5]), c1 = T([1, 7, "e"]), v = Math.round(lerp(1, 104, eIO(prog(t, c0, c1 - c0))));
+  if (t > c0) label(`${v} ԷՋ`, dx, AY + 70, RED, eOut(prog(t, c0, .3)), "#fff", 44);
+  ctx.restore();
+}
+
+// ------------------------------------------------------------ beat 2: camera on a dolly, lights, one page, screen, 1 minute
+function beat2(t) {
+  const b0 = T("b2"); if (t < b0 - .1) return;
+  const ty = 1150, tk0 = T([2, 2]) - .1;
+  // dolly track
+  const tr = eOut(prog(t, tk0, .5));
+  dashLine(AX + 60, ty - 18, AX + AW - 60, ty - 18, tr, INK, 3, [1, 0]); dashLine(AX + 60, ty + 18, AX + AW - 60, ty + 18, tr, INK, 3, [1, 0]);
+  for (let x = AX + 70; x < AX + 60 + (AW - 120) * tr; x += 40) { ctx.fillStyle = MID; ctx.fillRect(x, ty - 18, 6, 36); }
+  font(22, 400, MONO); txt("DOLLY TRACK", AX + AW - 66, ty + 54, MID, "right", tr);
+  // camera moves along the track on "մոտ մեկ րոպե"
+  const m0 = T([2, 6]), m1 = T([2, 8, "e"]), mv = eIO(prog(t, m0, m1 - m0));
+  const cx = lerp(AX + 160, AX + 420, mv), cy = ty, target = [CX, 760], ca = Math.atan2(target[1] - cy, target[0] - cx);
+  const camA = eOut(prog(t, tk0 + .1, .4));
+  // FOV on "էկրանին"
+  const fv = eOut(prog(t, T([2, 5]) - .05, .35));
+  cone(cx, cy, ca, Math.hypot(target[0] - cx, target[1] - cy) + 380, .26, fv, RED, .09);
+  camera(lerp(AX - 60, cx, camA), cy, ca, camA);
+  label("CAM A · 35mm", lerp(AX - 60, cx, camA), cy + 86, INK, camA, "#fff", 22);
+  if (mv > 0 && mv < 1 || t > m1) {  // red move arrow
+    const ax0 = AX + 160, ax1 = AX + 160 + (420 - 160) * mv; ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(ax0, ty - 60); ctx.lineTo(ax1, ty - 60); ctx.stroke(); arrowHead(ax1 + 14, ty - 60, 0, 26);
+  }
+  // lights
+  const l0 = T([2, 2]) + .05;
+  lamp(AX + 110, AY + 120, Math.atan2(760 - (AY + 120), CX - (AX + 110)), eOut(prog(t, l0, .3)), eOut(prog(t, l0 + .15, .5)));
+  label("KEY 2K", AX + 110, AY + 210, INK, eOut(prog(t, l0 + .1, .3)), "#fff", 22);
+  lamp(AX + AW - 110, AY + 160, Math.atan2(760 - (AY + 160), CX - (AX + AW - 110)), eOut(prog(t, l0 + .15, .3)), eOut(prog(t, l0 + .3, .5)) * .7);
+  label("FILL 1K", AX + AW - 110, AY + 250, INK, eOut(prog(t, l0 + .25, .3)), "#fff", 22);
+  // the page on the mark
+  const pg = eBack(prog(t, T([2, 3]) - .05, .4), 1.4);
+  if (pg > 0) { ctx.save(); ctx.translate(CX, 760); ctx.scale(pg, pg); pageIcon(0, 0, 120, 155, 1); ctx.restore(); }
+  label("1 ԷՋ", CX, 880, RED, eOut(prog(t, T([2, 4]) - .05, .3)), "#fff", 30);
+  // screen bar on "էկրանին", projection lines
+  const sc = eOut(prog(t, T([2, 5]) - .05, .4));
+  if (sc > 0) {
+    ctx.fillStyle = INK; ctx.fillRect(CX - 230 * sc, AY + 40, 460 * sc, 14);
+    font(22, 400, MONO); txt("ԷԿՐԱՆ", CX, AY + 92, INK, "center", sc);
+    dashLine(CX - 60, 683, CX - 220, AY + 56, sc, MID, 2); dashLine(CX + 60, 683, CX + 220, AY + 56, sc, MID, 2);
+  }
+  // timer dial top-right
+  const dA = eOut(prog(t, m0 - .1, .3));
+  if (dA > 0) {
+    const dx = AX + AW - 90, dy = AY + 380, r = 58;
+    ctx.globalAlpha = dA; ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(dx, dy, r + 10, 0, 7); ctx.fill();
+    ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(dx, dy, r, 0, 7); ctx.stroke();
+    ctx.strokeStyle = RED; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(dx, dy, r - 12, -Math.PI / 2, -Math.PI / 2 + mv * Math.PI * 2); ctx.stroke();
+    font(28, 400, MONO); txt(mv >= 1 ? "1:00" : "0:" + String(Math.floor(mv * 60)).padStart(2, "0"), dx, dy + 10, INK, "center", dA);
+    ctx.globalAlpha = 1;
+    label("≈ 1 ՐՈՊԵ", dx - 10, dy + r + 56, RED, eOut(prog(t, T([2, 8]) - .05, .3)), "#fff", 26);
+  }
+}
+
+window.seek = function (t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); paper("#ffffff", 6);
+  grid(t); ctx.save(); ctx.beginPath(); ctx.rect(AX, AY, AW, AH); ctx.clip(); beat1(t); beat2(t); ctx.restore(); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.strokeRect(AX, AY, AW, AH);
+  if (t >= TL.end_card_start) {
+    const p = eIO(prog(t, TL.end_card_start, .6)), lw = 560, lh = LOGO.height * lw / LOGO.width;
+    ctx.globalAlpha = p; ctx.fillStyle = "#fff"; ctx.fillRect(AX + 2, AY + 2, AW - 4, AH - 4); ctx.globalAlpha = 1;
+    ctx.save(); ctx.beginPath(); ctx.rect(CX - lw / 2 - 10, 0, (lw + 20) * p, H); ctx.clip(); ctx.drawImage(LOGO, CX - lw / 2, 860 - lh / 2, lw, lh); ctx.restore();
+  }
+  captionsLight(t);
+  return true;
+};
+</script></body></html>
