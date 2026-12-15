@@ -69,6 +69,7 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | `anthropic-skills:ani-digital-marketing` | Studio/Ani posts, calendars, bios, press, IMDb, SEO | Knows the studio's facts and voice |
 | `trend-scout` | What is trending worldwide now (formats, audio, AI tools) | Run before planning a content batch |
 | `ig-agents` | The agent team for @maghakianscripts and @ani_maghaqia: ideas from peers' outliers, scripts, edit, weekly analytics, comment replies and keyword DMs | Scheduled Mon/Wed/Fri ideas + Monday analytics; Tigran approves by number |
+| `maghakian-reel-bots` | Night shift for @maghakianscripts on the Grok Bot model: Scout, Scriptwriter, Voice & Visual, Editor, Critic, Producer make one faceless Armenian voice reel (ElevenLabs + code engine) and leave it for approval | Scheduled nightly; manuals Tigran edits are in Drive «Maghakian Content Bots»; never publishes alone |
 | archive: `content-strategy`, `content-engine`, `crosspost`, `content-creator` | | via `skill-library` |
 
 ### Marketing / sales / copy / SEO

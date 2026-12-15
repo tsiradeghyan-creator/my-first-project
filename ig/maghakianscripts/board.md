@@ -172,6 +172,7 @@ Peer-երի outlier-ներ այս անգամ չկան. Apify-ն $5.01/$5 է (ց�
 ## Սցենարը պատրաստ
 
 ## Դիզայնը պատրաստ
+- **M-1215-B · reel «Մեկ էջը ≈ մեկ րոպե» (reel-bots, faceless voice) — ՍԵՎԱԳԻՐ** (32.8 s, ElevenLabs voice Hamurabi, engine `.claude/skills/maghakian-reel-bots/engine`). 2 voice lines of 6 missing (ElevenLabs free tier busy): beat 2 and the CTA; the night shift finishes them first. Drive: «Maghakian Content Bots/03 Հաստատման» (mp4 + 3 caption variants). Sources: johnaugust.com, finaldraft.com, Wikipedia «Screenplay». Teaser for the next one: «ինչու է սցենարը միշտ ներկա ժամանակով»։
 - **M-1207-1 · carousel «Բեկորներ»՝ ապրիլից մինչև եթեր** (10 slides + slide-1 video, shattered-glass panorama, engine `reels/engines/carousel-shatter`). **Blocked:** slide 3 logline and slide 4 flashback line came from the site and Tigran says the logline is wrong (2026-12-07); waiting for the correct logline. Slide 7 "≈2.5 months" and slide 9 "2022" need his confirmation. Keyword: ՍՑԵՆԱՐ.
 - **M-1206-2 · reel «Գաղափարից մինչև եթեր» v2** (48.7 s, Epic Symphonic Dubstep — SoundFlakes, CC BY 4.0, credit in caption). Footage: Blokada trailer, Bekorner teaser, Mi gexecik or anons (YouTube), Ani's typewriter photos. Keyword: ՍՑԵՆԱՐ.
 - **M-1206-1 · reel «Ով ով է կինոյի հրապարակում» v2** (48.9 s). Poster wall of the best projects.

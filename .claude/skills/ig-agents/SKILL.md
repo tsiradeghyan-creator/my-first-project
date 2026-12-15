@@ -30,6 +30,9 @@ Comment/DM tool: free only (see `agents/4-analytics-comments.md`).
 Every rejection or correction from Tigran becomes one line in `ig/learnings.md` (per page). Agents 1 and 2
 read it before every run, so ideas get "closer to how he thinks" — this is the learning loop from the model reel.
 
+## Night shift (added 2026-12-15)
+`maghakian-reel-bots` makes one faceless voice reel for @maghakianscripts every night (Grok Bot scheme: six bots, human-edited manuals in Drive «Maghakian Content Bots», a separate Critic, approval before publishing). Its reels land on `ig/maghakianscripts/board.md` under «Դիզայնը պատրաստ» with id `M-MMDD-B`.
+
 ## Files
 - `pages/maghakianscripts.md`, `pages/ani_maghaqia.md` — audience, goals, pillars, voice, peers to watch, CTAs, sources of facts.
 - `agents/1-trends-ideas.md`, `agents/2-scriptwriter.md`, `agents/3-editor.md`, `agents/4-analytics-comments.md` — each agent's procedure.

@@ -1,5 +1,13 @@
 # Handoff log
 
+## 2026-12-15 — Cloud (reel-bots, Grok Bot scheme)
+- Tigran asked for a team like @directoreels' "5 AI employees" built on the Grok Bot model. Read Grok Bot docs (one job per bot, human-edited manuals re-read nightly, shared files, skills + routines, primary bot, read broadly/write narrowly, 3-phase onboarding) and the HandsOffBotsOn lesson (sub-agents with clean context + a separate critic).
+- New skill `.claude/skills/maghakian-reel-bots/`: 6 bots (Scout, Scriptwriter, Voice & Visual, Editor, Critic, Producer), manuals/, `engine/render_reel.py` (faceless kinetic-type 1080x1920 reel: per-beat ElevenLabs voice, Montserrat Armenian from fonter.am, real reversed logo, captions in safe zone, -14 LUFS, bt709/tv range). Wired into ig-agents, skill-router, CLAUDE.md.
+- Google Drive «Maghakian Content Bots»: 00 Ձեռնարկներ (7 manuals as Google Docs, Tigran edits, they override the repo defaults), 01 Inbox, 02 Pipeline/ep01-page-minute (episode.json, 4 mp3, voice_refs.json), 03 Հաստատման (draft mp4 + caption ×3), log.
+- Test episode M-1215-B «Մեկ էջը ≈ մեկ րոպե»: draft rendered; 2 of 6 voice lines missing because ElevenLabs free tier was busy. ElevenLabs has only one Armenian library voice (Hamurabi).
+- Found: Firecrawl credits ran out today; Apify still at its hard limit; two scheduled tasks failed on usage limits on 12-12/12-14.
+- Left: Tigran saves nothing extra (skill is in the repo); nightly scheduled task created; first run finishes ep01. Tigran to approve/reject the reels in 03 Հաստատման. Main blocker stays publishing: @maghakianscripts has 4 finished pieces + this draft unpublished since 2026-08-28.
+
 ## 2026-12-14 — Cloud (scheduled IG analytics)
 - First agent-4 run: ig/analytics.md (both pages vs median), 4 patterns in ig/learnings.md, ig/comments/replies-2026-12-14.md (4 Ani comments + 2 old Maghakian questions, 2 variants each), ՍՑԵՆԱՐ-queue.md (0 requests). Apify at hard limit → Firecrawl ScrapeCreators, 22 credits. @maghakianscripts silent 108 days; Ani has an unanswered request for individual screenwriting lessons (11-17). Left: Tigran posts replies, sends Insights screenshot (saves/shares/reach of Ani's 12-09 and 12-12 reels), publishes M-1206-1.
 
