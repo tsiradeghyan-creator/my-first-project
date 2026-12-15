@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-15 — Cloud (reel-bots v2: motion graphics)
+- Tigran on ep01 v1: idea good, but «մոուշն գրաֆիկա պետք… ամեն բառից մի վիզուալ, թվեր… սա ստիլ չի». Built a new engine in the skill: `engine/align.py` (word timings from silencedetect + DP grouping, no speech model), `engine/motion.html` (17 kits drawn from time, red sweep between beats, camera kicks, drifting grid + grain, karaoke captions, real logo wipe), `engine/render_motion.py` (Chrome via playwright, canvas JPEG frames → x264, voice + CC0 SFX, ≈ −14.5 LUFS, peak −1.8 dB). Manual 04 rewritten (repo + Drive doc), 00 updated.
+- ep01 v2 rendered with all 6 lines (ElevenLabs worked this time), 42.5 s, uploaded to Drive 03. Board + learnings updated.
+- Left: Tigran's verdict on v2; nightly scheduled task still not created (auto mode blocked it; needs his yes).
+
 ## 2026-12-15 — Cloud (reel-bots, Grok Bot scheme)
 - Tigran asked for a team like @directoreels' "5 AI employees" built on the Grok Bot model. Read Grok Bot docs (one job per bot, human-edited manuals re-read nightly, shared files, skills + routines, primary bot, read broadly/write narrowly, 3-phase onboarding) and the HandsOffBotsOn lesson (sub-agents with clean context + a separate critic).
 - New skill `.claude/skills/maghakian-reel-bots/`: 6 bots (Scout, Scriptwriter, Voice & Visual, Editor, Critic, Producer), manuals/, `engine/render_reel.py` (faceless kinetic-type 1080x1920 reel: per-beat ElevenLabs voice, Montserrat Armenian from fonter.am, real reversed logo, captions in safe zone, -14 LUFS, bt709/tv range). Wired into ig-agents, skill-router, CLAUDE.md.

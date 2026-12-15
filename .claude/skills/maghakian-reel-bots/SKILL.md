@@ -8,7 +8,7 @@ description: Night shift of six AI bots (Scout, Scriptwriter, Voice & Visual, Ed
 You are the **Producer**, the primary bot. Read `manuals/06-producer.md` and `manuals/00-studio-rules.md` now, then the manual of each bot before you start it.
 
 ## Where things live
-- This skill: defaults (manuals/), the render engine (engine/render_reel.py), fonts (Montserrat Armenian from fonter.am, FreeMono), the real Maghakian logo files (assets/logo/), templates/.
+- This skill: defaults (manuals/), the motion engine (engine/align.py → word timings, engine/motion.html → kits drawn from time, engine/render_motion.py → frames + voice + CC0 SFX → MP4; engine/render_reel.py is the old static fallback), fonts (Montserrat Armenian from fonter.am, FreeMono), the real Maghakian logo files (assets/logo/), templates/.
 - Google Drive folder **"Maghakian Content Bots"** (find it with search_files): the live manuals Tigran edits (they override the defaults here), 01 Inbox, 02 Pipeline, 03 Հաստատման, log. If the folder is missing, create it with the subfolders listed in 00-studio-rules and copy the default manuals into "00 Ձեռնարկներ" as Google Docs.
 
 Drive IDs (Dec 2026): root `1iiJUc-Erm0zw8Pxktfknq51WpEHC1P9f` · 00 manuals `1F3fr5oqP5g_1GiD4-OcPDtOBLCOWUPZh` · 01 Inbox `1jUv3jqz_2lFqjRwSj9RHAiUxzH4E1o2H` · 02 Pipeline `1tGBoiUJhslwx0W2nVs_4WmZLGXwT2hCM` · 03 Հաստատման `1s0reT0phzh1WK6RSvCSyskkPf7qaMdOy` · log doc `1p9znUkaiNBz0Ht_QEXR-mulT4gai4JIUi4vc5JphI2E`. If an ID fails, search by name.
@@ -17,7 +17,7 @@ Moving files between nights: read small text/JSON files from Drive with read_fil
 
 ## Setup in a fresh session (once per run)
 ```bash
-pip install --break-system-packages -q pycairo cairosvg
+pip install --break-system-packages -q pycairo cairosvg playwright   # playwright drives the workspace's Chrome; no browser download
 SK=<this skill's folder>
 python3 -c "import cairo, cairosvg"   # engine dependencies
 ```

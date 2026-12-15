@@ -3,6 +3,7 @@
 One line per lesson: date · page · rule in his words (source).
 
 ## Both pages
+- 2026-12-15 · faceless voice reels: plain text on black is not a style («սա ստիլ չի»); he wants motion graphics where every word gets its own visual: objects, numbers, things that transform (reel-bots v2 engine does this).
 - 2026-12-07 · music: no 8-bit/"Dendy" tracks, no jingly synth blips ("ծնգլ-ծնգլ"); proper music or none; aim for the "wow" level of top editors.
 - 2026-12-07 · reels: don't take material from the agency page and don't repeat footage between reels; use the projects' YouTube videos and Ani's page.
 - 2026-12-07 · CTA: end with a comment keyword that sends something useful by DM (e.g. «Չգիտե՞ս որտեղից սկսել սցենարը — գրիր ՍՑԵՆԱՐ»), not "write to us in Direct".

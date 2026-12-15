@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8">
+<title>Maghakian motion reel</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block;width:540px;height:960px}
+</style>
+<style id="fontcss">/*FONTS*/</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// ---------------------------------------------------------------- data (injected by build.py)
+const EP = /*EPISODE*/null;
+const TL = /*TIMELINE*/null;
+const LOGO_SRC = /*LOGO*/"";
+
+// ---------------------------------------------------------------- constants (Maghakian brand)
+const W = 1080, H = 1920;
+const BLACK = "#000", WHITE = "#fff", GRAPH = "#111111", RED = "#D90429";
+const GREY = "#8a8a8a", DIM = "#3a3a3a", LINE = "#2a2a2a";
+const SANS = "'MArm'", MONO = "'MonoX'";
+const SAFE_L = 90, SAFE_R = 960, CX = 525;      // right 120px kept free for IG buttons
+const SAFE_TOP = 360, SAFE_BOT = 1420;
+const cv = document.getElementById("c"), ctx = cv.getContext("2d");
+
+// ---------------------------------------------------------------- math
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const eOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const eIn = t => Math.pow(clamp(t), 3);
+const eIO = t => { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+const eExpo = t => { t = clamp(t); return t === 1 ? 1 : 1 - Math.pow(2, -10 * t); };
+const eBack = (t, s = 1.25) => { t = clamp(t) - 1; return t * t * ((s + 1) * t + s) + 1; };
+const prog = (t, start, dur) => clamp((t - start) / dur);
+function rand(seed) { let x = Math.sin(seed * 12.9898) * 43758.5453; return x - Math.floor(x); }
+
+// word time helpers: wt(beat, word) start, we(beat, word) end. Beats/words are 1-based in EP.
+const wt = (b, i) => TL.beats[b - 1].words[Math.min(i, TL.beats[b - 1].words.length) - 1].s;
+const we = (b, i) => TL.beats[b - 1].words[Math.min(i, TL.beats[b - 1].words.length) - 1].e;
+const bStart = b => TL.beats[b - 1].start;
+const bEnd = b => b < TL.beats.length ? TL.beats[b].start : TL.end_card_start;
+function T(ref) {                        // ref: number (seconds) | [beat, word] | [beat, word, "e"] | "b3" | "b3e" | "end"
+  if (typeof ref === "number") return ref;
+  if (typeof ref === "string") {
+    if (ref === "end") return TL.end_card_start;
+    const m = ref.match(/^b(\d+)(e?)$/); return m[2] ? bEnd(+m[1]) : bStart(+m[1]);
+  }
+  return ref[2] === "e" ? we(ref[0], ref[1]) : wt(ref[0], ref[1]);
+}
+
+// ---------------------------------------------------------------- drawing helpers
+function font(px, weight = 800, fam = SANS) { ctx.font = `${weight} ${px}px ${fam}`; }
+function txt(s, x, y, col = WHITE, align = "left", a = 1) {
+  ctx.globalAlpha = a; ctx.fillStyle = col; ctx.textAlign = align; ctx.textBaseline = "alphabetic";
+  ctx.fillText(s, x, y); ctx.globalAlpha = 1;
+}
+function rrect(x, y, w, h, r) {
+  ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+}
+function tri(cx, cy, size, col = RED, a = 1, ang = -35) {   // the red triangle of the logo's "i"
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(ang * Math.PI / 180); ctx.globalAlpha = a;
+  const h = size * Math.sqrt(3) / 2; ctx.beginPath(); ctx.moveTo(0, -2 * h / 3); ctx.lineTo(size / 2, h / 3);
+  ctx.lineTo(-size / 2, h / 3); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ctx.restore();
+}
+function drawPath(points, p, col, lw) {      // polyline drawn on to progress p
+  if (p <= 0) return;
+  let len = 0; const seg = [];
+  for (let i = 1; i < points.length; i++) { const d = Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1]); seg.push(d); len += d; }
+  let left = len * clamp(p);
+  ctx.beginPath(); ctx.moveTo(points[0][0], points[0][1]);
+  for (let i = 1; i < points.length && left > 0; i++) {
+    const f = Math.min(1, left / seg[i - 1]);
+    ctx.lineTo(lerp(points[i - 1][0], points[i][0], f), lerp(points[i - 1][1], points[i][1], f)); left -= seg[i - 1];
+  }
+  ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+}
+function page(x, y, w, h, opts = {}) {      // a white script page with mono lines
+  const lines = opts.lines ?? 14, fill = opts.fill ?? 1, col = opts.col ?? WHITE, ink = opts.ink ?? "#c9c9c9";
+  ctx.save(); ctx.shadowColor = "rgba(0,0,0,.55)"; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
+  ctx.fillStyle = col; ctx.fillRect(x, y, w, h); ctx.restore();
+  const lh = (h - 0.22 * h) / lines, m = w * 0.14;
+  for (let i = 0; i < lines; i++) {
+    const p = clamp(fill * lines - i); if (p <= 0) break;
+    const kind = opts.pattern ? opts.pattern[i % opts.pattern.length] : (i % 5 === 0 ? "h" : "a");
+    let x0 = x + m, len = w - 2 * m;
+    if (kind === "h") len *= 0.55;
+    if (kind === "c") { x0 = x + w * 0.42; len = w * 0.18; }
+    if (kind === "d") { x0 = x + w * 0.28; len = w * 0.44 * (0.6 + 0.4 * rand(i + 3)); }
+    if (kind === "a") len *= 0.7 + 0.3 * rand(i + 7);
+    ctx.fillStyle = kind === "h" ? "#7a7a7a" : ink;
+    ctx.fillRect(x0, y + 0.11 * h + i * lh, len * p, Math.max(3, lh * 0.32));
+  }
+}
+
+// ---------------------------------------------------------------- kits
+// Every kit: (k, t) where k = shot spec with resolved times k.t0 (in), k.t1 (out), plus params.
+// Returns nothing; draws at time t. Entry ~0.35-0.5 s ease-out, exit 0.25 s ease-in.
+function life(k, t) {
+  const a = eOut(prog(t, k.t0, k.inDur ?? 0.42)), z = eIn(prog(t, k.t1 - 0.26, 0.26));
+  return { a, z, on: t >= k.t0 && t < k.t1, lt: t - k.t0 };
+}
+
+const KITS = {
+  // persistent series tag at the top of the safe zone
+  tag(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    font(30, 600); ctx.letterSpacing = "3px";
+    const al = L.a * (1 - L.z);
+    tri(SAFE_L + 10, SAFE_TOP + 52, 20, RED, al);
+    txt(k.text, SAFE_L + 34, SAFE_TOP + 62, "#bdbdbd", "left", al);
+    ctx.letterSpacing = "0px";
+    // hairline that grows under it
+    ctx.fillStyle = LINE; ctx.globalAlpha = al; ctx.fillRect(SAFE_L, SAFE_TOP + 86, (SAFE_R - SAFE_L) * eOut(prog(t, k.t0, 1.2)), 2); ctx.globalAlpha = 1;
+  },
+
+  // a pile of script pages drops in; optional riffle (pages fly off) from k.riffle
+  stack(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x ?? CX, y = k.y ?? 820, w = k.w ?? 420, h = w * 1.294;
+    const drop = eBack(prog(t, k.t0, 0.55), 1.0);
+    const yy = lerp(y - 700, y, drop), rot = lerp(-8, -2, drop) * Math.PI / 180;
+    ctx.save(); ctx.globalAlpha = 1 - L.z; ctx.translate(x, yy); ctx.rotate(rot);
+    for (let i = 5; i >= 1; i--) { ctx.save(); ctx.rotate((i * 1.4 - 3) * Math.PI / 180); page(-w / 2 + i * 6, -h / 2 + i * 7, w, h, { lines: 0, col: i % 2 ? "#e9e9e9" : "#f6f6f6" }); ctx.restore(); }
+    // riffle: pages leave the top of the pile to the right
+    if (k.riffle) {
+      const r0 = T(k.riffle), n = k.riffleN ?? 9;
+      for (let i = 0; i < n; i++) {
+        const p = prog(t, r0 + i * 0.09, 0.42); if (p <= 0 || p >= 1) continue;
+        ctx.save(); ctx.translate(eIn(p) * 900, -eOut(p) * 120); ctx.rotate(eIn(p) * 0.6);
+        page(-w / 2, -h / 2, w, h, { lines: 12 }); ctx.restore();
+      }
+    }
+    page(-w / 2, -h / 2, w, h, { lines: 0 });
+    const cp = k.count ? eIO(prog(t, T(k.count.from), Math.max(.3, T(k.count.to) - T(k.count.from)))) : 0;
+    const ty = cp > 0 ? -h * 0.24 : -h * 0.08;
+    font(cp > 0 ? 44 : 64, 800); ctx.letterSpacing = "6px"; txt(k.title ?? "ՍՑԵՆԱՐ", 0, ty, GRAPH, "center"); ctx.letterSpacing = "0px";
+    ctx.fillStyle = RED; ctx.fillRect(-46, ty + 30, 92, 6);
+    if (cp > 0) {
+      const v = Math.round(lerp(k.count.a, k.count.b, cp)), land = prog(t, T(k.count.to), .35);
+      const pop = 1 + .1 * Math.sin(Math.PI * land) * (land > 0 && land < 1);
+      ctx.save(); ctx.translate(0, h * 0.14); ctx.scale(pop, pop);
+      font(200, 800); txt(String(v), 0, 0, RED, "center");
+      font(56, 700); txt("էջ", 0, 74, GRAPH, "center"); ctx.restore();
+    } else { font(30, 600); txt(k.sub ?? "Առաջին տարբերակ", 0, ty + 80, "#666", "center"); }
+    ctx.restore();
+  },
+
+  // an eye drawn on, then struck through in red at k.strike
+  eye(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x ?? CX, y = k.y ?? 470, s = k.s ?? 1;
+    ctx.save(); ctx.globalAlpha = 1 - L.z; ctx.translate(x, y); ctx.scale(s, s);
+    const p = eOut(prog(t, k.t0, 0.5)), pts = [], pts2 = [];
+    for (let i = 0; i <= 40; i++) { const u = i / 40 * Math.PI; pts.push([-110 + 220 * i / 40, -Math.sin(u) * 62]); pts2.push([-110 + 220 * i / 40, Math.sin(u) * 62]); }
+    drawPath(pts, p, WHITE, 9); drawPath(pts2, p, WHITE, 9);
+    ctx.globalAlpha = (1 - L.z) * p; ctx.beginPath(); ctx.arc(0, 0, 30 * eBack(prog(t, k.t0 + .2, .4)), 0, Math.PI * 2); ctx.fillStyle = WHITE; ctx.fill();
+    if (k.strike) { const sp = eOut(prog(t, T(k.strike), 0.3)); ctx.globalAlpha = 1 - L.z; drawPath([[-140, 90], [140, -90]], sp, RED, 14); }
+    ctx.restore();
+  },
+
+  // label chip with red triangle bullet; slides in from the left
+  chip(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    font(k.size ?? 46, 800); ctx.letterSpacing = "3px";
+    const tw = ctx.measureText(k.text).width, pad = 34, h = (k.size ?? 46) * 1.9;
+    const x = (k.x ?? CX) - (tw + pad * 2 + 40) / 2 + lerp(-60, 0, L.a), y = k.y ?? 470;
+    ctx.save(); ctx.globalAlpha = L.a * (1 - L.z);
+    rrect(x, y - h / 2, tw + pad * 2 + 40, h, h / 2); ctx.fillStyle = GRAPH; ctx.fill();
+    ctx.strokeStyle = "#333"; ctx.lineWidth = 2; ctx.stroke();
+    tri(x + pad + 8, y, 22, RED);
+    txt(k.text, x + pad + 40, y + (k.size ?? 46) * 0.36, WHITE);
+    ctx.restore(); ctx.letterSpacing = "0px";
+  },
+
+  // big number counting a→b between k.t0 (or k.from) and k.to; pops on landing
+  counter(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const c0 = T(k.from ?? k.t0), c1 = T(k.to), p = eIO(prog(t, c0, Math.max(0.3, c1 - c0)));
+    let v = lerp(k.a ?? 0, k.b, p); const s = (k.fmt === "time") ? fmtTime(v) : Math.round(v).toString();
+    const land = prog(t, c1, 0.35), pop = 1 + 0.08 * Math.sin(Math.PI * land) * (land > 0 && land < 1);
+    ctx.save(); ctx.globalAlpha = L.a * (1 - L.z); ctx.translate(k.x ?? CX, k.y ?? 1080); ctx.scale(pop, pop);
+    font(k.size ?? 200, k.mono ? 400 : 800, k.mono ? MONO : SANS);
+    const col = (p >= 1 && k.redOnLand) ? RED : (k.col ?? WHITE);
+    const pre = k.prefix && t >= T(k.prefixAt ?? k.t0) ? k.prefix : "";
+    txt(pre + s + (k.suffix ?? ""), 0, 0, col, k.align ?? "center");
+    if (k.label) { font(k.labelSize ?? 48, 700); txt(k.label, 0, 76, GREY, k.align ?? "center", eOut(prog(t, c1, .4))); }
+    ctx.restore();
+  },
+
+  // film strip running across the frame
+  film(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const y = k.y ?? 520, h = 150, off = ((t - k.t0) * 160) % 120;
+    ctx.save(); ctx.globalAlpha = L.a * (1 - L.z) * (k.alpha ?? 1);
+    const sl = lerp(-W, 0, eExpo(prog(t, k.t0, .6)));
+    ctx.translate(sl, 0);
+    ctx.fillStyle = "#151515"; ctx.fillRect(0, y - h / 2, W, h);
+    ctx.fillStyle = "#000";
+    for (let x = -off; x < W + 120; x += 60) { rrect(x, y - h / 2 + 12, 30, 20, 4); ctx.fill(); rrect(x, y + h / 2 - 32, 30, 20, 4); ctx.fill(); }
+    for (let x = -off * 2; x < W + 240; x += 240) { ctx.fillStyle = "#262626"; ctx.fillRect(x + 10, y - 40, 210, 80); }
+    ctx.restore();
+  },
+
+  // a page that morphs into a 16:9 screen at k.morph, then a timecode ring fills
+  pageScreen(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x ?? CX, y = k.y ?? 860;
+    const m = eIO(prog(t, T(k.morph), 0.6));
+    const w = lerp(440, 860, m), h = lerp(570, 484, m);
+    const ent = eBack(prog(t, k.t0, .5), 1.1);
+    ctx.save(); ctx.globalAlpha = 1 - L.z; ctx.translate(x, y); ctx.scale(ent, ent);
+    if (m < 1) { ctx.globalAlpha = (1 - L.z) * (1 - m); page(-w / 2, -h / 2, w, h, { lines: 13, fill: eOut(prog(t, k.t0 + .1, .9)) }); }
+    if (m > 0) {
+      ctx.globalAlpha = (1 - L.z) * m;
+      rrect(-w / 2, -h / 2, w, h, 18); ctx.fillStyle = "#0b0b0b"; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = WHITE; ctx.stroke();
+      // ghost of the page it came from
+      ctx.setLineDash([10, 10]); ctx.strokeStyle = "#444"; ctx.lineWidth = 2; ctx.strokeRect(-220, -285, 440, 570); ctx.setLineDash([]);
+      // play mark (triangle, white) then progress bar
+      ctx.beginPath(); ctx.moveTo(-44, -62); ctx.lineTo(66, 0); ctx.lineTo(-44, 62); ctx.closePath(); ctx.fillStyle = WHITE; ctx.fill();
+      const pr = eIO(prog(t, T(k.runFrom), Math.max(.4, T(k.runTo) - T(k.runFrom))));
+      ctx.fillStyle = "#333"; ctx.fillRect(-w / 2 + 40, h / 2 - 50, w - 80, 8);
+      ctx.fillStyle = RED; ctx.fillRect(-w / 2 + 40, h / 2 - 50, (w - 80) * pr, 8);
+      ctx.beginPath(); ctx.arc(-w / 2 + 40 + (w - 80) * pr, h / 2 - 46, 14, 0, 7); ctx.fill();
+    }
+    ctx.restore();
+  },
+
+  // text typed character by character (mono), with a red cursor
+  type(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const n = Math.floor(k.text.length * clamp((t - k.t0) / (k.dur ?? 0.06 * k.text.length)));
+    font(k.size ?? 150, 400, MONO);
+    const s = k.text.slice(0, n), x = k.x ?? SAFE_L + 20, y = k.y ?? 900;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    txt(s, x, y, k.col ?? WHITE, "left");
+    const cw = ctx.measureText(s).width;
+    if (n < k.text.length || Math.floor(t * 2.2) % 2 === 0) { ctx.fillStyle = RED; ctx.fillRect(x + cw + 8, y - (k.size ?? 150) * 0.78, (k.size ?? 150) * 0.09, (k.size ?? 150) * 0.92); }
+    ctx.restore();
+  },
+
+  // big sans word that slams in (scale 1.25→1)
+  slam(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const p = eExpo(prog(t, k.t0, .35)), sc = lerp(1.35, 1, p);
+    ctx.save(); ctx.globalAlpha = p * (1 - L.z); ctx.translate(k.x ?? CX, k.y ?? 900); ctx.scale(sc, sc);
+    font(k.size ?? 260, 800, k.mono ? MONO : SANS); txt(k.text, 0, 0, k.col ?? WHITE, k.align ?? "center");
+    if (k.sub) { font(k.subSize ?? 56, 700); txt(k.sub, k.subDx ?? 0, k.subDy ?? 80, k.subCol ?? GREY, k.align ?? "center"); }
+    ctx.restore();
+  },
+
+  // ruler that measures height of the previous element
+  ruler(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x, y0 = k.y0, y1 = k.y1, p = eOut(prog(t, k.t0, .45));
+    ctx.save(); ctx.globalAlpha = 1 - L.z; ctx.strokeStyle = RED; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.moveTo(x, y1); ctx.lineTo(x, lerp(y1, y0, p)); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(x - 16, y1); ctx.lineTo(x + 16, y1); ctx.stroke();
+    if (p > .98) { ctx.beginPath(); ctx.moveTo(x - 16, y0); ctx.lineTo(x + 16, y0); ctx.stroke(); }
+    ctx.restore();
+  },
+
+  // letters in equal-width boxes; boxes draw on, letters drop in one by one
+  cells(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const chars = k.chars, n = chars.length, cw = k.cw ?? 140, x0 = (k.x ?? CX) - n * cw / 2, y = k.y ?? 820;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    for (let i = 0; i < n; i++) {
+      const p = eOut(prog(t, k.t0 + i * 0.08, .35));
+      ctx.strokeStyle = i === (k.redIdx ?? -1) ? RED : "#555"; ctx.lineWidth = 3;
+      ctx.globalAlpha = (1 - L.z) * p; ctx.strokeRect(x0 + i * cw + 6, y - cw * 0.8, cw - 12, cw * 1.2);
+      font(cw * 0.78, 400, MONO); txt(chars[i], x0 + i * cw + cw / 2, y + cw * 0.12 - (1 - p) * 40, WHITE, "center", p);
+    }
+    // equal-width brackets under each cell
+    const bp = eOut(prog(t, T(k.eq ?? k.t0) , .5));
+    ctx.globalAlpha = (1 - L.z) * bp; ctx.strokeStyle = RED; ctx.lineWidth = 4;
+    for (let i = 0; i < n; i++) { const bx = x0 + i * cw + 10, by = y + cw * 0.55; ctx.beginPath(); ctx.moveTo(bx, by - 12); ctx.lineTo(bx, by); ctx.lineTo(bx + (cw - 20) * bp, by); ctx.lineTo(bx + (cw - 20) * bp, by - 12); ctx.stroke(); }
+    ctx.restore();
+  },
+
+  // N pages side by side; lines fill at the same rate; red equal bar across
+  pagesEqual(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const n = k.n ?? 3, pw = 270, ph = 350, gap = 30, x0 = (k.x ?? CX) - (n * pw + (n - 1) * gap) / 2, y = (k.y ?? 860) - ph / 2;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    for (let i = 0; i < n; i++) {
+      const p = eBack(prog(t, k.t0 + i * .09, .45), 1.1);
+      ctx.save(); ctx.translate(0, (1 - p) * 120); ctx.globalAlpha = (1 - L.z) * clamp(p);
+      page(x0 + i * (pw + gap), y, pw, ph, { lines: 11, fill: eIO(prog(t, T(k.fillFrom ?? k.t0), 1.2)) });
+      ctx.restore();
+    }
+    const bp = eOut(prog(t, T(k.eq ?? k.t0), .5));
+    ctx.fillStyle = RED; ctx.fillRect(x0, y + ph + 44, (n * pw + (n - 1) * gap) * bp, 8);
+    if (k.label) { font(64, 800); txt(k.label, CX, y + ph + 140, WHITE, "center", bp); }
+    ctx.restore();
+  },
+
+  // horizontal time bars: rows [{label, from, to, sec, red}]
+  bars(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x0 = SAFE_L + 10, full = SAFE_R - SAFE_L - 20, max = k.max ?? 180;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    k.rows.forEach((r, i) => {
+      const y = (k.y ?? 640) + i * 300, a = eOut(prog(t, T(r.in), .4));
+      if (a <= 0) return;
+      ctx.globalAlpha = (1 - L.z) * a;
+      page(x0, y - 170, 140, 181, { lines: 7, pattern: r.pattern });
+      font(76, 800); txt(r.label, x0 + 170, y - 80, WHITE);
+      font(34, 700); txt("1 էջ", x0 + 172, y - 26, GREY);
+      const g = eIO(prog(t, T(r.from), Math.max(.5, T(r.to) - T(r.from))));
+      const len = full * (r.sec / max) * g;
+      ctx.fillStyle = "#222"; rrect(x0, y + 22, full, 34, 17); ctx.fill();
+      ctx.fillStyle = r.red ? RED : WHITE; rrect(x0, y + 22, Math.max(34, len), 34, 17); ctx.fill();
+      font(96, 400, MONO); txt(fmtTime(r.sec * g), x0 + full, y - 40, r.red ? RED : WHITE, "right");
+    });
+    ctx.restore();
+  },
+
+  // balance beam with two loads; tilts, then settles level at k.level
+  balance(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x ?? CX, y = k.y ?? 860, a = eOut(prog(t, k.t0, .4));
+    const tilt0 = 14 * Math.PI / 180, lv = prog(t, T(k.level), 1.0);
+    const ang = lv <= 0 ? tilt0 * a : tilt0 * Math.exp(-4 * lv) * Math.cos(10 * lv);
+    ctx.save(); ctx.globalAlpha = a * (1 - L.z); ctx.translate(x, y);
+    ctx.fillStyle = "#333"; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(70, 210); ctx.lineTo(-70, 210); ctx.closePath(); ctx.fill();
+    ctx.rotate(-ang); ctx.fillStyle = WHITE; rrect(-410, -12, 820, 24, 12); ctx.fill();
+    [[-350, k.left, WHITE], [350, k.right, RED]].forEach(([px, lab, col]) => {
+      ctx.save(); ctx.translate(px, 0); ctx.rotate(ang);
+      ctx.strokeStyle = "#666"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 10); ctx.lineTo(-70, 140); ctx.moveTo(0, 10); ctx.lineTo(70, 140); ctx.stroke();
+      ctx.fillStyle = "#1a1a1a"; rrect(-100, 140, 200, 24, 12); ctx.fill();
+      font(84, 400, MONO); txt(lab, 0, 118, col, "center");
+      ctx.restore();
+    });
+    ctx.beginPath(); ctx.arc(0, 0, 16, 0, 7); ctx.fillStyle = RED; ctx.fill();
+    ctx.restore();
+    if (lv > .6) { font(72, 800); txt(k.caption ?? "", x, y + 300, WHITE, "center", eOut(prog(t, T(k.level) + .6, .4)) * (1 - L.z)); }
+  },
+
+  // stack of page edges growing (book thickness) beside a counter
+  pileGrow(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const n = Math.round((k.n ?? 90) * eIO(prog(t, T(k.from ?? k.t0), Math.max(.4, T(k.to) - T(k.from ?? k.t0)))));
+    const x = k.x ?? CX, y = k.y ?? 1080;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    const bw = k.bw ?? 380, step = 4.6, top = y - n * step;
+    for (let i = 0; i < n; i++) { ctx.fillStyle = i % 10 === 9 ? "#9a9a9a" : (i % 2 ? "#f2f2f2" : "#dcdcdc"); ctx.fillRect(x - bw / 2, y - (i + 1) * step, bw, step - .8); }
+    if (n > 0) { ctx.beginPath(); ctx.moveTo(x - bw / 2, top); ctx.lineTo(x - bw / 2 + 60, top - 70); ctx.lineTo(x + bw / 2 + 60, top - 70); ctx.lineTo(x + bw / 2, top); ctx.closePath(); ctx.fillStyle = "#fff"; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x + bw / 2, top); ctx.lineTo(x + bw / 2 + 60, top - 70); ctx.lineTo(x + bw / 2 + 60, y - 70); ctx.lineTo(x + bw / 2, y); ctx.closePath(); ctx.fillStyle = "#8d8d8d"; ctx.fill(); }
+    ctx.restore();
+  },
+
+  // bookmark outline draws on, then fills red with a pop
+  bookmark(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = k.x ?? CX, y = k.y ?? 760, s = k.s ?? 1.6;
+    const pts = [[-60, -90], [60, -90], [60, 90], [0, 45], [-60, 90], [-60, -90]];
+    ctx.save(); ctx.globalAlpha = 1 - L.z; ctx.translate(x, y);
+    const f = prog(t, T(k.fill ?? k.t0) , .3), pop = 1 + .12 * Math.sin(Math.PI * f) * (f < 1);
+    ctx.scale(s * pop, s * pop);
+    drawPath(pts.map(p => [p[0], p[1]]), eOut(prog(t, k.t0, .45)), WHITE, 7);
+    if (f > 0) { ctx.globalAlpha = (1 - L.z) * eOut(f); ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(...p) : ctx.moveTo(...p)); ctx.closePath(); ctx.fillStyle = RED; ctx.fill(); }
+    ctx.restore();
+    if (k.text) { font(k.size ?? 84, 800); txt(k.text, x, y + 90 * s + 160, WHITE, "center", eOut(prog(t, k.t0 + .15, .4)) * (1 - L.z)); }
+  },
+
+  // line A typed, struck in red at k.strike; line B typed under it with a red word
+  tense(k, t) {
+    const L = life(k, t); if (!L.on) return;
+    const x = SAFE_L + 20, y = k.y ?? 760;
+    ctx.save(); ctx.globalAlpha = 1 - L.z;
+    font(40, 700); ctx.letterSpacing = "3px"; txt(k.head ?? "", x, y - 170, GREY, "left", eOut(prog(t, k.t0, .4))); ctx.letterSpacing = "0px";
+    font(110, 800);
+    const na = Math.floor(k.a.length * clamp((t - k.t0 - .15) / (0.055 * k.a.length)));
+    const sa = k.a.slice(0, na); txt(sa, x, y, T(k.strike) <= t ? "#666" : WHITE);
+    const sp = eOut(prog(t, T(k.strike), .3)); if (sp > 0) { ctx.fillStyle = RED; ctx.fillRect(x - 10, y - 32, (ctx.measureText(k.a).width + 20) * sp, 9); }
+    const b0 = T(k.bAt), nb = Math.floor(k.b.length * clamp((t - b0) / (0.055 * k.b.length)));
+    const sb = k.b.slice(0, nb);
+    const split = k.b.indexOf(k.red);
+    let cx = x; const by = y + 180;
+    for (let i = 0; i < sb.length; i++) { const ch = sb[i]; const red = i >= split && i < split + k.red.length; txt(ch, cx, by, red ? RED : WHITE); cx += ctx.measureText(ch).width; }
+    if (nb > 0 && (nb < k.b.length || Math.floor(t * 2.2) % 2 === 0)) { ctx.fillStyle = RED; ctx.fillRect(cx + 10, by - 86, 10, 104); }
+    ctx.restore();
+  },
+};
+
+function fmtTime(sec) { sec = Math.max(0, sec); const m = Math.floor(sec / 60), s = Math.floor(sec % 60); return `${m}:${String(s).padStart(2, "0")}`; }
+
+// ---------------------------------------------------------------- captions (karaoke, 1-3 words)
+function captions(t) {
+  if (t >= TL.end_card_start) return;
+  for (const b of TL.beats) {
+    if (t < b.start - 0.05 || t > b.start + b.dur + 0.1) continue;
+    const ws = b.words; let i = ws.findIndex(w => t >= w.s && t < w.e); if (i < 0) i = t < ws[0].s ? 0 : ws.length - 1;
+    // chunk of up to 3 words that breaks after punctuation
+    const chunks = []; let cur = [];
+    ws.forEach((w, j) => { cur.push(j); if (cur.length === 3 || /[։,՝.?՞!]$/.test(w.w)) { chunks.push(cur); cur = []; } });
+    if (cur.length) chunks.push(cur);
+    const ch = chunks.find(c => c.includes(i));
+    font(58, 800); const y = 1338;
+    const parts = ch.map(j => ws[j].w.replace(/[։,՝]$/, ""));
+    const widths = parts.map(p => ctx.measureText(p + " ").width), tot = widths.reduce((a, b) => a + b, 0);
+    let x = CX - tot / 2;
+    ch.forEach((j, n) => {
+      const act = j === i, past = ws[j].s <= t;
+      const pop = act ? 1 + 0.06 * (1 - prog(t, ws[j].s, .18)) : 1;
+      ctx.save(); ctx.translate(x + widths[n] / 2, y); ctx.scale(pop, pop);
+      txt(parts[n], -widths[n] / 2, 0, act ? WHITE : (past ? "#cfcfcf" : "#5c5c5c"));
+      ctx.restore(); x += widths[n];
+    });
+  }
+}
+
+// ---------------------------------------------------------------- ambient: grain + slow grid
+let grain = null;
+function ambient(t) {
+  ctx.fillStyle = "#1c1c1c";
+  const off = (t * 14) % 90;
+  for (let y = -90 + off; y < H; y += 90) for (let x = 0; x < W; x += 90) ctx.fillRect(x, y, 3, 3);
+  if (!grain) { grain = document.createElement("canvas"); grain.width = 540; grain.height = 960; }
+  const g = grain.getContext("2d"), id = g.createImageData(540, 960), seed = Math.floor(t * 24);
+  for (let i = 0; i < id.data.length; i += 4) { const v = rand(i * 0.37 + seed * 101.3) * 255; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 14; }
+  g.putImageData(id, 0, 0); ctx.drawImage(grain, 0, 0, W, H);
+}
+
+// ---------------------------------------------------------------- red sweep between beats
+function sweep(t) {
+  const cuts = TL.beats.slice(1).map(b => b.start - 0.12).concat([TL.end_card_start - 0.12]);
+  for (const c of cuts) {
+    const p = prog(t, c, 0.34); if (p <= 0 || p >= 1) continue;
+    const x = lerp(-80, W + 80, eIO(p));
+    ctx.fillStyle = RED; ctx.fillRect(x - 10, 0, 20, H);
+    ctx.globalAlpha = .22; ctx.fillRect(x - 120, 0, 110, H); ctx.globalAlpha = 1;
+  }
+}
+
+// ---------------------------------------------------------------- end card: real logo, mask wipe reveal
+let LOGO = null;
+function endCard(t) {
+  const t0 = TL.end_card_start; if (t < t0) return;
+  const p = eIO(prog(t, t0 + .1, .9)), lw = 640, lh = LOGO.height * lw / LOGO.width, x = CX - lw / 2, y = 760 - lh / 2;
+  ctx.save(); ctx.beginPath(); ctx.rect(x - 20, y - 20, (lw + 40) * p, lh + 40); ctx.clip(); ctx.drawImage(LOGO, x, y, lw, lh); ctx.restore();
+  if (p > 0 && p < 1) { ctx.fillStyle = RED; ctx.fillRect(x - 20 + (lw + 40) * p, y - 10, 6, lh + 20); }
+  (EP.end_lines || []).forEach((s, i) => { font(i ? 40 : 48, i ? 600 : 800); txt(s, CX, 1060 + i * 66, i ? GREY : WHITE, "center", eOut(prog(t, t0 + .7 + i * .15, .5))); });
+}
+
+// ---------------------------------------------------------------- scene graph
+const SHOTS = [];
+function build() {
+  for (const s of EP.shots) {
+    const k = Object.assign({}, s);
+    k.t0 = T(s.in) + (s.lead ?? -0.08);         // land visuals a hair before the word
+    k.t1 = s.out ? T(s.out) : TL.total + 1;
+    SHOTS.push(k);
+  }
+}
+
+function camera(t) {     // slow push-in per beat + a kick on hits
+  let b = TL.beats.findIndex((bb, i) => t >= bb.start && t < (TL.beats[i + 1]?.start ?? TL.end_card_start));
+  const bs = b >= 0 ? TL.beats[b].start : TL.end_card_start, be = b >= 0 ? (TL.beats[b + 1]?.start ?? TL.end_card_start) : TL.total;
+  let s = 1 + 0.035 * prog(t, bs, be - bs);
+  for (const h of (EP.hits || [])) { const ht = T(h), d = t - ht; if (d >= 0 && d < .35) s += 0.025 * Math.sin(Math.PI * d / .35) * (1 - d / .35); }
+  ctx.translate(CX, 860); ctx.scale(s, s); ctx.translate(-CX, -860);
+}
+
+window.seek = function (t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = BLACK; ctx.fillRect(0, 0, W, H);
+  ambient(t);
+  ctx.save(); camera(t);
+  for (const k of SHOTS) KITS[k.kit](k, t);
+  ctx.restore();
+  sweep(t); endCard(t); captions(t);
+  return true;
+};
+
+window.READY = (async () => {
+  await document.fonts.load("800 40px MArm"); await document.fonts.load("700 40px MArm"); await document.fonts.load("600 40px MArm");
+  await document.fonts.load("400 40px MonoX");
+  LOGO = new Image(); LOGO.src = LOGO_SRC; await LOGO.decode();
+  build(); window.seek(0); return true;
+})();
+
+if (!location.search.includes("render")) {
+  window.READY.then(() => { const st = performance.now(); (function loop() { window.seek(((performance.now() - st) / 1000) % TL.total); requestAnimationFrame(loop); })(); });
+}
+</script>
+</body></html>

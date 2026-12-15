@@ -12,7 +12,7 @@ Two audiences, decide which one each reel serves:
 ## Format
 - 9:16, 1080×1920, 25–40 seconds, 4–7 beats, voice only (no music unless Tigran adds a real track; never cheap or 8-bit sound).
 - One idea per reel. A concrete hook in the first 2 seconds: a number, a claim, a line of dialogue.
-- Visual system: black / white / graphite (#111111) and ONE red accent (#D90429). Real Maghakian logo files only. Montserrat Armenian (from fonter.am). Engine: `engine/render_reel.py`.
+- Visual system: black / white / graphite (#111111) and ONE red accent (#D90429). Real Maghakian logo files only. Montserrat Armenian (from fonter.am). Engine: `engine/render_motion.py` (motion graphics: every key word gets its own visual, see 04-editor).
 - Safe zone: all text between y 360 and y 1420, nothing in the right 120 px.
 
 ## Language
