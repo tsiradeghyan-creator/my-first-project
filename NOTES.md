@@ -1,5 +1,12 @@
 # Handoff log
 
+## 2026-12-16 · Cloud · ep01 editorial redesign (motion design brief)
+- New style `style_editorial.html` in maghakian-reel-bots/engine: ivory paper #F4F0E7, graphite #30333A, ONE cobalt #2339A6 line that lives through the whole reel (64-point path, morphed, never swapped). GHEA Mariam (fonter.am, has «≈»).
+- Rendered: 7 s muted loop proof + full 42.4 s cut at 24 fps with the original voice (sync 0 ms vs master), 2 own ffmpeg paper/click cues. Old black master kept untouched.
+- Drive «03 Հաստատման/ep01…»: files 5 (full) and 6 (proof). Project copy: .claude/skills/maghakian-reel-bots/projects/ep01-editorial/.
+- render_motion.py: fps from episode.json, "muted" mode, relative audio/sfx paths.
+- Open: Tigran's verdict on the style; then make it the night-shift default. Nightly scheduled task still waits for his yes. Nothing published.
+
 ## 2026-12-16 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1216-1…5) and ig/ani_maghaqia/board.md (A-1216-1…5). Apify at its hard limit, Firecrawl at 0 credits (402): no peer or own-page measurement today; ideas built on web trend lists (SocialPilot 12-14, New Engen/Later 12-11), ig/analytics.md and real comments from 12-14. vidIQ IG tools exist but are paid per call, not used without Tigran's yes. Left: Tigran answers M/A-1209…1216 by number; then agents 2–3.
 

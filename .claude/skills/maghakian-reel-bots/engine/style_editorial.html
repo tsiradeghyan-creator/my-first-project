@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8"><title>Editorial style · Maghakian Scripts</title>
+<style>html,body{margin:0;background:#F4F0E7;overflow:hidden}canvas{display:block;width:540px;height:960px}</style>
+<style>/*FONTS*/</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+/*CORE*/
+// =====================================================================================
+// EDITORIAL STYLE — "a printed fashion editorial about cinema that has learned to move"
+// Ivory paper, graphite ink, ONE cobalt line that lives through the whole piece.
+// Everything is drawn from time alone (window.seek). Edit the constants and the
+// LINE keyframes below; geometry is vector, type is live Armenian text.
+// =====================================================================================
+const IVORY = "#F4F0E7", INK = "#30333A", COBALT = "#2339A6", SHEET = "#FBF8F1";
+const INK2 = "rgba(48,51,58,.42)", INK3 = "rgba(48,51,58,.18)";
+const SERIF = "'Mariam'";
+const ML = 96, MR = 940;                              // phone-safe margins (right 140 px kept clear for IG buttons)
+const LINE_W = 9;
+const LIFT = -50;                                     // global vertical offset of the graphic layer
+const CAP_Y = 1442;                                   // caption baseline (unshifted)
+const PROOF = EP.mode === "proof";
+
+// ---------------------------------------------------------------- type helpers
+function serif(px, w = 700, italic = false) { ctx.font = `${italic ? "italic " : ""}${w} ${px}px ${SERIF}`; }
+function sans(px, w = 600) { ctx.font = `${w} ${px}px ${SANS}`; }
+function mono(px) { ctx.font = `400 ${px}px ${MONO}`; }
+// word-by-word print reveal: each word rises 0.6 em inside its own line mask
+function printLine(words, x, y, size, t0, opts = {}) {
+  const gap = opts.stagger ?? .06, a = opts.alpha ?? 1;
+  let cx = x; const lh = size * 1.1;
+  if (opts.align === "right") { cx = x - ctx.measureText(words.join(" ")).width; }
+  words.forEach((w, i) => {
+    const ww = ctx.measureText(w).width;
+    const p = eOut(prog(PT, (Array.isArray(t0) ? t0[i] : t0 + i * gap), .42));
+    if (p > 0 && a > 0) {
+      ctx.save(); ctx.beginPath(); ctx.rect(cx - 4, y - lh, ww + 12, lh * 1.32); ctx.clip();
+      ctx.globalAlpha = a; ctx.fillStyle = opts.col ?? INK; ctx.textAlign = "left";
+      ctx.fillText(w, cx, y + (1 - p) * size * .62); ctx.restore(); ctx.globalAlpha = 1;
+    }
+    cx += ww + ctx.measureText(" ").width;
+  });
+  return cx;
+}
+let PT = 0; // current time for helpers
+// fit a run of words to the text column (ML..MR), never larger than max
+function fitPx(words, max, w = 700, italic = false) { serif(max, w, italic); const m = ctx.measureText(words.join(" ")).width; return m > MR - ML ? Math.floor(max * (MR - ML) / m) : max; }
+// two-tier editorial headline: italic kicker + bold line, each word printed on its own spoken word
+function head(it, itT, bd, bdT, a, o = {}) {
+  if (a <= 0) return;
+  if (it && it.length) { const px = fitPx(it, o.itPx ?? 62, 400, true); serif(px, 400, true); printLine(it, ML, o.itY ?? 492, px, itT.map(x => x - .1), { alpha: a }); }
+  if (bd && bd.length) { const px = fitPx(bd, o.bdPx ?? 150, 700); serif(px, 700); printLine(bd, ML - px * .04, o.bdY ?? 640, px, bdT.map(x => x - .1), { alpha: a }); }
+}
+
+
+// ---------------------------------------------------------------- the screenplay page
+const PAGE_TEXT = [
+  ["h", "ՆԵՐՍ. ՍՏՈՒԴԻԱ — ԳԻՇԵՐ"],
+  ["a", "Սեղանին՝ սառած սուրճ։"],
+  ["a", "Էկրանին՝ դատարկ էջ։"],
+  ["c", "ԱՆԻ"],
+  ["d", "Այս տեսարանը"],
+  ["d", "մեկ էջից երկար"],          // ← the cobalt line lives under this dialogue line
+  ["d", "չի լինելու։"],
+  ["a", "Նա ջնջում է պարբերությունը։"],
+  ["c", "ՏԻԳՐԱՆ"],
+  ["d", "Ու բյուջե՞ն։"],
+];
+const PG = { x: 320, y: 740, w: 440, h: 569 };
+function pageLayout(pg) {          // positions of each text line on a page of any size
+  const s = pg.w / 360, out = [];
+  let y = pg.y + 74 * s;
+  for (const [k, txt0] of PAGE_TEXT) {
+    let x = pg.x + 34 * s;
+    if (k === "c") x = pg.x + 160 * s;
+    if (k === "d") x = pg.x + 96 * s;
+    if (k === "h" || k === "c") y += 10 * s;
+    out.push({ k, txt: txt0, x, y, s });
+    y += 30 * s;
+  }
+  return out;
+}
+function drawPage(pg, opts = {}) {
+  const a = opts.alpha ?? 1; if (a <= 0) return;
+  const s = pg.w / 360;
+  ctx.save(); ctx.globalAlpha = a;
+  ctx.shadowColor = "rgba(48,51,58,.16)"; ctx.shadowBlur = 34 * s; ctx.shadowOffsetY = 14 * s;
+  ctx.fillStyle = SHEET; ctx.fillRect(pg.x, pg.y, pg.w, pg.h); ctx.shadowColor = "transparent";
+  ctx.strokeStyle = "rgba(48,51,58,.22)"; ctx.lineWidth = 1.2; ctx.strokeRect(pg.x, pg.y, pg.w, pg.h);
+  if (opts.text !== false) {
+    mono(17 * s);
+    for (const L of pageLayout(pg)) { ctx.fillStyle = L.k === "h" ? INK : "rgba(48,51,58,.82)"; ctx.textAlign = "left"; ctx.fillText(L.txt, L.x, L.y); }
+  } else {           // tiny pages: text as print-grey rows
+    for (const L of pageLayout(pg)) { mono(17 * s); const w = ctx.measureText(L.txt).width; ctx.fillStyle = "rgba(48,51,58,.55)"; ctx.fillRect(L.x, L.y - 7 * s, w, Math.max(2, 6 * s)); }
+  }
+  mono(17 * s); ctx.fillStyle = INK; ctx.textAlign = "right"; ctx.fillText((opts.num ?? 1) + ".", pg.x + pg.w - 28 * s, pg.y + 40 * s);
+  ctx.restore();
+}
+function underlineSpan(pg) {       // where the cobalt line sits inside the page text block
+  const L = pageLayout(pg)[5]; mono(17 * L.s); const w = ctx.measureText(L.txt).width;
+  return { x1: L.x - 2, x2: L.x + w + 2, y: L.y + 8 * L.s };
+}
+
+// ---------------------------------------------------------------- THE COBALT LINE
+// The line is always 64 points. Every state is a function returning 64 points, and every
+// change between states is a point-by-point interpolation, so it is visibly the same line.
+const N = 64;
+const S = {
+  pageUnderline: (pg = PG, amp = 3.2) => { const u = underlineSpan(pg); return pts(i => [lerp(u.x1, u.x2, i), u.y + Math.sin(i * Math.PI * 5) * amp]); },
+  h: (x1, x2, y) => pts(i => [lerp(x1, x2, i), y]),
+  tilt: (x1, x2, yc, dy) => pts(i => [lerp(x1, x2, i), yc + lerp(dy, -dy, i)]),
+  ribbon: (x, y0, w, h, notch) => {           // bookmark outline: down, notch, up
+    const P = [[x, y0], [x, y0 + h], [x + w / 2, y0 + h - notch], [x + w, y0 + h], [x + w, y0]];
+    return resample(P);
+  },
+};
+function pts(f) { const a = []; for (let i = 0; i < N; i++) a.push(f(i / (N - 1))); return a; }
+function resample(P) {          // resample a polyline to N evenly spaced points
+  const seg = []; let L = 0; for (let i = 1; i < P.length; i++) { const d = Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]); seg.push(d); L += d; }
+  const out = [];
+  for (let k = 0; k < N; k++) {
+    let d = L * k / (N - 1), i = 0; while (i < seg.length - 1 && d > seg[i]) { d -= seg[i]; i++; }
+    const f = seg[i] ? d / seg[i] : 0; out.push([lerp(P[i][0], P[i + 1][0], f), lerp(P[i][1], P[i + 1][1], f)]);
+  }
+  return out;
+}
+function mix(A, B, k) { return A.map((p, i) => [lerp(p[0], B[i][0], k), lerp(p[1], B[i][1], k)]); }
+// a keyframed path: [{at, dur, to: points}] → points at t
+function linePath(t, keys, start) {
+  let cur = start;
+  for (const kf of keys) {
+    if (t < kf.at) break;
+    cur = mix(cur, kf.to, (kf.ease ?? eIO)(prog(t, kf.at, kf.dur)));
+  }
+  return cur;
+}
+function drawLine(P, draw = 1, w = LINE_W) {
+  if (draw <= 0) return;
+  const n = Math.max(2, Math.round(N * draw));
+  ctx.beginPath(); ctx.moveTo(P[0][0], P[0][1]);
+  for (let i = 1; i < n; i++) ctx.lineTo(P[i][0], P[i][1]);
+  ctx.strokeStyle = COBALT; ctx.lineWidth = w; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+}
+
+// ---------------------------------------------------------------- shared pieces
+function folio(t) {
+  const a = eOut(prog(t, 0, .6));
+  ctx.globalAlpha = a;
+  serif(30, 400, true); ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText("Nº 01", ML, 404);
+  sans(19, 600); ctx.letterSpacing = "4px"; ctx.fillStyle = INK2;
+  ctx.fillText("ՍՑԵՆԱՐԻ ԿԱՆՈՆՆԵՐԸ", ML + 96, 402);
+  ctx.textAlign = "right"; ctx.fillText("MAGHAKIAN SCRIPTS", MR, 402); ctx.letterSpacing = "0px";
+  ctx.fillStyle = INK3; ctx.fillRect(ML, 424, (MR - ML) * eOut(prog(t, .1, 1)), 1.5);
+  ctx.globalAlpha = 1;
+}
+function tick(x, y, h, a = 1, col = INK) { ctx.globalAlpha = a; ctx.fillStyle = col; ctx.fillRect(x - 1.25, y - h, 2.5, h); ctx.globalAlpha = 1; }
+function label(s, x, y, a, align = "left", size = 22, col = INK2) { if (a <= 0) return; sans(size, 600); ctx.letterSpacing = "2px"; ctx.globalAlpha = a; ctx.fillStyle = col; ctx.textAlign = align; ctx.fillText(s, x, y); ctx.letterSpacing = "0px"; ctx.globalAlpha = 1; }
+function pageMark(x, y, w, a) { if (a <= 0) return; drawPage({ x, y, w, h: w * 1.294 }, { alpha: a, text: false }); }
+function bar(x, y, len, a, h = 16) { if (a <= 0 || len <= 0) return; ctx.globalAlpha = a; ctx.fillStyle = INK; ctx.fillRect(x, y - h / 2, len, h); ctx.globalAlpha = 1; }
+function dashedV(x, y1, y2, a) { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; ctx.setLineDash([6, 8]); ctx.strokeStyle = INK2; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, y1); ctx.lineTo(x, y2); ctx.stroke(); ctx.restore(); }
+function fmt(sec) { const m = Math.floor(sec / 60), s = Math.round(sec % 60); return `${m}:${String(s).padStart(2, "0")}`; }
+
+// ======================================================================================
+// PROOF — 7 s, muted, loops. The signature move on its own.
+// ======================================================================================
+const AX1 = 300, AX2 = 940, AY = 1360;             // the time scale: 0:00 → 3:00 = 640 px
+const SEC = (AX2 - AX1) / 180;                     // px per second (0:30 = 106.7 px, 3:00 = 640 px)
+const ROW_A = 1050, ROW_B = 1220;                  // short (0:30) and long (3:00) rows
+const MARK = { x: 100, w: 112 };
+
+function proof(t) {
+  PT = t;
+  const start = S.pageUnderline();
+  const P = linePath(t, [
+    { at: 1.2, dur: 1.6, to: S.h(AX1, AX2, AY) },          // straightens + extends into the scale
+    { at: 6.0, dur: .85, to: start },                      // folds back for the loop
+  ], start);
+  // page: locked until 2.8 s, then shrinks into the first one-page mark; reverses at 6.0
+  const toMark = eIO(prog(t, 2.8, .45)) * (1 - eIO(prog(t, 6.1, .75)));
+  const mk = { x: MARK.x, y: ROW_B - MARK.w * 1.294 / 2, w: MARK.w, h: MARK.w * 1.294 };
+  const pg = { x: lerp(PG.x, mk.x, toMark), y: lerp(PG.y, mk.y, toMark), w: lerp(PG.w, mk.w, toMark), h: lerp(PG.h, mk.h, toMark) };
+  drawPage(pg, { text: toMark < .35 });
+  // second, equal one-page mark
+  const m2 = eOut(prog(t, 3.0, .35)) * (1 - eIn(prog(t, 6.0, .35)));
+  pageMark(MARK.x, ROW_A - MARK.w * 1.294 / 2, MARK.w, m2);
+  // scale ticks + end labels
+  const sc = eOut(prog(t, 2.55, .4)) * (1 - eIn(prog(t, 6.0, .4)));
+  for (let s = 0; s <= 180; s += 30) tick(AX1 + s * SEC, AY - 8, s % 60 ? 12 : 22, sc);
+  label("0:00", AX1, AY + 42, sc, "center"); label("3:00", AX2, AY + 42, sc, "center");
+  // bars: same start, same speed; the short one stops at 0:30, the long one runs on to 3:00
+  const grow = s => Math.min(s, Math.max(0, (t - 3.15) / 1.25 * 180));
+  const back = 1 - eIO(prog(t, 6.0, .55));
+  const la = grow(30) * SEC * back, lb = grow(180) * SEC * back;
+  bar(AX1, ROW_A, la, m2 > 0 ? 1 : 0); bar(AX1, ROW_B, lb, 1);
+  dashedV(AX1 + 30 * SEC, ROW_A + 14, AY - 10, eOut(prog(t, 3.4, .3)) * back);
+  dashedV(AX1 + 180 * SEC, ROW_B + 14, AY - 10, eOut(prog(t, 4.45, .3)) * back);
+  // labels arrive after the movement has explained it
+  const lab = eOut(prog(t, 4.45, .35)) * (1 - eIn(prog(t, 6.0, .3)));
+  serif(58, 700); ctx.globalAlpha = lab; ctx.fillStyle = INK; ctx.textAlign = "left";
+  ctx.fillText("0:30", AX1 + 30 * SEC + 18, ROW_A + 20); ctx.textAlign = "right"; ctx.fillText("3:00", AX2, ROW_B - 30); ctx.globalAlpha = 1;
+  label("ՎԵՃ", MARK.x + MARK.w + 20, ROW_A - 62, lab, "left", 22); label("ԿՌԻՎ", MARK.x + MARK.w + 20, ROW_B - 62, lab, "left", 22);
+  // headline. 0–4.35: «Սցենարի մեկ էջը / էկրանին»; 4.6–6.0: the takeaway, held still
+  const hA = Math.min(1, 1 - eIn(prog(t, 4.2, .28)) + eOut(prog(t, 6.3, .5)));
+  const hB = eOut(prog(t, 4.45, .35)) * (1 - eIn(prog(t, 6.0, .3)));
+  serif(66, 400, true); printLine(["Սցենարի", "մեկ", "էջը"], ML, 520, 66, -1, { alpha: hA });
+  serif(150, 700); printLine(["էկրանին"], ML, 680, 150, 2.45, { alpha: hA * (t < 6 ? 1 : 0) });
+  serif(200, 700); ctx.globalAlpha = hB; ctx.fillStyle = INK; ctx.textAlign = "left";
+  ctx.fillText("1 էջ ≈", ML - 8, 640); ctx.fillText("1 րոպե", ML - 8, 840);
+  serif(50, 400, true); ctx.fillStyle = INK2; ctx.fillText("միջինում՝ ամբողջ սցենարով", ML, 925); ctx.globalAlpha = 1;
+  drawLine(P);
+}
+
+// ======================================================================================
+// FULL CUT — six beats on the ep01 voice timeline
+// ======================================================================================
+let KEYS = null, LSTART = null;
+function setup() {
+  if (PROOF) return;
+  const pgU = S.pageUnderline();
+  const bigPage = { x: 345, y: 650, w: 380, h: 492 };
+  KEYS = [
+    // beat 2 — the signature move: line straightens and extends into a timeline (camera locked)
+    { at: T([2, 5]) - .1, dur: 1.5, to: S.h(110, 940, AY) },
+    // beat 3 — becomes the baseline type stands on, then runs through three pages
+    { at: T("b3") - .15, dur: .7, to: S.h(110, 940, 1010) },
+    { at: T([3, 16]) - .1, dur: .6, to: S.h(132, 938, 892) },
+    // beat 4 — the time scale for both pages
+    { at: T("b4") - .2, dur: .7, to: S.h(AX1, AX2, AY) },
+    // beat 5 — tilts like a balance, settles level, then stretches into the whole film
+    { at: T("b5") - .1, dur: .6, to: S.tilt(185, 865, 1010, 70) },
+    { at: T([5, 6]) - .05, dur: .9, to: S.h(185, 865, 1010), ease: t => 1 - Math.exp(-6 * t) * Math.cos(9 * t) * (1 - t) - 0 * t },
+    { at: T([5, 8]) - .1, dur: .8, to: S.h(110, 940, 1180) },
+    // beat 6 — folds into a bookmark on the page, then underlines the present tense
+    { at: T("b6") - .15, dur: .7, to: S.ribbon(640, 650, 46, 250, 26) },
+    { at: T([6, 4]) - .05, dur: .7, to: null /* set below: underline */ },
+    // end — becomes the short rule under the logo
+    { at: T("end") - .05, dur: .7, to: S.h(CX - 90, CX + 90, 1000) },
+  ];
+  LSTART = pgU;
+  window._bigPage = bigPage;
+}
+function tenseUnderline() {
+  serif(132, 700); const a = ctx.measureText("Նա ").width, b = ctx.measureText("մտնում է").width;
+  return S.h(ML + a, ML + a + b, 1028);
+}
+
+function full(t) {
+  PT = t;
+  if (KEYS[8].to === null) KEYS[8].to = tenseUnderline();
+  const P = linePath(t, KEYS, LSTART);
+  const b = n => T("b" + n), w = (x, y) => T([x, y]);
+  const live = (t0, t1, fin = .4, fout = .3) => eOut(prog(t, t0, fin)) * (1 - eIn(prog(t, t1 - fout, fout)));
+
+  // ---------- beat 1 + 2: the page (locked through the signature move)
+  const pageOut = 1 - eIn(prog(t, b(3) - .3, .35));
+  if (pageOut > 0) {
+    // page turns on "էջերն է հաշվում": sheets lift away to the left, the folio number counts
+    const f0 = w(1, 5), f1 = w(1, 7, "e");
+    const cnt = Math.round(lerp(1, 104, eIO(prog(t, f0, f1 - f0))));
+    ctx.save(); ctx.translate(0, (1 - pageOut) * 60); ctx.globalAlpha = pageOut;
+    // under-sheets (stack edges)
+    for (let i = 3; i >= 1; i--) { ctx.fillStyle = "rgba(48,51,58,.07)"; ctx.fillRect(PG.x + i * 4, PG.y + i * 4, PG.w, PG.h); }
+    drawPage(PG, { num: t < f0 ? 1 : cnt, alpha: eOut(prog(t, w(1, 1) - .25, .5)) });
+    for (let i = 0; i < 7; i++) {          // flicking sheets
+      const q = prog(t, f0 + i * ((f1 - f0) / 7), .32); if (q <= 0 || q >= 1) continue;
+      const k = eIO(q), sw = PG.w * Math.cos(k * Math.PI / 2 * 1.0);
+      ctx.save(); ctx.fillStyle = SHEET; ctx.globalAlpha = pageOut * (1 - k * .6);
+      ctx.beginPath(); ctx.moveTo(PG.x, PG.y); ctx.lineTo(PG.x + sw, PG.y + 18 * k); ctx.lineTo(PG.x + sw, PG.y + PG.h - 18 * k); ctx.lineTo(PG.x, PG.y + PG.h); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = "rgba(48,51,58,.25)"; ctx.lineWidth = 1.2; ctx.stroke(); ctx.restore();
+    }
+    ctx.restore(); ctx.globalAlpha = 1;
+  }
+  // headlines beat 1
+  const h1 = live(w(1, 1) - .2, b(2) + .05);
+  if (h1 > 0) {
+    head(["Սցենարը", "կարդալուց", "առաջ", "պրոդյուսերը"], [w(1, 1), w(1, 2), w(1, 3), w(1, 4)], ["էջերն", "է", "հաշվում"], [w(1, 5), w(1, 6), w(1, 7)], h1, { bdPx: 120 });
+  }
+  // headlines beat 2 + scale labels for the one-minute line
+  const h2 = live(b(2) - .05, b(3) + .05);
+  if (h2 > 0) {
+    head(["Մեկ", "էջը", "էկրանին"], [w(2, 3), w(2, 4), w(2, 5)], ["≈ 1 րոպե"], [w(2, 6)], h2, { bdPx: 170, bdY: 668 });
+    const sc = eOut(prog(t, w(2, 5) + 1.2, .4)) * h2;
+    for (let s = 0; s <= 60; s += 10) tick(110 + s * (830 / 60), AY - 8, s % 30 ? 12 : 22, sc);
+    label("0:00", 110, AY + 42, sc, "left"); label("≈ 1:00", 940, AY + 42, sc, "right", 22, INK);
+  }
+
+  // ---------- beat 3: same typeface → equal widths → equally dense pages
+  const b3 = live(b(3) - .1, b(4) + .05);
+  if (b3 > 0) {
+    const tA = live(b(3), w(3, 8)), tB = live(w(3, 8) - .1, w(3, 11)), tC = live(w(3, 11) - .1, w(3, 16)), tD = live(w(3, 16) - .1, b(4) + .05);
+    if (tA > 0) head(["Բոլորը", "գրում", "են"], [w(3, 3), w(3, 4), w(3, 5)], ["նույն", "տառատեսակով"], [w(3, 6), w(3, 7)], tA * b3);
+    if (tB > 0) {
+      head(["Կուրիեր,"], [w(3, 8)], ["տասներկու", "չափի"], [w(3, 9), w(3, 10)], tB * b3);
+      const word = "Courier", n = Math.min(word.length, Math.floor((t - w(3, 8) + .1) / .07));
+      mono(178); ctx.globalAlpha = tB * b3; ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText(word.slice(0, Math.max(0, n)), 110, 988);
+      serif(44, 400, true); ctx.fillStyle = INK2; ctx.fillText("12 pt", 112, 1080 + (1 - eOut(prog(t, w(3, 9), .4))) * 20); ctx.globalAlpha = 1;
+    }
+    if (tC > 0) {
+      head(["Ամեն", "տառ՝"], [w(3, 11), w(3, 12)], ["նույն", "լայնությամբ"], [w(3, 13), w(3, 14)], tC * b3);
+      const chars = ["i", "W", "Մ", "ա"], cw = 165, x0 = CX - chars.length * cw / 2;
+      chars.forEach((c, i) => {
+        const p = eOut(prog(t, w(3, 11) + i * .08, .4)) * tC * b3; if (p <= 0) return;
+        ctx.globalAlpha = p; ctx.strokeStyle = INK2; ctx.lineWidth = 2; ctx.strokeRect(x0 + i * cw + 8, 812, cw - 16, 196);
+        mono(150); ctx.fillStyle = INK; ctx.textAlign = "center"; ctx.fillText(c, x0 + i * cw + cw / 2, 988 - (1 - p) * 30);
+        tick(x0 + i * cw + 8, 1030, 18, p); tick(x0 + (i + 1) * cw - 8, 1030, 18, p); ctx.globalAlpha = 1;
+      });
+    }
+    if (tD > 0) {
+      head(["Բոլոր", "էջերը՝"], [w(3, 17), w(3, 18)], ["նույնքան", "խիտ"], [w(3, 19), w(3, 20)], tD * b3);
+      for (let i = 0; i < 3; i++) {
+        const p = eOut(prog(t, w(3, 16) + i * .1, .45)) * tD * b3;
+        drawPage({ x: 128 + i * 274, y: 760 + (1 - p) * 40, w: 250, h: 323 }, { alpha: p, text: false, num: i + 7 });
+      }
+    }
+  }
+
+  // ---------- beat 4: one page, different screen time (same scale, 3:00 = 6 × 0:30)
+  const b4 = live(b(4) - .1, b(5) + .2);
+  if (b4 > 0) {
+    head(["Նույն", "էջը,"], [w(4, 2), w(4, 3)], ["տարբեր", "ժամանակ"], [w(4, 4), w(4, 6)], b4);
+    const sc = eOut(prog(t, b(4) + .4, .4)) * b4;
+    for (let s = 0; s <= 180; s += 30) tick(AX1 + s * SEC, AY - 8, s % 60 ? 12 : 22, sc);
+    label("0:00", AX1, AY + 42, sc, "center"); label("3:00", AX2, AY + 42, sc, "center");
+    // fight: grows to 3:00 on "երեք րոպե տևել"
+    const mA = eOut(prog(t, w(4, 2) - .1, .4)) * b4, mB = eOut(prog(t, w(4, 10) - .1, .4)) * b4;
+    pageMark(MARK.x, ROW_A - MARK.w * 1.294 / 2, MARK.w, mA); pageMark(MARK.x, ROW_B - MARK.w * 1.294 / 2, MARK.w, mB);
+    const gA = 180 * eIO(prog(t, w(4, 7) - .1, Math.max(.6, w(4, 9, "e") - w(4, 7)))), gB = 30 * eOut(prog(t, w(4, 13) - .1, .55));
+    const away = 1 - eIn(prog(t, b(5) - .1, .45));
+    bar(AX1, ROW_A, gA * SEC * away, mA); bar(AX1, ROW_B, gB * SEC * away, mB);
+    const lA = eOut(prog(t, w(4, 9, "e") - .05, .35)) * b4, lB = eOut(prog(t, w(4, 14, "e") - .05, .35)) * b4;
+    dashedV(AX1 + 180 * SEC, ROW_A + 14, AY - 10, lA * away); dashedV(AX1 + 30 * SEC, ROW_B + 14, AY - 10, lB * away);
+    serif(58, 700); ctx.fillStyle = INK; ctx.globalAlpha = lA * away; ctx.textAlign = "right"; ctx.fillText("3:00", AX2, ROW_A - 30);
+    ctx.globalAlpha = lB * away; ctx.textAlign = "left"; ctx.fillText("0:30", AX1 + 30 * SEC + 18, ROW_B + 20); ctx.globalAlpha = 1;
+    label("ԿՌԻՎ", MARK.x + MARK.w + 20, ROW_A - 62, eOut(prog(t, w(4, 4), .35)) * b4); label("ՎԵՃ", MARK.x + MARK.w + 20, ROW_B - 62, eOut(prog(t, w(4, 12), .35)) * b4);
+  }
+
+  // ---------- beat 5: balance → 90 pages ≈ 1.5 hours
+  const b5 = live(b(5) - .1, b(6) + .05);
+  if (b5 > 0) {
+    const tA = live(b(5) - .1, w(5, 8)), tB = live(w(5, 8) - .1, b(6) + .05);
+    if (tA > 0) {
+      head(["Ամբողջ", "սցենարում"], [w(5, 2), w(5, 3)], ["իրար", "հավասարակշռում", "են"], [w(5, 5), w(5, 6), w(5, 7)], tA * b5);
+      // the pivot and the two weights ride on the line's ends
+      const P0 = P[0], P1 = P[N - 1];
+      ctx.globalAlpha = tA * b5; ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(CX, 1016); ctx.lineTo(CX + 34, 1080); ctx.lineTo(CX - 34, 1080); ctx.closePath(); ctx.fill();
+      serif(52, 700); ctx.textAlign = "center"; ctx.fillText("3:00", P0[0] + 10, P0[1] - 26); ctx.fillText("0:30", P1[0] - 10, P1[1] - 26); ctx.globalAlpha = 1;
+    }
+    if (tB > 0) {
+      serif(220, 700); ctx.globalAlpha = tB * b5 * eOut(prog(t, w(5, 8) - .1, .45)); ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText("90 էջ", ML - 6, 760); ctx.globalAlpha = 1;
+      serif(72, 400, true); printLine(["≈", "մեկուկես", "ժամ"], ML, 880, 72, [w(5, 10), w(5, 11), w(5, 12)].map(x => x - .1), { alpha: tB * b5 });
+      // ninety page ticks ride along the line
+      const n = Math.floor(90 * eIO(prog(t, w(5, 8), Math.max(.6, w(5, 9, "e") - w(5, 8)))));
+      for (let i = 0; i < n; i++) tick(110 + i * (830 / 89), 1172, i % 10 ? 10 : 22, tB * b5, i % 10 ? INK2 : INK);
+      label("0:00", 110, 1228, tB * b5, "left"); label("≈ 1:30:00", 940, 1228, tB * b5 * eOut(prog(t, w(5, 12), .4)), "right", 22, INK);
+    }
+  }
+
+  // ---------- beat 6: save it → next: present tense
+  const b6 = live(b(6) - .15, T("end") + .05);
+  if (b6 > 0) {
+    const tA = live(b(6) - .15, w(6, 4)), tB = live(w(6, 4) - .1, T("end") + .05);
+    if (tA > 0) {
+      drawPage(window._bigPage, { alpha: tA * b6, num: 104 });
+      serif(150, 400, true); printLine(["Պահիր"], ML, 590, 150, w(6, 1) - .1, { alpha: tA * b6 });
+    }
+    if (tB > 0) {
+      sans(22, 600); ctx.letterSpacing = "4px"; ctx.globalAlpha = tB * b6; ctx.fillStyle = INK2; ctx.textAlign = "left"; ctx.fillText("ՀԱՋՈՐԴԸ", ML, 500); ctx.letterSpacing = "0px"; ctx.globalAlpha = 1;
+      head(["Ինչո՞ւ", "են", "սցենարները", "միշտ"], [w(6, 7), w(6, 8), w(6, 9), w(6, 10)], null, null, tB * b6, { itY: 580 });
+      head(["ներկա", "ժամանակով", "գրվում"], [w(6, 11), w(6, 12), w(6, 13)], null, null, tB * b6, { itY: 652 });
+      serif(132, 700);
+      const past = eOut(prog(t, w(6, 5), .4)) * tB * b6, strike = eOut(prog(t, w(6, 9), .35));
+      ctx.globalAlpha = past * (1 - .55 * strike); ctx.fillStyle = INK; ctx.textAlign = "left"; ctx.fillText("Նա մտավ։", ML, 860);
+      const sw = ctx.measureText("Նա մտավ։").width; ctx.fillRect(ML - 6, 822, (sw + 12) * strike, 6); ctx.globalAlpha = 1;
+      ctx.globalAlpha = eOut(prog(t, w(6, 11) - .1, .45)) * b6; ctx.fillText("Նա մտնում է։", ML, 1010); ctx.globalAlpha = 1;
+    }
+  }
+
+  // ---------- end card: real logo, the line becomes its rule
+  const e = eOut(prog(t, T("end") + .2, .7));
+  if (e > 0) {
+    const lw = 780, lh = LOGO.height * lw / LOGO.width;
+    ctx.save(); ctx.beginPath(); ctx.rect(CX - lw / 2 - 10, 0, (lw + 20) * e, H); ctx.clip(); ctx.drawImage(LOGO, CX - lw / 2, 880 - lh / 2, lw, lh); ctx.restore();
+    serif(40, 400, true); ctx.globalAlpha = eOut(prog(t, T("end") + .6, .5)); ctx.fillStyle = INK; ctx.textAlign = "center"; ctx.fillText("48 նախագիծ · 2 300+ սերիա", CX, 1080); ctx.globalAlpha = 1;
+  }
+
+  const appear = eOut(prog(t, w(1, 1) - .25, .5));
+  drawLine(P, appear);
+}
+
+// editorial captions: italic serif, the spoken word in full ink, the rest faded
+function captions(t) {
+  if (t >= TL.end_card_start) return;
+  for (const B of TL.beats) {
+    if (t < B.start - .05 || t > B.start + B.dur + .1) continue;
+    const ws = B.words; let i = ws.findIndex(x => t >= x.s && t < x.e); if (i < 0) i = t < ws[0].s ? 0 : ws.length - 1;
+    const chunks = []; let cur = [];
+    ws.forEach((x, j) => { cur.push(j); if (cur.length === 4 || /[։,՝.?՞!]$/.test(x.w)) { chunks.push(cur); cur = []; } }); if (cur.length) chunks.push(cur);
+    for (let c = chunks.length - 1; c > 0; c--) if (chunks[c].length === 1 && !/[։.?!]$/.test(ws[chunks[c - 1].at(-1)].w)) { chunks[c - 1].push(...chunks[c]); chunks.splice(c, 1); }
+    const ch = chunks.find(c => c.includes(i)); serif(46, 400, true);
+    const parts = ch.map(j => ws[j].w), widths = parts.map(p => ctx.measureText(p + " ").width), tot = widths.reduce((a, b) => a + b, 0);
+    let x = (ML + MR) / 2 - tot / 2;
+    ch.forEach((j, n) => { ctx.fillStyle = j === i ? INK : (ws[j].s <= t ? "rgba(48,51,58,.62)" : "rgba(48,51,58,.28)"); ctx.textAlign = "left"; ctx.fillText(parts[n], x, CAP_Y); x += widths[n]; });
+  }
+}
+
+window.seek = function (t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  paper(IVORY, 9);
+  ctx.translate(0, LIFT);                  // whole graphic sits 50 px higher, clear of IG's bottom overlay
+  folio(PROOF ? 1 : t);
+  if (PROOF) proof(t % 7); else full(t);
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  if (!PROOF) captions(t);
+  return true;
+};
+</script></body></html>

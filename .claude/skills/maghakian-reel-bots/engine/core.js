@@ -124,6 +124,7 @@ let LOGO = null;
 window.READY = (async () => {
   for (const w of [500, 600, 700, 800]) await document.fonts.load(`${w} 40px MArm`);
   await document.fonts.load("400 40px MonoX");
+  for (const f of ["400 40px Mariam", "700 40px Mariam", "italic 400 40px Mariam"]) await document.fonts.load(f);
   LOGO = new Image(); LOGO.src = LOGO_SRC; await LOGO.decode();
   if (window.setup) window.setup();
   window.seek(0); return true;

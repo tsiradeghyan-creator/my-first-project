@@ -12,7 +12,8 @@ import argparse, base64, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-FPS, W, H = 30, 1080, 1920
+W, H = 1080, 1920
+FPS = 30
 
 
 def b64(path):
@@ -24,6 +25,8 @@ def build_page(ep, tl, out_dir):
     css = ""
     for weight, f in [(600, "Montserratarm-SemiBold.otf"), (700, "Montserratarm-Bold.otf"), (800, "Montserratarm-ExtraBold.otf")]:
         css += f"@font-face{{font-family:'MArm';font-weight:{weight};src:url(data:font/otf;base64,{b64(os.path.join(fonts, f))}) format('opentype');}}\n"
+    for weight, style, f in [(400, "normal", "GHEAMariamReg.otf"), (700, "normal", "GHEAMariamBld.otf"), (400, "italic", "GHEAMariamRIt.otf")]:
+        css += f"@font-face{{font-family:'Mariam';font-weight:{weight};font-style:{style};src:url(data:font/otf;base64,{b64(os.path.join(fonts, f))}) format('opentype');}}\n"
     css += f"@font-face{{font-family:'MonoX';font-weight:400;src:url(data:font/ttf;base64,{b64(os.path.join(fonts, 'FreeMono.ttf'))}) format('truetype');}}\n"
     css += f"@font-face{{font-family:'MonoX';font-weight:600;src:url(data:font/ttf;base64,{b64(os.path.join(fonts, 'FreeMono.ttf'))}) format('truetype');}}\n"
     logo = "data:image/svg+xml;base64," + b64(os.path.join(ROOT, "assets", "logo", ep.get("logo", "maghakian-logo-reversed.svg")))
@@ -64,14 +67,14 @@ def mix_audio(ep, tl, out_dir, base):
     total = tl["total"]
     inputs, filters, labels = [], [], []
     for i, b in enumerate(tl["beats"]):
-        inputs += ["-i", b["audio"]]
+        inputs += ["-i", b["audio"] if os.path.isabs(b["audio"]) else os.path.join(base, b["audio"])]
         d = int(b["start"] * 1000)
         filters.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d}[v{i}]")
         labels.append(f"[v{i}]")
     n = len(inputs) // 2
     voice = "".join(labels) + f"amix=inputs={len(labels)}:normalize=0[voice]"
     filters.append(voice)
-    sfx_dir = ep.get("sfx_dir") or os.path.join(ROOT, "..", "..", "..", "reels", "engines", "reel", "audio")
+    sfx_dir = os.path.join(base, ep["sfx_dir"]) if ep.get("sfx_dir") and not os.path.isabs(ep["sfx_dir"]) else ep.get("sfx_dir") or os.path.join(ROOT, "..", "..", "..", "reels", "engines", "reel", "audio")
     sfx = []
     tlf = {"beats": tl["beats"], "end": tl["end_card_start"]}
     for j, s in enumerate(ep.get("sfx", [])):
@@ -119,6 +122,8 @@ def main():
     ep_path = os.path.abspath(a.episode)
     base = os.path.dirname(ep_path)
     ep = json.load(open(ep_path))
+    global FPS
+    FPS = ep.get("fps", 30)
     tl = json.load(open(os.path.join(base, "timeline.json")))
     os.makedirs(a.out, exist_ok=True)
     page = build_page(ep, tl, os.path.abspath(a.out))
@@ -146,6 +151,10 @@ def main():
             sys.exit("encode failed")
     finally:
         br.close(); pw.stop()
+    if ep.get("muted"):
+        final = os.path.join(a.out, ep["slug"] + ".mp4")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high", "-pix_fmt", "yuv420p", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-an", "-movflags", "+faststart", final], check=True)
+        os.remove(silent); print(json.dumps({"reel": final, "seconds": tl["total"]})); return
     wav = mix_audio(ep, tl, a.out, base)
     final = os.path.join(a.out, ep["slug"] + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a",

@@ -1,0 +1,33 @@
+{
+ "slug": "ep01-page-minute-editorial",
+ "template": "style_editorial.html",
+ "logo": "maghakian-logo-horizontal-dark.svg",
+ "fps": 24,
+ "sfx_dir": "sfx",
+ "sfx": [
+  {
+   "file": "paper_flick.wav",
+   "at": [
+    1,
+    5
+   ],
+   "offset": -0.05,
+   "db": -20
+  },
+  {
+   "file": "click.wav",
+   "at": [
+    2,
+    5
+   ],
+   "offset": -0.1,
+   "db": -24
+  },
+  {
+   "file": "paper_flick.wav",
+   "at": "b6",
+   "offset": -0.15,
+   "db": -21
+  }
+ ]
+}
