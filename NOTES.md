@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-16 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1216-1…5) and ig/ani_maghaqia/board.md (A-1216-1…5). Apify at its hard limit, Firecrawl at 0 credits (402): no peer or own-page measurement today; ideas built on web trend lists (SocialPilot 12-14, New Engen/Later 12-11), ig/analytics.md and real comments from 12-14. vidIQ IG tools exist but are paid per call, not used without Tigran's yes. Left: Tigran answers M/A-1209…1216 by number; then agents 2–3.
+
 ## 2026-12-15 — Cloud (reel-bots: style tests)
 - Tigran: motion is fine but the design is weak and the black screen is bad; asked for ~20 styles to choose from. Showed 18 real web references (+2 described). He picked №2 storyboard and №15 set/lighting plan.
 - Built two style templates on a shared core (`engine/core.js`: pencil strokes, hatching, red marker, paper, light-ground karaoke captions): `style_storyboard.html` (pencil panels 1A/1B/2A/2B sliding like a storyboard sheet, red marker counts and arrows) and `style_setplan.html` (top-down set plan on a grid: desk, people marks, camera on a dolly with red FOV cone, KEY/FILL lights, screen, timer). `render_motion.py` takes `template` and `logo` from episode.json. Two 11 s tests of ep01 beats 1–2 sent to Tigran.
