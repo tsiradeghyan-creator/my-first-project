@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-18 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1218-1…5) and ig/ani_maghaqia/board.md (A-1218-1…5); peers + both pages measured with Firecrawl ScrapeCreators (6 credits, Apify still at its hard limit). Found: @ac2.film numbered «Microlearning» series 4.4×→12.8×; Ani's «Եթե դժվար չի...» ep 5 (12-15) 26,625 plays / 58 comments. @maghakianscripts silent 112 days. Left: Tigran answers M/A-1209…1218 by number; then agents 2–3.
+
 ## 2026-12-16 · Cloud · ep01 editorial redesign (motion design brief)
 - New style `style_editorial.html` in maghakian-reel-bots/engine: ivory paper #F4F0E7, graphite #30333A, ONE cobalt #2339A6 line that lives through the whole reel (64-point path, morphed, never swapped). GHEA Mariam (fonter.am, has «≈»).
 - Rendered: 7 s muted loop proof + full 42.4 s cut at 24 fps with the original voice (sync 0 ms vs master), 2 own ffmpeg paper/click cues. Old black master kept untouched.
