@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-20 — Cloud (studio marketing skills)
+- Added four [marketing guides](.claude/skills/MARKETING.md) and updated the existing SEO audit for Codex and Claude Code. The [IG handoffs](.claude/skills/ig-agents/SKILL.md#specialist-handoffs) use approved peers, page-specific planning, draft-only scripts and aggregated audience feedback. Website checks stay separate. Preserve the retired host exclusion.
+- Verified project discovery in both tools, all 23 offline tests and unchanged team status. No site edits, paid calls, account actions, schedule or board changes.
+- Continue from the existing dated approvals. M-1207-1 still needs primary material, M-1209-1 and M-1218-2 need a duplicate review, and M-1215-B awaits style review.
+
 ## 2026-12-20 — Cloud (IG team reliability)
 - GitHub Actions runs the offline suite and checks the current boards and skill links on IG changes. No publishing credentials.
 - Shared Codex/Claude skills and the [operating guide](tools/ig/README.md). Start with `python3 tools/ig/team.py status`. Dated approvals, recoverable batches and rejections, quota reservations, comparable metrics and a fresh reviewer. Four sourced global format signals in memory/trends-radar.md are an initial partial backfill.

@@ -12,6 +12,8 @@ Runs on schedule (Mon/Wed/Fri morning, after trend-scout) or when Tigran asks fo
 5. `ig/<page>/board.md` — what is already proposed/approved, to avoid repeats.
 
 ## Research (per page)
+- Apply [competitor-profiling](../../competitor-profiling/SKILL.md) to the existing peer sample.
+  Reuse the measured groups below. Record one alternative explanation for a standout result.
 - Use approved peers only. For unconfirmed lists, use the page's own evidence and the global radar.
   Follow `apify.md` for reservation and fallback. Run `tools/ig/metrics.py` on one normalized snapshot.
   Use its `outliers` (last 21 days, ≥2× that peer's comparable median, at least three measured plays).
@@ -22,6 +24,8 @@ Runs on schedule (Mon/Wed/Fri morning, after trend-scout) or when Tigran asks fo
   write them into the board under «Առաջարկվող peer-եր» for Tigran to approve. Don't add them to the page file yourself.
 
 ## Ideas
+- Use [content-strategy](../../content-strategy/SKILL.md) to rank candidates. Check agent 4's
+  latest audience themes. Explain the top pick per page and how to test it with owned material.
 - Target 5 distinct ideas per page per run. Check open and delivered items first, including the other page
   and night shift. Adapt an existing idea under its original ID. Leave missing slots open when evidence is thin.
   Prioritize one pick per page by audience fit, evidence, available material and time to produce. Each idea = one outlier pattern or trend × one pillar of OUR page × a real fact or
@@ -29,7 +33,7 @@ Runs on schedule (Mon/Wed/Fri morning, after trend-scout) or when Tigran asks fo
 - Mix: at least 2 reels, at least 1 carousel; one "safe" (proven format), one "bold".
 - Each idea in the board, numbered with the page letter and date: `M-1207-1`, `A-1207-3`:
   - **Hook** (first 1.5 s, on-screen text, Armenian) — 2 variants
-  - **Format** (reel 30–50 s / carousel N slides / story) and which engine (`reels/engines/...`)
+  - **Format** (reel with duration, usually 30–50 s / carousel N slides / story) and which engine (`reels/engines/...`)
   - **Why now** (the outlier or trend link + its numbers)
   - **Material** (which real footage/photos/facts; what Tigran must provide, e.g. Ani's script page)
   - **CTA** (save / send / keyword)

@@ -2,7 +2,7 @@
 name: ig-agents
 description: Tigran's Instagram agent team for @maghakianscripts and Ani Maghakyan's page (@ani_maghaqia) — four agents (trends+ideas, scriptwriter, editor/designer, analytics+comments) that run on a schedule and in the same session after his approval. Use for scheduled "IG ideas" / "IG analytics" runs, when Tigran answers an ideas list with numbers («2-ը ու 4-ը հաստատում եմ»), or says «ագենտներ», «ինստայի համակարգ», «գաղափարներ տուր էջի համար», «վերլուծիր էջը», «քոմենթներին պատասխան գրի». Not for global trend research (trend-scout) or one-off studio copy (ani-digital-marketing).
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   created: 2026-12-07
   model: built after @harutyunyan_ed's 6-agent reel (2026-10-24, 17.5 k plays, 552 comments on a keyword CTA)
 ---
@@ -29,6 +29,21 @@ Comment/DM tool: free only (see `agents/4-analytics-comments.md`).
 4. Apply validated changes with `team.py`, run status again and check the diff. Keep a dated checkpoint in
    NOTES with completed IDs, missing inputs, actual spend and next owner. Later sessions use the same board
    and IDs. No new task scheduler or second database is needed.
+
+## Specialist handoffs
+
+Load only the guide needed for the current step. Use the same approved inputs and the
+existing coordinator. No extra collection, provider calls, publishing or schedule changes.
+
+| Step | Guide | Return to the coordinator |
+|---|---|---|
+| 1 · Compare peers | [competitor-profiling](../competitor-profiling/SKILL.md) | Dated sample, baseline and what remains unknown |
+| 1 · Choose topics | [content-strategy](../content-strategy/SKILL.md) | One priority per page, reason and test |
+| 2–3 · Prepare approved content | [social](../social/SKILL.md) | Script and caption alternatives, then a format check after script approval |
+| 4 · Listen to the audience | [customer-research](../customer-research/SKILL.md) | Redacted themes and counts for the next planning session |
+
+Use [seo-audit](../seo-audit/SKILL.md) separately for an explicit website search question.
+Keep Instagram reach and web search traffic separate.
 
 ## The pipeline
 ```

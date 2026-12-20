@@ -70,7 +70,11 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | `trend-scout` | What is trending worldwide now (formats, audio, AI tools) | Run before planning a content batch |
 | `ig-agents` | The agent team for @maghakianscripts and @ani_maghaqia: ideas from peers' outliers, scripts, edit, weekly analytics, comment replies and keyword DMs | Start with `tools/ig/team.py status`. Mon/Wed/Fri ideas and Monday analytics. Approvals use page and dated batch |
 | `maghakian-reel-bots` | Night shift for @maghakianscripts on the Grok Bot model: Scout, Scriptwriter, Voice & Visual, Editor, Critic, Producer make one faceless Armenian voice reel (ElevenLabs + code engine) and leave it for approval | Night schedule requires activation. Manuals Tigran edits are in Drive «Maghakian Content Bots»; never publishes alone |
-| archive: `content-strategy`, `content-engine`, `crosspost`, `content-creator` | | via `skill-library` |
+| `competitor-profiling` | «Մրցակիցների ո՞ր ռիլերն են լավ աշխատել» | Agent 1 compares approved peers with their own baseline. Global trends stay with `trend-scout` |
+| `content-strategy` | «Ո՞ր թեմայից սկսենք», «ամսվա կոնտենտի պլան» | Agent 1 ranks supported ideas for each page. Preserve existing IDs and dates |
+| `social` | «Ռիլի սկիզբը գրի», «կարուսելի տեքստը պատրաստի» | Agent 2 drafts after idea approval. Agent 3 checks the approved format. Drafts only |
+| `customer-research` | «Ի՞նչ են հարցնում մեր հետևորդները» | Agent 4 groups redacted feedback. Pass themes and uncertainty to agent 1 |
+| archive: `content-engine`, `crosspost`, `content-creator` | | via `skill-library` |
 
 ### Marketing / sales / copy / SEO
 | Skill | Best for | Notes |
@@ -78,7 +82,7 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | `anthropic-skills:ani-digital-marketing` | Pitches, outreach to platforms/producers, website | First choice for selling scripts and productions |
 | `director-desk` (treatment) | Pitch deck / treatment structure + gap audit + branded PDF | Use with ani-digital-marketing for the words |
 | `copywriting` | Landing pages, headlines, CTAs, website copy | Conversion-focused |
-| `seo-audit` | Site SEO problems (maghakianscripts.com) | |
+| `seo-audit` | Website search, indexing and duplicate hosts («կայքի տրաֆիկը բաժանվո՞ւմ է») | Read-only. Keep the retired copy excluded. Skip for Instagram performance |
 | Roast Room (`maghakian-roast-room/`) / `bab-production` | Pressure-test a big decision, offer, price, pitch | Studio and business calls go to the Roast Room, film/TV project calls to bab-production |
 | `anthropic-skills:humanizer` | Make any text sound human | Last step for anything published |
 | archive: `market-research`, `brand-strategist`, `brand-voice`, `copy-editing`, `email-ops`, `lead-intelligence`, `seo` | | via `skill-library` |

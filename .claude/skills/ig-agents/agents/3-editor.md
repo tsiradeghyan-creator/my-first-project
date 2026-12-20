@@ -20,6 +20,8 @@ Runs in the same session after the script is approved.
 - Loudness −14 LUFS, true peak ≤ −1.5 dB.
 
 ## QC before sending
+- Use [social](../../social/SKILL.md) to compare the render to the approved script. Check opening
+  legibility, slide order, payoff and the exact CTA. Return text changes to agent 2 for reapproval.
 - Contact sheet of the finished file at 0.5–1 fps and look at it; every Armenian glyph renders; text not cut
   at the edges; logo is the real file; durations on the beat; audio measured.
 - Send: final MP4/PNGs with SendUserFile, one line of context, plus the caption variants.

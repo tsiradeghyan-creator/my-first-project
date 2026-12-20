@@ -7,6 +7,12 @@ on:
       - '.github/workflows/ig-agents.yml'
       - '.agents/skills/**'
       - '.claude/skills/ig-agents/**'
+      - '.claude/skills/competitor-profiling/**'
+      - '.claude/skills/content-strategy/**'
+      - '.claude/skills/customer-research/**'
+      - '.claude/skills/social/**'
+      - '.claude/skills/seo-audit/**'
+      - '.claude/skills/skill-router/**'
       - '.claude/skills/trend-scout/**'
       - '.claude/skills/maghakian-reel-bots/SKILL.md'
       - 'tools/ig/**'
@@ -29,6 +35,12 @@ jobs:
           sparse-checkout: |
             .agents/skills
             .claude/skills/ig-agents
+            .claude/skills/competitor-profiling
+            .claude/skills/content-strategy
+            .claude/skills/customer-research
+            .claude/skills/social
+            .claude/skills/seo-audit
+            .claude/skills/skill-router
             .claude/skills/trend-scout
             tools/ig
             ig

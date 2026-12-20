@@ -26,6 +26,9 @@ Runs weekly (Monday) on schedule, or when Tigran asks «վերլուծիր», «
   in the private handoff only. Use `ig/.local/` for temporary processing. The public repo may contain
   counts, redacted drafts and reusable public-safe `ig/comments/<KEYWORD>.md` templates only.
 - Questions/criticism: 2 reply variants each (humanizer, page voice; Ani's page in her "middle" language).
+- Use [customer-research](../../customer-research/SKILL.md) on the same deduplicated sample.
+  Add a redacted theme, count, sample size, date range and uncertainty to the current weekly
+  analysis per page. Suggest one test for agent 1. If comments are unavailable, report the gap.
 - Output to Tigran: counts + the replies, ready to copy. Agents never post replies or DMs themselves.
 
 ## Automatic replies and DMs — free path (decided 2026-12-07: "whatever is free")
