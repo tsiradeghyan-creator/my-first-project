@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-20 — Cloud (IG team reliability)
+- Shared Codex/Claude skills and the [operating guide](tools/ig/README.md). Start with `python3 tools/ig/team.py status`. Dated approvals, recoverable batches and rejections, quota reservations, comparable metrics and a fresh reviewer. Four sourced global format signals in memory/trends-radar.md are an initial partial backfill.
+- Verified 19 offline tests and replayed approvals and rejections on copies of all 50 proposals. No change to either board, no paid calls or account actions. Schedules unchanged. Before any metered run, confirm balances and push the pending reservation.
+- Still open: choose dated M/A ideas, reconcile M-1209-1 and M-1218-2 before drafting the recap, correct M-1207-1 from primary material, review M-1215-B's style. The night schedule still requires explicit activation.
+
 ## 2026-12-18 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1218-1…5) and ig/ani_maghaqia/board.md (A-1218-1…5); peers + both pages measured with Firecrawl ScrapeCreators (6 credits, Apify still at its hard limit). Found: @ac2.film numbered «Microlearning» series 4.4×→12.8×; Ani's «Եթե դժվար չի...» ep 5 (12-15) 26,625 plays / 58 comments. @maghakianscripts silent 112 days. Left: Tigran answers M/A-1209…1218 by number; then agents 2–3.
 

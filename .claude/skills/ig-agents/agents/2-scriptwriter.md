@@ -21,5 +21,8 @@ Runs in the same session after Tigran approves an idea.
 - For narrated reels follow `film-crew/references/narrated-reel-rules.md` (one line = one shot).
 
 ## Hand-off
-Board status → «Սցենարը պատրաստ». Tigran approves or corrects; every correction → one line in `ig/learnings.md`.
-Then agent 3.
+Start only from «Հաստատված». Verify the exact ID, source, material rights, keyword and test. If primary
+material is missing, draft independent sections and park the rest in the handoff log without changing stage.
+Save a retrievable script version privately, including caption variants. Use `team.py move … script` with its
+safe label. Revisions invalidate approval of older versions. Record corrections in `ig/learnings.md`.
+Hand the exact revision to agent 3 only after explicit script approval.

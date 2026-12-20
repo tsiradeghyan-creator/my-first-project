@@ -1,0 +1,26 @@
+# Global trend radar
+
+## 🔥 Hot right now
+
+## 📈 Rising
+
+- **[2026-12-18]** Later’s “If you don’t fail…” follows the work behind a win ([example](https://www.instagram.com/p/DgEY9nmhvJ3/)) — test a sequence of real rewrites with unpublished text hidden. ([source](https://later.com/blog/instagram-reels-trends/))
+- **[2026-12-18]** Later’s “Yearly recap” turns footage into a page-by-page scrapbook ([example](https://www.instagram.com/p/Dg8LOjRRPoh/)) — try the page turns on an existing recap idea using cleared footage. ([source](https://later.com/blog/instagram-reels-trends/))
+- **[2026-12-18]** New Engen’s “Things I’m Leaving Behind in 2026” puts 3–6 habits on a carousel or a quiet 6–10 second clip — ask a writer which habits they want to drop and invite readers to add one. ([source](https://newengen.com/insights/instagram-trends/))
+- **[2026-12-18]** New Engen’s “Vision Board vs. Reality” pairs January goals with actual outcomes — test this only where a dated plan and a real photo or clip can be shown together. ([source](https://newengen.com/insights/instagram-trends/))
+
+## 📉 Fading
+
+## 🛠 Platform & algorithm news
+
+## 🤖 AI & tools
+
+## 🎬 Film, TV & long-form
+
+## 🧰 Repos for the zavod
+
+## 🗄 Archive
+
+## [2026-12-20] trend-scout run
+
+Partial backfill covering global Instagram formats only. The four dates above refer to the editorial roundups. Treat these as ideas to test. Audience growth and performance were not measured.

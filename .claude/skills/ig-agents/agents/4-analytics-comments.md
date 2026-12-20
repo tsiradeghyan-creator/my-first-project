@@ -3,19 +3,28 @@
 Runs weekly (Monday) on schedule, or when Tigran asks «վերլուծիր», «քոմենթներին պատասխան գրի».
 
 ## Analytics (both pages)
-- Scrape the last 30 posts of each page with Apify (`apify.md` → "Own posts"): plays, likes, comments, type,
-  date, caption, music. Compute each page's median plays/likes/comments.
+- Check `team.py status` before collection. Use the Monday ending date as the weekly key and the heading
+  `## Շաբաթ YYYY-MM-DD … YYYY-MM-DD (agent 4, scheduled, YYYY-MM-DD)` in `ig/analytics.md`.
+  Resume a partial week in place. Skip completed work. Do not re-request a successful snapshot.
+- Follow `apify.md` to collect up to 30 posts per page. Run `tools/ig/metrics.py` on a single snapshot.
+  Keep one comparison group per page, format, source and endpoint. Show sample size, coverage and
+  missing values. Keep trials separate. Never infer saves, shares or reach from public plays.
 - For every post of the last 7 days: ratio to median, hook, format, CTA, keyword comment count.
 - Write `ig/analytics.md` (newest week on top): table per page + 3 conclusions + 3 actions for next week.
   Mark FACT (numbers) vs HYPOTHESIS (why).
+- Revisit the idea's test after seven days. Where Insights exist compare watch time, saves/reach,
+  sends/reach or qualified inquiries with a like-for-like baseline. For a creator-approved Trial Reel
+  record the 24-hour result separately. Do not enable automatic sharing. One result suggests a follow-up.
 - Promote confirmed patterns to `ig/learnings.md` («աշխատում է» / «չի աշխատում»), one line each, with the numbers.
 - Saves, shares, reach, follows are not public: ask Tigran for a screenshot of Insights once a week, or read them
   through the API once it is connected (below). Don't guess them.
 
 ## Comments (both pages)
-- Scrape comments of the last 10 posts (Apify comment scraper). Sort into: keyword requests (e.g. ՍՑԵՆԱՐ),
+- Collect comments of the last 10 posts via the provider plan. Label partial pages. Sort into: keyword requests (e.g. ՍՑԵՆԱՐ),
   questions, praise, criticism, spam.
-- Keyword requests: list of usernames per keyword in `ig/comments/<KEYWORD>-queue.md` with the DM text to send.
+- Deduplicate by page, post, comment ID and keyword. Keep usernames, private queues and DM delivery state
+  in the private handoff only. Use `ig/.local/` for temporary processing. The public repo may contain
+  counts, redacted drafts and reusable public-safe `ig/comments/<KEYWORD>.md` templates only.
 - Questions/criticism: 2 reply variants each (humanizer, page voice; Ani's page in her "middle" language).
 - Output to Tigran: counts + the replies, ready to copy. Agents never post replies or DMs themselves.
 

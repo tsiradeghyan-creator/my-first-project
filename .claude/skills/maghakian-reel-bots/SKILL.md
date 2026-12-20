@@ -24,7 +24,15 @@ python3 -c "import cairo, cairosvg"   # engine dependencies
 The engine installs its fonts itself. ffmpeg and Chrome are already in the workspace.
 
 ## Part of the ig-agents team (repo my-first-project)
-This is the night shift of `ig-agents` for @maghakianscripts: faceless voice reels that need no footage and no Tigran on camera. Before the run: `git pull origin main`, read `ig/learnings.md` (his lessons outrank these manuals) and `ig/maghakianscripts/board.md` (never repeat a topic already on the board or published). After the run: add the episode to the board under «Դիզայնը պատրաստ» with id `M-MMDD-B`, the topic, the Drive link, the critic verdict and the caption variants; a NOTES.md entry ("Cloud (scheduled reel-bots)"); secret scan; commit; push. When Tigran rejects or corrects a reel, write the lesson as one line in `ig/learnings.md` (date · page · his rule in his words), as ig-agents does.
+This is the night shift of `ig-agents` for @maghakianscripts: faceless voice reels that need no footage and no Tigran on camera. Before the run: `git pull origin main`, read `ig/learnings.md` (his lessons outrank these manuals) and `ig/maghakianscripts/board.md` (never repeat a topic already on the board or published). After the run: add the episode to the board under «Դիզայնը պատրաստ» with id `M-MMDD-B`, the topic, the private folder label and the critic verdict; a NOTES.md entry ("Cloud (scheduled reel-bots)"); secret scan; commit; push. When Tigran rejects or corrects a reel, write the lesson as one line in `ig/learnings.md` (date · page · his rule in his words), as ig-agents does.
+
+### Shared board checkpoint
+Run `python3 tools/ig/team.py status` before collecting material or spending. Resume the existing episode
+by ID, even if a retry runs on a different day. Use `M-YYYYMMDD-B` from 2027. Keep the public card on
+one line starting with `- **M-MMDD-B · reel «Title»**`, with any notes indented by two spaces.
+Keep private Drive links and scripts in the private handoff, only safe labels on the board. If a card
+already exists update that card. Never regenerate a completed asset because the Git push failed.
+Check status again before the final scan and push. A review draft does not activate a schedule.
 
 ## Night run (also what "run the bots" means)
 1. Read Drive: manuals, Inbox, log.

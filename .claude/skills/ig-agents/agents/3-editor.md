@@ -23,4 +23,7 @@ Runs in the same session after the script is approved.
 - Contact sheet of the finished file at 0.5–1 fps and look at it; every Armenian glyph renders; text not cut
   at the edges; logo is the real file; durations on the beat; audio measured.
 - Send: final MP4/PNGs with SendUserFile, one line of context, plus the caption variants.
-- Board status → «Դիզայնը պատրաստ». After posting, Tigran pastes the link (or agent 4 finds it) → «Հրապարակված» with date and the footage used.
+- Only after Tigran approved this script and the rendered file passed QC, record the deliverable label
+  with `team.py move … edit`. A design still needs review. Keep corrections on that same card.
+- After manual publication verify the permalink, account, date and footage against the approved item.
+  Log it with `team.py move … posted`. If uncertain, leave the stage untouched. Never upload on this path.

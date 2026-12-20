@@ -4,8 +4,21 @@ Account: Free plan, $5 platform credit per month, does not roll over (as of 2026
 was almost empty (~$0.06) until the monthly reset. If a run hits the limit, say so in the summary and fall back to
 web tools; don't retry in a loop. Always pass `callOptions.maxTotalChargeUsd`.
 
-Budget per month on Free: ideas runs 3×/week × 2 pages ≈ $3–3.5 at the caps below, analytics weekly ≈ $0.5.
-If Tigran wants more peers or daily runs, the Starter plan is needed.
+## Before collecting peers, own posts or comments
+
+The old estimate missed some calls. At the caps below, 13 idea runs and four analytics runs can cost
+13 × 2 × $0.15 + 4 × 2 × ($0.10 + $0.10) = **$5.50**, already above the $5 allowance before other jobs.
+Check actual remaining free balances each time. Use the smaller of live availability and the local budget.
+
+1. Follow [the coordinator guide](../../../tools/ig/README.md#provider-reservations). Reuse existing results.
+   Only the coordinator can reserve a job with `tools/ig/sources.py`. One reservation covers the whole
+   page/job, including pagination. If sharing a snapshot across pages, charge it only once.
+2. Use Apify with the returned cap, then ScrapeCreators via Firecrawl within confirmed included credits.
+   Omit a provider when unavailable, exhausted, unauthorized or unable to cap the request.
+3. Without coverage use free public web sources, eligible radar entries and dated owned evidence. Mark
+   missing comments, plays or spend unknown. Report gaps explicitly. Never switch to paid vidIQ on your own.
+4. Use the tables below for input formats. The old balances, connector names and prices in the log
+   are historical observations. They do not authorize any new calls.
 
 | Job | Actor | Input (essentials) | Cap |
 |---|---|---|---|

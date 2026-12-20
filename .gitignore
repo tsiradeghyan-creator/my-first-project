@@ -13,3 +13,6 @@ __pycache__/
 # run logs written on the Mac by scheduled jobs (keep out of git so pulls never conflict)
 .claude/skills/**/*.log
 evals/**/raw/
+
+# Private IG working files. Only aggregated results and safe board summaries belong in Git.
+ig/.local/
