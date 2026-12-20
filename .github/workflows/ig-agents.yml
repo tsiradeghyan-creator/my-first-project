@@ -1,0 +1,41 @@
+name: IG team checks
+
+on:
+  push:
+    branches: [main]
+    paths: &ig_paths
+      - '.github/workflows/ig-agents.yml'
+      - '.agents/skills/**'
+      - '.claude/skills/ig-agents/**'
+      - '.claude/skills/trend-scout/**'
+      - '.claude/skills/maghakian-reel-bots/SKILL.md'
+      - 'tools/ig/**'
+      - 'ig/**'
+      - 'memory/trends-radar.md'
+  pull_request:
+    paths: *ig_paths
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .agents/skills
+            .claude/skills/ig-agents
+            .claude/skills/trend-scout
+            tools/ig
+            ig
+            memory
+      - name: Check skill discovery and run offline tests
+        run: |
+          test -s .agents/skills/ig-agents/SKILL.md
+          test -s .agents/skills/trend-scout/SKILL.md
+          python3 -m unittest discover -s tools/ig
+          python3 tools/ig/team.py status

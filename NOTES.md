@@ -1,6 +1,7 @@
 # Handoff log
 
 ## 2026-12-20 — Cloud (IG team reliability)
+- GitHub Actions runs the offline suite and checks the current boards and skill links on IG changes. No publishing credentials.
 - Shared Codex/Claude skills and the [operating guide](tools/ig/README.md). Start with `python3 tools/ig/team.py status`. Dated approvals, recoverable batches and rejections, quota reservations, comparable metrics and a fresh reviewer. Four sourced global format signals in memory/trends-radar.md are an initial partial backfill.
 - Verified 19 offline tests and replayed approvals and rejections on copies of all 50 proposals. No change to either board, no paid calls or account actions. Schedules unchanged. Before any metered run, confirm balances and push the pending reservation.
 - Still open: choose dated M/A ideas, reconcile M-1209-1 and M-1218-2 before drafting the recap, correct M-1207-1 from primary material, review M-1215-B's style. The night schedule still requires explicit activation.
