@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-21 — Cloud (scheduled IG analytics)
+- Week 12-14…12-21 in ig/analytics.md. @maghakianscripts measured free via Windsor.ai (own Insights): the 12-18 Mels & Bella cartoon reel DhF6jwOshSo (posted outside the board; today's ideas run missed it) = 35,783 views, reach 19,997, 363 shares, +36 followers in 3 days. Apify $5.04/$5 until 12-30, Firecrawl 401 → @ani_maghaqia not measured. 1 learning, 6 reply drafts (ig/comments/replies-2026-12-21.md), ՍՑԵՆԱՐ 0, published line on the M board. Left: Tigran posts replies, episode 2 by 12-25, fills footage for DhF6jwOshSo, connects Ani's page to Windsor or sends her Insights; 7-day check of the reel on 12-25.
+
 ## 2026-12-21 — Cloud (scheduled IG ideas)
 - 5+5 ideas in ig/maghakianscripts/board.md (M-1221-1…5) and ig/ani_maghaqia/board.md (A-1221-1…5), fresh-reviewer pass applied. No paid calls: Apify $5.04/$5 until 12-29, Firecrawl balance unreadable (401), so no peer/own-page measurement; trends from New Engen/Later 12-18 pages. Left: Tigran answers M/A-1209…1221 by number (year-end recap ideas now overlap: pick one per page); M-1215-B style verdict; M-1207-1 logline; nothing posted on @maghakianscripts since 2026-08-28.
 

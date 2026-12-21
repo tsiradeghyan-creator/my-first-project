@@ -36,6 +36,13 @@ Notes
 - Speech in a reel: download the video, transcribe locally with faster-whisper large-v3 (`language="hy"`);
   pass a numpy array, not the file path (PyAV in this image rejects `metadata_errors`).
 
+## Own posts of @maghakianscripts: Windsor.ai first (found 2026-12-21)
+The Windsor.ai connector has the `instagram` (organic) account `maghakianscripts` connected. Use it before Apify for that page:
+`get_data(connector="instagram")` with `media_*` fields (views, reach, saved, shares, avg watch, skip rate) and `comment_*` fields,
+`date_preset: last_2yearsT`; account-level daily `reach`, `follower_count`, `saves`, `shares` with `last_28dT`. These are the page's
+own Insights, so saves/shares/reach need no screenshot. 2026-12-21 run: 3 reads, no Apify/Firecrawl spend. Windsor numbers are a
+separate source: never mix them with ScrapeCreators plays. @ani_maghaqia is not connected (only Tigran can connect it).
+
 ## Fallback when Apify is over its limit (tested 2026-12-11)
 The Firecrawl connector's Alexandria provider `scrapecreators` returns the same fields: `instagram/user-reels`
 (`handle`, `trim: true`; 12 reels with play/like/comment counts) and `instagram/user-posts` (12 posts incl. carousels,
