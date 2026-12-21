@@ -8,7 +8,7 @@ description: "Decision system for short cartoons (մուլտ) that aim at 1M+ vi
 Reply to Tigran in Armenian. A million is a target, never a forecast: do not promise it and do not give a probability.
 The system raises the quality and number of good attempts. The idea does most of the work; gates only protect it.
 
-Methods and sources: [references/methods.md](references/methods.md). Tool: `python3 tools/mult/hit.py -h`.
+Methods and sources: [references/methods.md](references/methods.md). Mechanics of 1M+ cartoons: [references/patterns-2026-12.md](references/patterns-2026-12.md). Tool: `python3 tools/mult/hit.py -h`.
 
 ## 0. Count the million first
 `hit.py reach` with the account's own views and reach, and the size of the market. If the target needs more than about

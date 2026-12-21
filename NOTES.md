@@ -2,6 +2,7 @@
 
 ## 2026-12-21 — Cloud (mult-hit: cartoon decision system)
 - New skill `mult-hit` and `tools/mult/hit.py` (reach math, blind-reader idea gate, release gate bound to the file's sha256, per-viewer measurement), 10 offline tests. Answers the two main findings of Tigran's local studio audit (an objection did not block; a PASS belonged to another cut). Audit text and numbers were kept out of this public repo.
+- Spent 10 vidIQ credits at Tigran's yes (44 left): 100 cartoon posts over 1M, mechanics in mult-hit/references/patterns-2026-12.md. 10 ideas given in chat only (unreleased); waits for his number, then an animatic.
 - Not done: the cartoon system itself (`mult.py`) and three other audits are only on Tigran's Mac, not readable from Cloud; the tool is not wired into it. Left: Tigran runs the integration prompt in VS Code, pushes or attaches the audits; asks Ani to accept a Collab on the 12-21 cartoon reel; same-screen 24 h numbers.
 
 ## 2026-12-21 — Cloud (scheduled IG analytics)
