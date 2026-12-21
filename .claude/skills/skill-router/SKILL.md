@@ -39,6 +39,7 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | Skill | Best for | Notes |
 |---|---|---|
 | `short-drama` | Tigran's AI short drama, whole conveyor: cast sheets, episode plan, generation inside a credit cap, take check, assembly with Armenian subtitles, release pack. Four gates answered by number | When he says «շորթ դրամա», «քաստինգ», «հաջորդ սերիան», «հավաքիր սերիան» or names a show with `show.md` |
+| `mult-hit` | Short cartoons aimed at 1M+: local/world track, blind idea test, release gate on the exact file, what to change next | «մուլտ», «միլիոն վյու», «ինչու չգնաց». Decides; prompts still go through `film-crew` |
 | `film-crew` | Any shot, scene, trailer, ad, music video. 7 departments, style lenses (Kubrick, Parajanov, Tarkovsky, The King…) | **Always first** for video/image prompts: single-shot mode for one clip, full mode for several |
 | `seedance-25-director` | Final Seedance 2.5 prompt + UI settings | Default video model for our work |
 | `cinema-worldbuilder-pro-2.0` | Final prompt for Veo, Kling, other engines | Use when the model is not Seedance |

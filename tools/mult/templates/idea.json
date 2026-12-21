@@ -1,0 +1,9 @@
+{
+  "track": "local | world",
+  "want": "", "choice": "", "outcome_a": "", "outcome_b": "", "price": "",
+  "send_to": "who sends this to whom, and with what words",
+  "readers": [
+    {"human": true, "on_project": false, "knows_series": false, "saw_without_sound": true,
+     "retold": false, "named_both_outcomes": false, "would_send_to": "", "leaves_at_sec": null}
+  ]
+}

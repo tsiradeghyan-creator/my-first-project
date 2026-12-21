@@ -1,5 +1,9 @@
 # Handoff log
 
+## 2026-12-21 — Cloud (mult-hit: cartoon decision system)
+- New skill `mult-hit` and `tools/mult/hit.py` (reach math, blind-reader idea gate, release gate bound to the file's sha256, per-viewer measurement), 10 offline tests. Answers the two main findings of Tigran's local studio audit (an objection did not block; a PASS belonged to another cut). Audit text and numbers were kept out of this public repo.
+- Not done: the cartoon system itself (`mult.py`) and three other audits are only on Tigran's Mac, not readable from Cloud; the tool is not wired into it. Left: Tigran runs the integration prompt in VS Code, pushes or attaches the audits; asks Ani to accept a Collab on the 12-21 cartoon reel; same-screen 24 h numbers.
+
 ## 2026-12-21 — Cloud (scheduled IG analytics)
 - Week 12-14…12-21 in ig/analytics.md. @maghakianscripts measured free via Windsor.ai (own Insights): the 12-18 Mels & Bella cartoon reel DhF6jwOshSo (posted outside the board; today's ideas run missed it) = 35,783 views, reach 19,997, 363 shares, +36 followers in 3 days. Apify $5.04/$5 until 12-30, Firecrawl 401 → @ani_maghaqia not measured. 1 learning, 6 reply drafts (ig/comments/replies-2026-12-21.md), ՍՑԵՆԱՐ 0, published line on the M board. Left: Tigran posts replies, episode 2 by 12-25, fills footage for DhF6jwOshSo, connects Ani's page to Windsor or sends her Insights; 7-day check of the reel on 12-25.
 

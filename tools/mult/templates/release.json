@@ -1,0 +1,6 @@
+{
+  "sha256": "", "author": "",
+  "watched": {"by": "", "muted": false, "with_sound": false,
+              "saw": [{"sec": 0, "what": ""}, {"sec": 0, "what": ""}, {"sec": 0, "what": ""}]},
+  "objections": [{"text": "", "by": "", "status": "open | fixed | rejected", "answer": "", "decided_by": ""}]
+}

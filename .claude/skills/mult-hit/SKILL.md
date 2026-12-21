@@ -1,0 +1,73 @@
+---
+name: mult-hit
+description: "Decision system for short cartoons (մուլտ) that aim at 1M+ views: pick local or world track, test the idea on blind people before paid generation, test openings, gate the exact release file, measure per viewer and choose the next change. Use for «մուլտ սարքի», «մուլտի գաղափար», «միլիոն վյու», «ինչու չգնաց մուլտը», «ստուգի մուլտը մինչև դնելը», cartoon retention or reach questions, any cartoon project. Not for prompts (film-crew, seedance) and not for full short-drama production (short-drama)."
+---
+
+# Mult hit
+
+Reply to Tigran in Armenian. A million is a target, never a forecast: do not promise it and do not give a probability.
+The system raises the quality and number of good attempts. The idea does most of the work; gates only protect it.
+
+Methods and sources: [references/methods.md](references/methods.md). Tool: `python3 tools/mult/hit.py -h`.
+
+## 0. Count the million first
+`hit.py reach` with the account's own views and reach, and the size of the market. If the target needs more than about
+10% of everyone in the market, the episode must also travel outside it. Choose the track before writing:
+
+| | local | world |
+|---|---|---|
+| Lives on | a series people already argue about | a situation anyone knows |
+| Dialogue | Armenian, the joke may be in the words | none, or not needed; the joke is in the action |
+| Blind readers | may know the series | do not know the series, watch without sound |
+| Job | sends and comments, the core audience | reach outside the language |
+
+Default mix: two local, one world. Same characters, look and signature in both. Review the mix after 10 episodes.
+An episode that tries to be both usually fails the world test; make two.
+
+## 1. Idea (cheap, many)
+Write 10 one-line ideas, keep 3. Each needs: want, choice, two outcomes that LOOK different, what it costs the hero,
+and one sentence naming who sends it to whom ("a sister to her brother: this is you"). No sender, no episode.
+
+## 2. Animatic before generation
+Draw the poses as rough stills with scratch sound at final length. Show it to at least 6 people outside the project
+who get no explanation. Ask: what happened? what if the hero chose the other way? who would you send it to?
+Record answers in `idea.json` (template in `tools/mult/templates/`), run `hit.py idea`. STOP = rewrite, do not generate.
+AI readers may find mistakes; they never count as readers here.
+
+## 3. Production
+`film-crew` first, then the model skill. Frame 1 already shows the hero and the disturbance: no logo, no title, no
+greeting. By second 2 a stranger can say what is wrong. The hero's face returns before the final hit.
+The last frame leads back into the first when the story allows it.
+
+## 4. Openings
+Make 2 or 3 openings for one body. Compare them as trial reels where the account has the feature: same body, same
+length, same hour, one change. Compare skip rate and sends per 1,000 viewers at 24 h. Two versions with small numbers
+are a hint, not proof. Trial reels start with non-followers; do not compare them with a normal post.
+
+## 5. Release gate
+`hit.py release release.json FINAL.mp4`. It binds the review to the sha256 of the exact file and stops on black or
+frozen picture, no sound, self-review, filler notes and any open objection. Each objection ends as fixed or rejected,
+with the reason and a person's name. A new cut means a new review. The tool cannot know whether a person really
+watched: that stays on the named person.
+Post as a Collab with the author's or cast's larger page when they agree. Publishing is always Tigran's own click.
+
+## 6. Measure and choose one change
+Same screen, at 24 / 72 / 168 h, `hit.py measure now.json baseline.json`. Never mix ages, screens or trial with normal.
+
+| What you see | Change next |
+|---|---|
+| Sends hold, early loss is high | opening only |
+| Early hold is good, sends are low | the idea: who sends it and why |
+| Both good, reach stops | track or distribution: Collab, world version |
+| Both low | drop the format after 3 tries |
+| A second is missing | write UNKNOWN |
+
+One change per episode, written down before release together with what result would prove it wrong.
+Compare with the account's own episodes, not with other people's hits.
+
+## Rules
+- A new project starts with an empty baseline and its own profile (world, hero, voice, look, rights, audience).
+  Nothing passes from another project unless it worked in two.
+- Real actors and characters owned by a broadcaster: written consent and rights before release. Never invent consent.
+- Repository is public: no private metrics, audits, consents or unreleased scripts in commits.
+- Paid generation only after Tigran's yes or inside a written credit cap.
