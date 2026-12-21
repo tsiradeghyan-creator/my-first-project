@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-21 — Cloud (scheduled IG ideas)
+- 5+5 ideas in ig/maghakianscripts/board.md (M-1221-1…5) and ig/ani_maghaqia/board.md (A-1221-1…5), fresh-reviewer pass applied. No paid calls: Apify $5.04/$5 until 12-29, Firecrawl balance unreadable (401), so no peer/own-page measurement; trends from New Engen/Later 12-18 pages. Left: Tigran answers M/A-1209…1221 by number (year-end recap ideas now overlap: pick one per page); M-1215-B style verdict; M-1207-1 logline; nothing posted on @maghakianscripts since 2026-08-28.
+
 ## 2026-12-20 — Cloud (studio marketing skills)
 - Added four [marketing guides](.claude/skills/MARKETING.md) and updated the existing SEO audit for Codex and Claude Code. The [IG handoffs](.claude/skills/ig-agents/SKILL.md#specialist-handoffs) use approved peers, page-specific planning, draft-only scripts and aggregated audience feedback. Website checks stay separate. Preserve the retired host exclusion.
 - Verified project discovery in both tools, all 23 offline tests and unchanged team status. No site edits, paid calls, account actions, schedule or board changes.
