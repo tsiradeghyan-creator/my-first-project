@@ -28,6 +28,7 @@ import unicodedata
 from datetime import datetime
 from pathlib import Path
 
+WINDOWS = ((3, 0.5), (4.5, 0.25), (24, 3), (72, 6), (168, 12))  # hours after publication, tolerance
 RATES = ("shares", "comments", "saves", "follows")
 
 
@@ -68,9 +69,13 @@ def digest(path):
 
 
 def rows(path, key="lines"):
-    found = load(path).get(key)
+    data = load(path)
+    found = data.get(key)
     if not isinstance(found, list) or not found or any(not isinstance(r, dict) for r in found):
         raise BadInput(f"{path}: {key} must be a non-empty list of objects")
+    # count is taken from the human-readable script, so an import that drops beats is caught
+    if data.get("count") != len(found):
+        raise BadInput(f"{path}: count says {data.get('count')} beats, {len(found)} were read")
     return found
 
 
@@ -178,15 +183,23 @@ def script_gate(profile, log, file, author):
 
 
 # ---------- speech: right words from the right mouth ----------
+# Compares what the edit list says. It does not listen: who is really heard needs a human ear.
 def plain(value):
     value = unicodedata.normalize("NFC", str(value or "")).casefold()
     return " ".join(re.sub(r"[^\w\s]", "", value).split())
 
 
 def spoken(profile, script):
+    """A silent beat is fine when its action is written; an empty one is a lost line."""
     names = {c["name"] for c in characters(profile)}
-    return [f"line {i}: speaker {r.get('who')!r} is not in the profile, or the line is empty"
-            for i, r in enumerate(script, 1) if r.get("who") not in names or not plain(r.get("text"))]
+    stop = []
+    for i, r in enumerate(script, 1):
+        if plain(r.get("text")):
+            if r.get("who") not in names:
+                stop.append(f"line {i}: speaker {r.get('who')!r} is not in the profile")
+        elif not text(r.get("action"), 8):
+            stop.append(f"line {i}: no words and no action")
+    return stop
 
 
 def speech(profile, script, edit):
@@ -197,6 +210,10 @@ def speech(profile, script, edit):
     for i, (a, b) in enumerate(zip(script, edit), 1):
         if plain(a.get("text")) != plain(b.get("text")):
             stop.append(f"line {i}: words differ")
+        if b.get("corrected") is True and not text(b.get("heard_by"), 2):
+            stop.append(f"line {i}: transcript corrected by hand, nobody has confirmed it by ear")
+        if not plain(a.get("text")):
+            continue
         if a.get("who") != b.get("who"):
             stop.append(f"line {i}: {a.get('who')} should speak, {b.get('who')} does")
         want = voices.get(a.get("who"))
@@ -408,6 +425,10 @@ def biggest_drop(curve):
     return max(drops, default=None), max(gaps, default=None)
 
 
+def window(hours):
+    return next((h for h, spare in WINDOWS if abs(hours - h) <= spare), None)
+
+
 def measure(now, base=None):
     viewers = number(now.get("reach"), "reach", 1)
     out = {"reach": viewers, "age_hours": number(now.get("age_hours"), "age_hours")}
@@ -426,8 +447,10 @@ def measure(now, base=None):
         out["baseline"] = b
         if now.get("screen") != base.get("screen") or not now.get("screen"):
             notes.append("NOT COMPARABLE: different or missing source screen")
-        elif abs(out["age_hours"] - b["age_hours"]) > 3:
-            notes.append("NOT COMPARABLE: ages differ by more than 3 hours")
+        elif now.get("mode") != base.get("mode") or now.get("mode") not in ("public", "trial"):
+            notes.append("NOT COMPARABLE: mode must be public or trial, and the same for both")
+        elif window(out["age_hours"]) is None or window(out["age_hours"]) != window(b["age_hours"]):
+            notes.append("NOT COMPARABLE: measure both at the same age: 3 h, 4.5 h, 24 h, 72 h or 168 h")
         elif None not in (out["shares_per_1000"], b["shares_per_1000"]):
             better = out["shares_per_1000"] >= b["shares_per_1000"]
             notes.append("sends per viewer " + ("held: keep the idea type, work on the opening"
@@ -488,7 +511,11 @@ def main(argv=None):
         elif a.cmd == "script":
             stop = script_gate(load(a.profile), read_log(a.log), a.file, a.author)
         elif a.cmd == "speech":
-            stop = speech(load(a.profile), rows(a.script), rows(a.edit))
+            script = rows(a.script)
+            stop = speech(load(a.profile), script, rows(a.edit))
+            if not stop and not any(plain(r.get("text")) for r in script):
+                print("RESULT: N/A (no words). Check actions and sound events by eye and ear")
+                return 0
         elif a.cmd == "leak":
             stop = leak(load(a.own), load(a.other), a.files)
         else:

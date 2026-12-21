@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-21 — Cloud (mult-hit: third and fourth audits)
+- Read the remaining two; all four distinct audits are now covered. Fixed two faults they exposed in `hit.py`: a wordless script could not pass, and 3 h was comparable with 5.5 h. Added beat count, hand-corrected words need an ear, trial and public never compared; 21 tests. Prompt for VS Code rewritten in chat. Still open: wiring on the Mac.
+
 ## 2026-12-21 — Cloud (mult-hit: remaining audit gaps)
 - Read Tigran's audits: three uploads are the same file, so two different ones in all. `tools/mult/hit.py` now also has an append-only objection log, script gate, speaker/voice check, rights check, reel-to-file record and a cross-project leak check; 18 tests. Seven role cards in mult-hit/references/roles.md. Release cards no longer hold objections; `release` takes profile and log.
 - Not done: still not wired into `mult.py` (only on the Mac, its folders are closed to Cloud). Tigran has the integration prompt for VS Code. Role tests not run. Open: 24 h numbers of the 12-21 reel, written rights, one choice of episode 3 draft.

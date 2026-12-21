@@ -77,11 +77,11 @@ class Gates(unittest.TestCase):
         return " | ".join(hit.script_gate(PROFILE, hit.read_log(self.log), script, "Writer"))
 
     def test_objection_survives_edits_until_answered_and_reread(self):
-        v1 = self.put("v1.json", {"lines": LINES})
+        v1 = self.put("v1.json", {"count": 2, "lines": LINES})
         self.assertIn("nobody except the author", self.gate(v1))
         hit.add_read(self.log, v1, "script", "Reader", "FAIL", "the vote decides nothing")
         self.assertIn("OPEN", self.gate(v1))
-        v2 = self.put("v2.json", {"lines": LINES + LINES[:1]})
+        v2 = self.put("v2.json", {"count": 3, "lines": LINES + LINES[:1]})
         self.assertIn("OPEN", self.gate(v2))
         self.assertIn("OPEN", " ".join(hit.release(PROFILE, hit.read_log(self.log), self.card, self.ok)))
         with self.assertRaises(hit.BadInput):
@@ -93,7 +93,7 @@ class Gates(unittest.TestCase):
         self.assertEqual(self.gate(v2), "")
 
     def test_only_the_approver_rejects(self):
-        v1 = self.put("v1.json", {"lines": LINES})
+        v1 = self.put("v1.json", {"count": 2, "lines": LINES})
         hit.add_read(self.log, v1, "script", "Reader", "FAIL", "the vote decides nothing")
         hit.add_answer(self.log, 1, v1, "rejected", "Writer", "I do not agree with it")
         self.assertIn("only Lead", self.gate(v1))
@@ -101,7 +101,7 @@ class Gates(unittest.TestCase):
         self.assertEqual(self.gate(v1), "")
 
     def test_removed_log_line_is_noticed(self):
-        v1 = self.put("v1.json", {"lines": LINES})
+        v1 = self.put("v1.json", {"count": 2, "lines": LINES})
         for verdict in ("FAIL", "PASS"):
             hit.add_read(self.log, v1, "script", "Reader", verdict, "the vote decides nothing")
         self.log.write_text(self.log.read_text().splitlines()[1] + "\n")
@@ -115,6 +115,29 @@ class Gates(unittest.TestCase):
         voices = [{**LINES[0], "voice": "v2"}, LINES[1]]
         self.assertEqual(len(hit.speech(PROFILE, LINES, voices)), 1)
         self.assertTrue(hit.speech(PROFILE, LINES, LINES[:1]))
+
+    def test_silent_story_is_allowed_but_not_called_a_pass(self):
+        silent = [{"who": "", "text": "", "action": "the keeper stops and listens"}] * 3
+        self.assertEqual(hit.spoken(PROFILE, silent), [])
+        self.assertTrue(hit.spoken(PROFILE, [{"text": ""}]))
+        self.assertIn("words differ", hit.speech(PROFILE, silent[:1], LINES[:1])[0])
+        f, pr = self.put("q.json", {"count": 3, "lines": silent}), self.put("p.json", PROFILE)
+        r = subprocess.run([sys.executable, hit.__file__, "speech", pr, f, f], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("N/A", r.stdout)
+        self.assertNotIn("GO", r.stdout)
+
+    def test_lost_beats_are_noticed(self):
+        with self.assertRaises(hit.BadInput):
+            hit.rows(self.put("l.json", {"count": 8, "lines": LINES}))
+        with self.assertRaises(hit.BadInput):
+            hit.rows(self.put("m.json", {"lines": LINES}))
+
+    def test_hand_corrected_word_needs_an_ear(self):
+        fixed = [{**LINES[0], "corrected": True}, LINES[1]]
+        self.assertIn("by ear", hit.speech(PROFILE, LINES, fixed)[0])
+        fixed[0]["heard_by"] = "Listener"
+        self.assertEqual(hit.speech(PROFILE, LINES, fixed), [])
 
     def test_rights_need_a_document(self):
         self.assertEqual(len(hit.rights(PILOT)), 2)
@@ -147,7 +170,7 @@ class Gates(unittest.TestCase):
                 hit.bound({**now, **bad}, rec)
 
     def test_command_line_end_to_end(self):
-        pr, script = self.put("profile.json", PROFILE), self.put("s.json", {"lines": LINES})
+        pr, script = self.put("profile.json", PROFILE), self.put("s.json", {"count": 2, "lines": LINES})
         card, film = self.put("r.json", self.card), Path(self.tmp.name) / "ok.mp4"
         def cli(*args):
             return subprocess.run([sys.executable, hit.__file__, *map(str, args)], capture_output=True).returncode
@@ -186,9 +209,14 @@ class Gates(unittest.TestCase):
         self.assertIsNone(m["comments_per_1000"])
 
     def test_measure_refuses_different_ages(self):
-        a = {"screen": "insights", "age_hours": 24, "reach": 1000, "shares": 20}
+        a = {"screen": "insights", "mode": "public", "age_hours": 24, "reach": 1000, "shares": 20}
         self.assertIn("NOT COMPARABLE", hit.measure(a, {**a, "age_hours": 53})["notes"][0])
         self.assertIn("fell", hit.measure({**a, "shares": 10}, a)["notes"][0])
+        early = {**a, "age_hours": 3}
+        self.assertIn("same age", hit.measure({**early, "age_hours": 5.5}, early)["notes"][0])
+        odd = {**a, "age_hours": 50}
+        self.assertIn("same age", hit.measure(odd, odd)["notes"][0])
+        self.assertIn("mode", hit.measure({**a, "mode": "trial"}, a)["notes"][0])
 
     def test_reach(self):
         self.assertEqual(hit.reach(1000, 200, 100, 1000)["share_of_market"], 0.5)

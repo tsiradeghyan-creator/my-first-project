@@ -41,6 +41,8 @@ Every reading goes in with `hit.py read`, FAIL included. `hit.py script` stays S
 text does not clear an objection. Never answer in the approver's name: quote the objection to Tigran and wait.
 
 ## 4. Production
+Fix the final length on the animatic. No paid video for a beat that is not in the approved length, and none before
+`hit.py script` says GO. Cutting a finished film down afterwards throws away paid shots and sometimes the point.
 `film-crew` first, then the model skill. Frame 1 already shows the hero and the disturbance: no logo, no title, no
 greeting. By second 2 a stranger can say what is wrong. The hero's face returns before the final hit.
 The last frame leads back into the first when the story allows it.
@@ -51,7 +53,9 @@ length, same hour, one change. Compare skip rate and sends per 1,000 viewers at 
 are a hint, not proof. Trial reels start with non-followers; do not compare them with a normal post.
 
 ## 6. Release gate
-First `hit.py speech`: right words, right speaker, right voice in the edit. Then
+First `hit.py speech`: right words, right speaker, right voice in the edit. A word corrected by hand in the transcript
+stays open until an Armenian speaker hears it in the final mix without subtitles. The tool compares the edit list, not
+the sound: the same listener says who is speaking. A silent story gives N/A, not a pass. Then
 `hit.py release profile.json log.jsonl release.json FINAL.mp4`. It binds the review to the sha256 of the exact file and
 stops on black or frozen picture, no sound, self-review, filler notes, open objections and rights without a document.
 A new cut means a new review. The tool cannot know whether a person really watched: that stays on the named person.
@@ -59,7 +63,7 @@ After Tigran publishes, `hit.py publish` ties the reel ID to that file; it refus
 Post as a Collab with the author's or cast's larger page when they agree. Publishing is always Tigran's own click.
 
 ## 7. Measure and choose one change
-Same screen, at 24 / 72 / 168 h, `hit.py measure now.json baseline.json --published published.json`. Never mix ages, screens or trial with normal.
+Same screen, at 3 (±0.5) / 4.5 (±0.25) / 24 (±3) / 72 (±6) / 168 (±12) h, `hit.py measure now.json baseline.json --published published.json`. Never mix ages, screens or trial with normal.
 
 | What you see | Change next |
 |---|---|
@@ -73,6 +77,11 @@ One change per episode, written down before release together with what result wo
 Compare with the account's own episodes, not with other people's hits.
 
 ## Rules
+- Cut times, shot counts and beats belong to one cut. A new cut starts with them empty; never inherit them.
+- One current premise per episode. A script import must keep every beat, silent ones included (`count`).
+- A vote or question at the end is optional. Remove the hero's decision: if nothing changes, rewrite.
+- Shares per view and shares per viewer are different numbers; keep the source's own name for each.
+- The next episode outranks the next audit: fix what was reproduced, then make the film.
 - Before a second project's text leaves the desk: `hit.py leak own.json other.json FILES`. Zero hits; a person checks paraphrase.
 - A new project starts with an empty baseline and its own profile (world, hero, voice, look, rights, audience).
   Nothing passes from another project unless it worked in two.
