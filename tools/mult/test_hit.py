@@ -1,4 +1,4 @@
-import copy, json, subprocess, tempfile, unittest
+import copy, json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 import hit
 
@@ -8,6 +8,14 @@ IDEA = {"track": "world", "want": "wants the last biscuit", "choice": "takes it 
         "outcome_a": "eats alone, room goes dark", "outcome_b": "shares, gets the cake",
         "price": "loses the biscuit", "send_to": "a sister to a brother: this is you",
         "readers": [READER] * 6}
+
+
+ORIGINAL = {"original": True}
+PROFILE = {"id": "station", "approver": "Lead", "characters": [
+    {"name": "Գոռ", "voice": "v1", "rights": ORIGINAL}, {"name": "Սեդա", "voice": "v2", "rights": ORIGINAL}]}
+PILOT = {"id": "pilot-x", "approver": "Lead", "private_terms": ["գրամեքենա", "134 սերիա"],
+         "characters": [{"name": "Անի", "voice": "v9"}, {"name": "Մելս"}]}
+LINES = [{"who": "Գոռ", "text": "Էլի զրո ա։", "voice": "v1"}, {"who": "Սեդա", "text": "Գրի՛ր երեկվանը։", "voice": "v2"}]
 
 
 def video(path, src):
@@ -24,7 +32,7 @@ class Gates(unittest.TestCase):
         video(d / "black.mp4", "color=black:s=180x320:r=10")
         video(d / "still.mp4", "color=red:s=180x320:r=10")
         cls.ok, cls.black, cls.still = (hit.inspect(d / f"{n}.mp4") for n in ("ok", "black", "still"))
-        cls.card = {"sha256": cls.ok["sha256"], "author": "Author", "objections": [],
+        cls.card = {"sha256": cls.ok["sha256"], "author": "Author",
                     "watched": {"by": "Viewer", "muted": True, "with_sound": True, "saw": [
                         {"sec": 0, "what": "colour bars slide in"}, {"sec": 2, "what": "the square crosses"},
                         {"sec": 3.5, "what": "counter reaches the end"}]}}
@@ -33,10 +41,21 @@ class Gates(unittest.TestCase):
     def tearDownClass(cls):
         cls.tmp.cleanup()
 
+    def setUp(self):
+        self.box = tempfile.TemporaryDirectory()
+        self.addCleanup(self.box.cleanup)
+        self.dir = Path(self.box.name)
+        self.log = self.dir / "log.jsonl"
+
+    def put(self, name, value):
+        p = self.dir / name
+        p.write_text(value if isinstance(value, str) else json.dumps(value, ensure_ascii=False), encoding="utf-8")
+        return p
+
     def stops(self, media=None, **change):
         card = copy.deepcopy(self.card)
         card.update(change)
-        return " | ".join(hit.release(card, media or self.ok))
+        return " | ".join(hit.release(PROFILE, [], card, media or self.ok))
 
     def test_good_file_passes(self):
         self.assertEqual(self.stops(), "")
@@ -54,14 +73,98 @@ class Gates(unittest.TestCase):
         self.assertIn("their own", s)
         self.assertIn("3 different", s)
 
-    def test_objection_blocks_until_answered(self):
-        o = {"text": "the vote decides nothing", "status": "open"}
-        self.assertIn("OPEN", self.stops(objections=[o]))
-        self.assertIn("without answer", self.stops(objections=[{**o, "status": "fixed"}]))
-        done = {**o, "status": "rejected", "answer": "the short cut ends before it", "decided_by": "Lead"}
-        self.assertEqual(self.stops(objections=[done]), "")
+    def gate(self, script):
+        return " | ".join(hit.script_gate(PROFILE, hit.read_log(self.log), script, "Writer"))
+
+    def test_objection_survives_edits_until_answered_and_reread(self):
+        v1 = self.put("v1.json", {"lines": LINES})
+        self.assertIn("nobody except the author", self.gate(v1))
+        hit.add_read(self.log, v1, "script", "Reader", "FAIL", "the vote decides nothing")
+        self.assertIn("OPEN", self.gate(v1))
+        v2 = self.put("v2.json", {"lines": LINES + LINES[:1]})
+        self.assertIn("OPEN", self.gate(v2))
+        self.assertIn("OPEN", " ".join(hit.release(PROFILE, hit.read_log(self.log), self.card, self.ok)))
         with self.assertRaises(hit.BadInput):
-            self.stops(objections=None)
+            hit.add_answer(self.log, 1, v1, "fixed", "Writer", "changed the ending")
+        hit.add_answer(self.log, 1, v2, "fixed", "Writer", "changed the ending")
+        hit.add_read(self.log, v2, "script", "Writer", "PASS", "I like my own script")
+        self.assertIn("nobody else has read", self.gate(v2))
+        hit.add_read(self.log, v2, "script", "Reader", "PASS", "now the choice matters")
+        self.assertEqual(self.gate(v2), "")
+
+    def test_only_the_approver_rejects(self):
+        v1 = self.put("v1.json", {"lines": LINES})
+        hit.add_read(self.log, v1, "script", "Reader", "FAIL", "the vote decides nothing")
+        hit.add_answer(self.log, 1, v1, "rejected", "Writer", "I do not agree with it")
+        self.assertIn("only Lead", self.gate(v1))
+        hit.add_answer(self.log, 1, v1, "rejected", "Lead", "the vote is a joke, keep it")
+        self.assertEqual(self.gate(v1), "")
+
+    def test_removed_log_line_is_noticed(self):
+        v1 = self.put("v1.json", {"lines": LINES})
+        for verdict in ("FAIL", "PASS"):
+            hit.add_read(self.log, v1, "script", "Reader", verdict, "the vote decides nothing")
+        self.log.write_text(self.log.read_text().splitlines()[1] + "\n")
+        with self.assertRaises(hit.BadInput):
+            hit.read_log(self.log)
+
+    def test_swapped_speakers_and_voices(self):
+        self.assertEqual(hit.speech(PROFILE, LINES, LINES), [])
+        swapped = [{**LINES[0], "who": "Սեդա"}, {**LINES[1], "who": "Գոռ"}]
+        self.assertEqual(len(hit.speech(PROFILE, LINES, swapped)), 2)
+        voices = [{**LINES[0], "voice": "v2"}, LINES[1]]
+        self.assertEqual(len(hit.speech(PROFILE, LINES, voices)), 1)
+        self.assertTrue(hit.speech(PROFILE, LINES, LINES[:1]))
+
+    def test_rights_need_a_document(self):
+        self.assertEqual(len(hit.rights(PILOT)), 2)
+        r = {"who": "Actor", "covers": "likeness, reels", "date": "2026-01-01", "document": "contract 4"}
+        self.assertEqual(hit.rights({"characters": [{"name": "Մելս", "rights": r}]}), [])
+
+    def test_release_stops_without_rights(self):
+        self.assertIn("rights for", " ".join(hit.release(PILOT, [], self.card, self.ok)))
+
+    def test_leak(self):
+        clean = self.put("a.txt", "Գոռը մեխանիկա է սովորում։ Անիմաստ է։")
+        dirty = self.put("b.txt", "x\nԱնի՞ն գրամեքենայի մոտ է, Մելսի հետ։")
+        self.assertEqual(hit.leak(PROFILE, PILOT, [clean]), [])
+        self.assertEqual(len(hit.leak(PROFILE, PILOT, [dirty])), 3)
+        self.assertEqual(hit.leak(PILOT, PILOT, [dirty]), [])
+
+    def test_publication_binds_reel_file_and_numbers(self):
+        out = self.dir / "p.json"
+        at = "2026-01-01T19:00+04:00"
+        self.assertIn("another cut", hit.publish(self.ok, "ABC", 47.5, at, out)[0])
+        self.assertFalse(out.exists())
+        self.assertEqual(hit.publish(self.ok, "ABC", 4, at, out), [])
+        with self.assertRaises(hit.BadInput):
+            hit.publish(self.ok, "ABC", 4, at, out)
+        rec = hit.load(out)
+        now = {"reel": "ABC", "measured_at": "2026-01-02T15:00+00:00", "reach": 10}
+        self.assertEqual(hit.bound(now, rec)["age_hours"], 24)
+        for bad in ({"reel": "XYZ"}, {"measured_at": "2026-01-02T15:00"}, {"measured_at": "2025-01-02T15:00+00:00"}):
+            with self.assertRaises(hit.BadInput):
+                hit.bound({**now, **bad}, rec)
+
+    def test_command_line_end_to_end(self):
+        pr, script = self.put("profile.json", PROFILE), self.put("s.json", {"lines": LINES})
+        card, film = self.put("r.json", self.card), Path(self.tmp.name) / "ok.mp4"
+        def cli(*args):
+            return subprocess.run([sys.executable, hit.__file__, *map(str, args)], capture_output=True).returncode
+        self.assertEqual(cli("read", self.log, script, "--stage", "script", "--by", "Reader",
+                             "--verdict", "FAIL", "--text", "the vote decides nothing"), 0)
+        self.assertEqual(cli("script", pr, self.log, script, "--author", "Writer"), 1)
+        self.assertEqual(cli("release", pr, self.log, card, film), 1)
+        self.assertEqual(cli("answer", self.log, 1, script, "--status", "rejected", "--by", "Lead",
+                             "--why", "the vote is a joke, keep it"), 0)
+        self.assertEqual(cli("script", pr, self.log, script, "--author", "Writer"), 0)
+        self.assertEqual(cli("speech", pr, script, script), 0)
+        out = self.dir / "p.json"
+        self.assertEqual(cli("publish", pr, self.log, card, film, "--reel", "ABC", "--seconds", 4,
+                             "--at", "2026-01-01T19:00+04:00", "--out", out), 0)
+        now = self.put("n.json", {"reel": "ABC", "measured_at": "2026-01-02T19:00+04:00", "reach": 10})
+        self.assertEqual(cli("measure", now, "--published", out), 0)
+        self.assertEqual(cli("leak", pr, self.put("o.json", PILOT), script), 0)
 
     def test_idea(self):
         self.assertEqual(hit.idea(IDEA), [])
@@ -93,7 +196,8 @@ class Gates(unittest.TestCase):
     def test_templates_are_not_accepted_empty(self):
         t = Path(hit.__file__).parent / "templates"
         self.assertTrue(hit.idea(json.loads((t / "idea.json").read_text())))
-        self.assertTrue(hit.release(json.loads((t / "release.json").read_text()), self.ok))
+        self.assertTrue(hit.release(PROFILE, [], json.loads((t / "release.json").read_text()), self.ok))
+        self.assertTrue(hit.rights(json.loads((t / "profile.json").read_text())))
 
 
 if __name__ == "__main__":

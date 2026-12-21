@@ -1,5 +1,9 @@
 # Handoff log
 
+## 2026-12-21 — Cloud (mult-hit: remaining audit gaps)
+- Read Tigran's audits: three uploads are the same file, so two different ones in all. `tools/mult/hit.py` now also has an append-only objection log, script gate, speaker/voice check, rights check, reel-to-file record and a cross-project leak check; 18 tests. Seven role cards in mult-hit/references/roles.md. Release cards no longer hold objections; `release` takes profile and log.
+- Not done: still not wired into `mult.py` (only on the Mac, its folders are closed to Cloud). Tigran has the integration prompt for VS Code. Role tests not run. Open: 24 h numbers of the 12-21 reel, written rights, one choice of episode 3 draft.
+
 ## 2026-12-21 — Cloud (mult-hit: cartoon decision system)
 - New skill `mult-hit` and `tools/mult/hit.py` (reach math, blind-reader idea gate, release gate bound to the file's sha256, per-viewer measurement), 10 offline tests. Answers the two main findings of Tigran's local studio audit (an objection did not block; a PASS belonged to another cut). Audit text and numbers were kept out of this public repo.
 - Spent 10 vidIQ credits at Tigran's yes (44 left): 100 cartoon posts over 1M, mechanics in mult-hit/references/patterns-2026-12.md. 10 ideas given in chat only (unreleased); waits for his number, then an animatic.

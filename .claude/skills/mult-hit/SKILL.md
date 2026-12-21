@@ -8,7 +8,7 @@ description: "Decision system for short cartoons (մուլտ) that aim at 1M+ vi
 Reply to Tigran in Armenian. A million is a target, never a forecast: do not promise it and do not give a probability.
 The system raises the quality and number of good attempts. The idea does most of the work; gates only protect it.
 
-Methods and sources: [references/methods.md](references/methods.md). Mechanics of 1M+ cartoons: [references/patterns-2026-12.md](references/patterns-2026-12.md). Tool: `python3 tools/mult/hit.py -h`.
+Methods and sources: [references/methods.md](references/methods.md). Mechanics of 1M+ cartoons: [references/patterns-2026-12.md](references/patterns-2026-12.md). Seven roles and their tests: [references/roles.md](references/roles.md). Tool: `python3 tools/mult/hit.py -h`.
 
 ## 0. Count the million first
 `hit.py reach` with the account's own views and reach, and the size of the market. If the target needs more than about
@@ -34,25 +34,32 @@ who get no explanation. Ask: what happened? what if the hero chose the other way
 Record answers in `idea.json` (template in `tools/mult/templates/`), run `hit.py idea`. STOP = rewrite, do not generate.
 AI readers may find mistakes; they never count as readers here.
 
-## 3. Production
+## 3. Script lock
+Each project has one `profile.json` (hero, voices, rules, rights, who has the last word) and each episode one `log.jsonl`.
+Every reading goes in with `hit.py read`, FAIL included. `hit.py script` stays STOP until each objection is answered:
+`fixed` needs a changed file and a new PASS from someone else, `rejected` needs the approver's reason. Editing the
+text does not clear an objection. Never answer in the approver's name: quote the objection to Tigran and wait.
+
+## 4. Production
 `film-crew` first, then the model skill. Frame 1 already shows the hero and the disturbance: no logo, no title, no
 greeting. By second 2 a stranger can say what is wrong. The hero's face returns before the final hit.
 The last frame leads back into the first when the story allows it.
 
-## 4. Openings
+## 5. Openings
 Make 2 or 3 openings for one body. Compare them as trial reels where the account has the feature: same body, same
 length, same hour, one change. Compare skip rate and sends per 1,000 viewers at 24 h. Two versions with small numbers
 are a hint, not proof. Trial reels start with non-followers; do not compare them with a normal post.
 
-## 5. Release gate
-`hit.py release release.json FINAL.mp4`. It binds the review to the sha256 of the exact file and stops on black or
-frozen picture, no sound, self-review, filler notes and any open objection. Each objection ends as fixed or rejected,
-with the reason and a person's name. A new cut means a new review. The tool cannot know whether a person really
-watched: that stays on the named person.
+## 6. Release gate
+First `hit.py speech`: right words, right speaker, right voice in the edit. Then
+`hit.py release profile.json log.jsonl release.json FINAL.mp4`. It binds the review to the sha256 of the exact file and
+stops on black or frozen picture, no sound, self-review, filler notes, open objections and rights without a document.
+A new cut means a new review. The tool cannot know whether a person really watched: that stays on the named person.
+After Tigran publishes, `hit.py publish` ties the reel ID to that file; it refuses when Instagram shows another length.
 Post as a Collab with the author's or cast's larger page when they agree. Publishing is always Tigran's own click.
 
-## 6. Measure and choose one change
-Same screen, at 24 / 72 / 168 h, `hit.py measure now.json baseline.json`. Never mix ages, screens or trial with normal.
+## 7. Measure and choose one change
+Same screen, at 24 / 72 / 168 h, `hit.py measure now.json baseline.json --published published.json`. Never mix ages, screens or trial with normal.
 
 | What you see | Change next |
 |---|---|
@@ -66,6 +73,7 @@ One change per episode, written down before release together with what result wo
 Compare with the account's own episodes, not with other people's hits.
 
 ## Rules
+- Before a second project's text leaves the desk: `hit.py leak own.json other.json FILES`. Zero hits; a person checks paraphrase.
 - A new project starts with an empty baseline and its own profile (world, hero, voice, look, rights, audience).
   Nothing passes from another project unless it worked in two.
 - Real actors and characters owned by a broadcaster: written consent and rights before release. Never invent consent.

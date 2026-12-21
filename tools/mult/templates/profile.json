@@ -1,0 +1,10 @@
+{
+  "id": "", "title": "", "version": 1, "approver": "",
+  "premise": "", "world_rules": [], "forbidden": [],
+  "characters": [
+    {"name": "TODO", "wants": "", "manner_of_speech": "", "never_says": "", "voice": "",
+     "rights": {"original": false, "who": "", "covers": "", "date": "", "document": ""}}
+  ],
+  "look": "", "audience_evidence": "MISSING", "metrics_baseline": "MISSING",
+  "private_terms": []
+}
