@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-23 — Cloud (scheduled IG ideas)
+- 5+5 ideas M-1223-1…5 / A-1223-1…5, fresh-reviewer fixes applied. Found free via Windsor: cartoon ep 2 DhNyaR_pcML (12-21) = 172,626 views / reach 82,434 / 874 shares in 2 days (ep 1: 41,383). No paid calls (Apify $5.04/$5 until 12-29, Firecrawl balance 401). Left: Tigran answers by number; cartoon rights still open; Ani's page unmeasured since 12-18.
+
 ## 2026-12-21 — Cloud (mult-hit: third and fourth audits)
 - Read the remaining two; all four distinct audits are now covered. Fixed two faults they exposed in `hit.py`: a wordless script could not pass, and 3 h was comparable with 5.5 h. Added beat count, hand-corrected words need an ear, trial and public never compared; 21 tests. Prompt for VS Code rewritten in chat. Still open: wiring on the Mac.
 
