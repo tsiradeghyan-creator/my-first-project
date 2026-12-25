@@ -4,6 +4,10 @@
 
 ## 📈 Rising
 
+- **[2026-12-25]** Later’s “What’s it like being married to a…?” answers the question with “How should I know? Ask him.” ([example](https://www.instagram.com/p/Dgz_drVsBT7/)) — adapt to a work duo without implying a private relationship. ([source](https://www.later.com/blog/instagram-reels-trends))
+- **[2026-12-25]** Later’s “Had a bad day, maybe I should go for a walk” cuts a rough moment into a walk that lands on a favourite place or find ([example](https://www.instagram.com/p/DcJXUoYRCQ8/)) — licensed audio; check business availability. ([source](https://www.later.com/blog/instagram-reels-trends))
+- **[2026-12-25]** Later’s “Not right now honey” opens on a cropped photo with a self-critical line, then zooms out to the full shot ([example](https://www.instagram.com/reel/DhQfKqGB8F2/)). ([source](https://www.later.com/blog/instagram-reels-trends))
+- **[2026-12-18]** New Engen’s “Photo Inside a Photo Recap” nests each year’s photo inside the next in an 8–12 photo zoom loop; the licensed sound passed 28K Reels — use original audio on business accounts. ([source](https://newengen.com/insights/instagram-trends/))
 - **[2026-12-18]** Later’s “If you don’t fail…” follows the work behind a win ([example](https://www.instagram.com/p/DgEY9nmhvJ3/)) — test a sequence of real rewrites with unpublished text hidden. ([source](https://later.com/blog/instagram-reels-trends/))
 - **[2026-12-18]** Later’s “Yearly recap” turns footage into a page-by-page scrapbook ([example](https://www.instagram.com/p/Dg8LOjRRPoh/)) — try the page turns on an existing recap idea using cleared footage. ([source](https://later.com/blog/instagram-reels-trends/))
 - **[2026-12-18]** New Engen’s “Things I’m Leaving Behind in 2026” puts 3–6 habits on a carousel or a quiet 6–10 second clip — ask a writer which habits they want to drop and invite readers to add one. ([source](https://newengen.com/insights/instagram-trends/))
