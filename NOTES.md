@@ -3,7 +3,8 @@
 ## 2026-12-28, Cloud: name for Tigran's new agency
 - He wants a separate agency with its own Instagram page that brings orders. Three naming teams with three different briefs (Lexicon method), web and domain check. Recommendation and runners-up given in chat only: this repo is public, so the names are not written here until he has registered the domain and handle.
 - He allowed rdap.org, rdap.verisign.com, dns.google in the environment (domain checks). Instagram handles and trademarks NOT checked.
-- Left: his choice of name; then domain + handle + trademark check, logo, bio, first posts.
+- He chose a name (kept out of this public repo until registered). Logo v1 sent in chat as a zip with SVG, PNG and the source script; not in the repo.
+- Left: his verdict on logo v1; domain, Instagram handle and trademark (a US video company uses a close name, found in search); then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
 - Tigran: study how the world's best senior broadcast motion designers work, their tools and the trends towards 2027, and make a skill for the team.
