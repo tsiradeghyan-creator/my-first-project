@@ -6,6 +6,7 @@
 - FINAL name chosen by Tigran 2026-12-28 after hearing the risks (the name is his and Ani's numbers joined; ask him, it is kept out of this public repo until registered). Do not reopen the choice. Logo v1 sent in chat as a zip (SVG, PNG, source script).
 - His words on v1: black on white, thinner, especially the letters, better fonts for digits and letters. v2 sent: A Instrument Serif + Jost Light (recommended), B Jost Light, C Big Shoulders + Jost Light, all OFL.
 - He picked Michroma from the 24-font sheet (his screenshot; Poiret One was my wrong reading of «6»), black on white, the three words in one line under the digits. Final logo pack sent in chat (SVG, PNG, avatar, heavier cut for small sizes). Font saved in `fonts/README.md`.
+- He then asked for the methods of the field's best and to apply them. Master version sent: digits redrawn from scratch (Michroma stays for the words), every window of the 8 is a 2.39:1 frame, overshoot, thinner horizontals, optical spacing, blur and small-size checks. Waiting for his yes: master or v3.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
