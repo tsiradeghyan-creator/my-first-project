@@ -4,6 +4,10 @@
 
 ## 📈 Rising
 
+- **[2026-12-25]** New Engen’s “Losing Our Baby Faces Together” runs 8–15 photos of the same pair from earliest to today with the year on each; the licensed audio (Masud Khan, “Yenabi”) passed 28K Reels — creator accounts, business accounts check in-app. ([source](https://newengen.com/insights/instagram-trends/))
+- **[2026-12-25]** New Engen’s “Huss Huss Huss Locked In” cuts from a checked-out team to the one person still working, 7–12 seconds, original audio usually available to all accounts. ([source](https://newengen.com/insights/instagram-trends/))
+- **[2026-12-25]** New Engen’s “Honest Out-of-Office Replies” is a carousel styled as an email auto-reply: a polite slide, then an honest one; no audio needed. ([source](https://newengen.com/insights/instagram-trends/))
+- **[2026-12-25]** New Engen’s “A Study I Just Made Up” is a 5–10 second clip with on-screen text “People who ___ are ___ according to a study I just made up”; any audio works for any account. ([source](https://newengen.com/insights/instagram-trends/))
 - **[2026-12-25]** Later’s “What’s it like being married to a…?” answers the question with “How should I know? Ask him.” ([example](https://www.instagram.com/p/Dgz_drVsBT7/)) — adapt to a work duo without implying a private relationship. ([source](https://www.later.com/blog/instagram-reels-trends))
 - **[2026-12-25]** Later’s “Had a bad day, maybe I should go for a walk” cuts a rough moment into a walk that lands on a favourite place or find ([example](https://www.instagram.com/p/DcJXUoYRCQ8/)) — licensed audio; check business availability. ([source](https://www.later.com/blog/instagram-reels-trends))
 - **[2026-12-25]** Later’s “Not right now honey” opens on a cropped photo with a self-critical line, then zooms out to the full shot ([example](https://www.instagram.com/reel/DhQfKqGB8F2/)). ([source](https://www.later.com/blog/instagram-reels-trends))

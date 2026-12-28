@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (scheduled IG ideas)
+- 5+5 ideas M-1228-1…5 / A-1228-1…5 (fresh-reviewer fixes applied); 4 New Engen 12-25 trends added to memory/trends-radar.md. Free via Windsor: no post since 12-23; daily reach 12-25 → 3,434, 12-26 → 2,418, 12-27 → 743, new followers 11 → 10 → 0 (1,274 total); cartoon ep 1/2/3 reach 23,920 / 92,640 / 25,801. No paid calls (Apify $5.05/$5 until 12-29, Firecrawl 401, Ani's page not in Windsor). Left: Tigran answers by number (now 45 open per page); cartoon character rights still open; Ani's page unmeasured since 12-18.
+
 ## 2026-12-25 — Cloud (scheduled IG ideas)
 - 5+5 ideas M-1225-1…5 / A-1225-1…5, fresh-reviewer fixes applied; 4 dated trends added to memory/trends-radar.md. Free via Windsor: cartoon ep 3 DhSyEsuM2If (12-23, not on the board) = 44,909 views / reach 24,213 in 2 days; ep 2 now 187,971 / 88,823; page +196 followers 12-18…12-24, 0 on 12-24. No paid calls (Apify $5.05/$5 until 12-29, Firecrawl 401). Left: Tigran answers by number; cartoon character rights still open (7 of 10 ideas depend on it); Ani's page unmeasured since 12-18.
 
