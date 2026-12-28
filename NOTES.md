@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (multclod: «Սիրելի Սահմի» cartoon)
+- Tigran asked for a cartoon from «Սիրելի Սահմի» (PanArmenian TV, 2024, 10 ep.) in the Mels & Bella formula. YouTube blocks the cloud shell (bot check), so at his yes: vidIQ 10 credits (2 left until 2027-01-09) for the top 100 comments of ep 1 (vCVZUMun37U) and the final ep (vrAhIujgins); ep 2–3 not read (Apify resets 12-30). Episode-1 script «Ի՞նչ գիր է սա» given in chat only (trigger: a Latin-letter comment asking for season 2). Left: his style pick, Ani confirms character facts, actors' likeness and character rights.
+
 ## 2026-12-28 — Cloud (scheduled IG ideas)
 - 5+5 ideas M-1228-1…5 / A-1228-1…5 (fresh-reviewer fixes applied); 4 New Engen 12-25 trends added to memory/trends-radar.md. Free via Windsor: no post since 12-23; daily reach 12-25 → 3,434, 12-26 → 2,418, 12-27 → 743, new followers 11 → 10 → 0 (1,274 total); cartoon ep 1/2/3 reach 23,920 / 92,640 / 25,801. No paid calls (Apify $5.05/$5 until 12-29, Firecrawl 401, Ani's page not in Windsor). Left: Tigran answers by number (now 45 open per page); cartoon character rights still open; Ani's page unmeasured since 12-18.
 
