@@ -1,7 +1,7 @@
 # Handoff log
 
 ## 2026-12-28 — Cloud (four more references; logo film started)
-- memory/design-references.md: @charles.unemployed (poster steps, type-size table), «Madilinks», DJ reel DhedtNrx4Ao. 75 vidIQ credits (six viewings, profile, reel list, search).
+- memory/design-references.md: @charles.unemployed (poster steps, type-size table), «Madilinks», DJ reel DhedtNrx4Ao. 75 vidIQ credits (six viewings, profile, reel list, search). Later the same day: «18 Font Styles» reel added (10 more).
 - «Սարքիր»: 6 s Maghakian logo film, plan in projects/logo-film-6s/plan.md, code in reels/engines/logo-film/. Final frames were rendering when this was written.
 
 ## 2026-12-28 — Cloud (reel reference: «drench»)

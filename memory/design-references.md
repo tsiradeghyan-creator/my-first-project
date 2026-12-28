@@ -156,3 +156,14 @@ Tigran: «Էս վյբն էլ». One continuous 18 s shot from above and behind: 
 dark room, one red practical light, cool green daylight behind, everything on the centre axis. For Maghakian: a writer at a desk at night,
 red lamp, a cold window. Always dressed; the light is what we take.
 
+## Reel «18 Font Styles» (saved 2026-12-28)
+https://www.instagram.com/reel/Dgx9npGMaP7/ (15 s). Creator's handle not shown. Tigran sent it without a comment. Cover seen directly, the rest by vidIQ.
+**Content, 18 names in order:** serif, sans serif, script, slab serif, monospace, stencil, pixel, old style, geometric sans, italic, humanist sans,
+fat face, transitional, grotesque, Tuscan, condensed, reverse contrast, blackletter. He only says the name; the card shows the rest.
+**Format:** numbered list on the left stays the whole time and fills in line by line, active line yellow; one card on the right changes on each word,
+light and dark in turn; speaker below. The empty numbers make people wait for the end.
+**Card sizes, % of frame height (estimates):** sample «Aa» 7-8.5, title 2.5, style name 1.4, notes 0.7-0.9. About 10 : 3 : 1.
+**Armenian choice we have in the repo (full alphabet checked):** condensed = Bebas-Arm; geometric sans = Montserratarm; humanist sans = NotoSansArmenian,
+serif = NotoSerifArmenian, GHEA Mariam (regular, bold, italic); monospace = FreeMono. Script, slab, stencil, pixel, fat face, Tuscan, reverse contrast,
+blackletter: no Armenian font in the repo; find one with a clear licence before using the style.
+**For Maghakian:** the same frame with film genres or scene types instead of fonts, each word set in the type of its genre.
