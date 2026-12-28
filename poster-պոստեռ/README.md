@@ -14,7 +14,32 @@ Public repo: no pictures of other people's work here, only links and notes. Font
 | Motion smear | memory, a lost second | melodrama, psychological series |
 | Two-tone blur + data columns (drench) | fashion, archive, cold | studio posts, series teasers |
 | Red field, two letters, micro columns (ZF) | system, confidence, studio | our own ads, services, numbers, reel covers |
+| White card over a close face (MQ85) | bold, curious, fashion | series announcement, author portrait, carousel cover |
 | Flower in front of the title (HUSH) | quiet, precious | book covers, melodrama, announcements |
+
+## White card over a face: «MQ85» (saved 2026-12-28)
+https://www.instagram.com/p/Dgs1jiCjer9/ , 6 slides, all seen directly at preview size (his link opens on slide 2). A creative studio's website shown as a carousel; the account's handle was not shown.
+**Slide 1, the poster**
+- A very close face fills the whole frame and runs off every edge. Eyes look to the side, wet hair crosses the forehead, a finger lies on the lips.
+- A white card covers the middle, almost the full width and a bit under half the height: the nose is gone, the eyes stay above it, the mouth and finger below.
+  The face is cut into two strips, and we complete it ourselves. The gesture says "silence", the card says the name.
+- One word on the card, exactly in the centre: tight bold black sans, about half the card's width. Tiny facts in two columns bottom left, one tiny line top right.
+
+**Slide 3:** a car in one colour, electric blue on black. The same picture stands three times one above another, only the middle one sharp and bright. One small white sentence in the centre.
+**Slides 2, 5, 6, the pages**
+- White page, one bold paragraph top left, then a long empty gap, then a row of six pictures of equal height with a tiny name under each.
+- Six pictures with nothing in common (logo, landscape, face, watch, car) hold together because of the same height, the same caption size and the white round them.
+- Slide 5: a face lit deep orange, with a table of project names in tiny white type laid straight over it.
+- Slide 6: name small and centred in a big white field, two large pictures touching below, no gap.
+**Slide 4:** the archive on a phone: two columns, pictures of different height, file names as captions («silhouette_study.png»).
+
+**Working rules**
+1. Hide the most expected part of the picture; the eyes and the mouth are enough.
+2. The covering shape is also the place for the name: one move does two jobs.
+3. Big empty margin round a small page makes it look expensive.
+4. Different pictures, one height, one caption size.
+- For Maghakian: the card is a script page over an actor's face, the series title in the centre, true facts at the bottom left. The finger on the lips suits a secret or a premiere.
+  The table over a face can carry our public titles with year and episode count. A real actor only with permission; otherwise a generated person who does not exist.
 
 ## Red half, black half: «ZF» (saved 2026-12-28)
 https://www.instagram.com/reel/DhRGpORMgtg/ (5.6 s). Tigran sent it as «Պոստեռ». Cover seen directly; the film by vidIQ's automatic viewing, so its small details are not certain.
