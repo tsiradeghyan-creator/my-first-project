@@ -21,7 +21,7 @@ This is the concise entrypoint. The older full playbook is preserved in `referen
 - Name: «Maghakian Scripts». The legal name "Maghakian Script Writing Agency" is used only where a legal or full company name is needed.
 - Palette: black `#000000`, white `#FFFFFF`, graphite `#111111`, one red accent `#D90429` used sparingly (one key word, an underline, the triangle). Minimal, cinematic, high-contrast.
 - Wordmark: handwritten signature-style «Maghakian» with «scripts» small beneath it and a small red triangle as the dot of the "i". Files: `.claude/skills/director-desk/assets/maghakian_logo_dark.png` (black ink) and `maghakian_logo_light.png` (white ink).
-- Track record: 48 projects, 2,300+ episodes, screenwriting since 2016 (source: `maghakian-roast-room/business.md`).
+- Track record: 50 projects, 2,300+ episodes, screenwriting since 2016 (source: `maghakian-roast-room/business.md`).
 
 ## Operating Contract
 

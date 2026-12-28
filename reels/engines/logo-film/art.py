@@ -55,7 +55,7 @@ def decals(d):
     for y in (400, 1290): q.line((70, y, 1930, y), fill=w, width=7)
     for x in (690, 1310): q.line((x, 1290, x, 1660), fill=w, width=7)
     q.rectangle((70, 60, 1930, 1660), outline=w, width=7)
-    q.text((120, 105), "ՆԱԽԱԳԻԾ", font=mont(46), fill=w); q.text((120, 175), "48", font=bebas(215), fill=w)
+    q.text((120, 105), "ՆԱԽԱԳԻԾ", font=mont(46), fill=w); q.text((120, 175), "50", font=bebas(215), fill=w)
     q.text((1880, 105), "ՍԵՐԻԱ", font=mont(46), fill=w, anchor="ra"); q.text((1880, 175), "2300+", font=bebas(215), fill=w, anchor="ra")
     for x, t, n in ((120, "ՏԵՍԱՐԱՆ", "1"), (740, "ԿԱԴՐ", "5"), (1360, "ԴՈՒԲԼ", "1")):
         q.text((x, 1330), t, font=mont(46), fill=w); q.text((x, 1400), n, font=bebas(250), fill=w)
@@ -92,7 +92,7 @@ def flat(kind, reveal=1.0):
         center(im, logo(BLACK, width=px)[0]); return im
     im = Image.new("RGB", (W, H), BLACK); q = ImageDraw.Draw(im)
     if kind == "numbers":
-        q.text((90, 640), "48", font=bebas(560), fill=WHITE, anchor="ls")
+        q.text((90, 640), "50", font=bebas(560), fill=WHITE, anchor="ls")
         q.text((95, 700), "ՆԱԽԱԳԻԾ", font=mont(34, "SemiBold"), fill=WHITE, anchor="ls")
         q.text((990, 1630), "2300+", font=bebas(420), fill=WHITE, anchor="rs")
         q.text((985, 1690), "ՍԵՐԻԱ", font=mont(34, "SemiBold"), fill=WHITE, anchor="rs")

@@ -1,5 +1,12 @@
 # Handoff log
 
+## 2026-12-28, Cloud: logo film v3, font folder
+- Tigran on v2: all genres except crime; say that we do the full package from idea to post-production, outsourced or to order, AI, books; more creative, better fonts; 50 projects now.
+- v3: 24.5 s, 14 shots. Genres are a 3D paper theatre, each with its own typeface (`paper.py`); accordion of stages, full package, outsource / order, AI point cloud, pop-up book (`film3.py`, `film3_audio.py`). No paid generation.
+- New `fonts/` folder: his rule, everything he likes about fonts goes to `fonts/README.md`. First entry: fontsinuse.com.
+- Studio total is 50 projects. The two newest titles are not public: never write them here. Not changed yet: "48" on the website, the 8-slide carousel and older texts.
+- Left: the 3D render was running when this was written; check, send, get his verdict. Nothing published.
+
 ## 2026-12-28, Cloud: logo film v2
 - Tigran on v1: too standard, too short; wants small type and lines at the top, middle and bottom, mixed effects, more creative.
 - v2: 18.5 s, 16 shots, the red triangle leaves the "i" and comes back. Plan `projects/logo-film-6s/plan-v2.md`; engine `reels/engines/logo-film/film2.py`, `film2_audio.py`, new 3D shots storm/clap/stage in `objects.py`. No paid generation.

@@ -7,7 +7,7 @@ The Chair and every seat read this before a council. Fill in the blanks marked T
 - **Name:** Maghakian Scripts (legal: Maghakian Script Writing Agency). Website: maghakianscripts.com (Armenian, English, Russian).
 - **Founders:** Ani Maghakyan, screenwriter, showrunner, creative lead (IMDb nm9250160). Tigran, co-founder and line producer: sales, production, marketing, design.
 - **What we sell:** scripts to media companies, platforms and producers (main business). Also turnkey finished productions: concept, screenplay, production, post-production.
-- **Track record:** 48 projects, 2,300+ episodes, screenwriting since 2016. Four formats: series, film, stage, children's.
+- **Track record:** 50 projects (since 2026-12-28; the two newest titles are not public yet, ask Tigran), 2,300+ episodes, screenwriting since 2016. Four formats: series, film, stage, children's.
 - **Partners and buyers we have worked with:** SHANT TV, Public TV of Armenia, Kinodaran, ARMFLIX, Nor Hayastan TV.
 - **Markets:** Armenia first, then the Armenian diaspora and Russian-language platforms.
 
