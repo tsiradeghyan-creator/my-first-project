@@ -162,13 +162,13 @@ def s_zoom(c, f, t):
 def img3(c, name, cnt, t): c.drawImage(skia.Image.fromarray(np.dstack([r4(name, min(cnt - 1, int(t * cnt + 1e-4))), np.full((H, W), 255, np.uint8)]).copy(order="C"), colorType=skia.kRGBA_8888_ColorType), 0, 0)
 def s_domino(c, f, t):
     img3(c, "domino", 23, t)
-    for j, (l, k) in enumerate((("Մեկ", "s"), ("գաղափար", "S"))): u = 1 - out((t - .02 - j * .05) * 5, 4); c.save(); c.clipRect(R_(0, 240 + j * 130, W, 400 + j * 130 + 20)); text(c, l, 60, 370 + j * 130 + 170 * u, k, 132 if j == 0 else 112, K); c.restore()
+    for j, (l, k) in enumerate((("Մեկ", "s"), ("գաղափար", "S"))): u = 1 - out((t - .02 - j * .05) * 5, 4); c.save(); c.clipRect(R_(0, 240 + j * 130, W, 400 + j * 130 + 20)); text(c, l, 60, 370 + j * 130 + 170 * u, k, 132 if j == 0 else 90, K); c.restore()
     for j, (l, k) in enumerate((("99", "S"), ("սերիա", "s"))): u = 1 - out((t - .70 - j * .05) * 6, 4); c.save(); c.clipRect(R_(0, 1310 + j * 170, W, 1476 + j * 140)); text(c, l, 60, (1465 + 112 * j) + 170 * u, k, 190 if j == 0 else 120, RD if j == 0 else K); c.restore()
     hud(c, f, 7, "2017, «ՕՏԱՐԸ», ԱՌԱՋԻՆ ՍԵՐԻԱԼԸ", K, 1)
 def s_tower(c, f, t):
     img3(c, "tower", 23, t); e = out(t / .72, 1.7); top, bot = 420, 1572; y = lerp(bot, top, e); ln(c, 900, bot, 900, y, WH, 3); ln(c, 876, bot, 924, bot, WH, 3); ln(c, 876, y, 924, y, WH, 3)
     for i in range(1, 8): yy = lerp(bot, top, i / 8); (yy > y) and ln(c, 888, yy, 912, yy, WH, 2)
-    text(c, f"{e * 8:.0f} մ" if e < .98 else "≈ 8 մ", 1020, max(300, y - 26), "S", 78, WH, "r"); v = int(round(80000 * e, -2)); text(c, f"{v:,}".replace(",", " ") + ("+" if e > .98 else ""), 60, 372, "S", 150, WH); text(c, "էջ սցենար", 60, 470, "s", 92, WH); text(c, "1.75 մ", 132, 1240, "m", 26, RD); hud(c, f, 18, "ԹՂԹԻ ՏԵՍՔՈՎ", WH, 1)
+    text(c, f"{e * 8:.0f} մ" if e < .98 else "մոտ 8 մ", 1020, max(300, y - 26), "S", 78 if e < .98 else 64, WH, "r"); v = int(round(80000 * e, -2)); text(c, f"{v:,}".replace(",", " ") + ("+" if e > .98 else ""), 60, 366, "S", 134, WH); text(c, "էջ սցենար", 60, 456, "s", 80, WH); text(c, "1.75 մ", 132, 1240, "m", 26, RD); hud(c, f, 18, "ԹՂԹԻ ՏԵՍՔՈՎ", WH, 1)
 
 GEN = [("drama", WH), ("melo", WH), ("comedy", K), ("history", WH), ("family", WH), ("kids", K)]
 def s_window(c, f, t):                                 # the story starts here: 2016, one lit window

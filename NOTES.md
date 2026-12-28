@@ -10,7 +10,7 @@
 - Poster folder also has: HUSH (five steps), drench frames, ZF (red half), MQ85 (card over a face).
 - Tigran after v3: «ԿԴրերը մի ավելացրա, ավելի կրեատիվ կադրեր սարքի», read as "add shots and make them more creative". v4: 33.5 s, 20 shots (`film4.py`, `film4_audio.py`, new sets in `paper2.py`): puppets on a pencil, dominoes, one zoom through five screens, 80 000 pages as an 8 m pile.
 - Then his rule: «վիզուալ նմանը չլինի, էլ պետք է պատմությունը լինի մեր» (now in CLAUDE.md and the poster folder). Two sets close to references were dropped (face with a card, stacked tower). The film now tells our story: Yerevan 2016, one lit window; «Օտարը», 2017, 99 episodes; Ani writes, Tigran produces; genres, services, screens, today's numbers, the house of lit windows.
-- Left: his verdict on v4. Nothing published.
+- v4 finished, checked and sent with a cover (the 2016 window). Left: his verdict on v4, and whether the names «Անի» and «Տիգրան» stay in the film. Nothing published.
 
 ## 2026-12-28, Cloud: logo film v2
 - Tigran on v1: too standard, too short; wants small type and lines at the top, middle and bottom, mixed effects, more creative.
