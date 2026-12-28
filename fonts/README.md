@@ -9,11 +9,13 @@ only free-licence font files go in `files/`; for others keep the name and the li
   instead of an alphabet sample. Use it to check how a font behaves in a real job before choosing it. It is a gallery, not a place to download fonts.
   Saved by Tigran 2026-12-28 from https://www.instagram.com/reel/Dhd0ywDNqxm/ (the reel's example is Helvetica; it says nothing about licences).
 - **Google Fonts**, https://fonts.google.com : free. With Armenian (package metadata 6.0.8): Google Sans, Handjet, Noto Sans Armenian, Noto Serif Armenian.
-- **fonter.am** : Armenian fonts; check the licence of each one.
+- **fonter.am** : Armenian fonts; check the licence of each one. Tigran's source (2026-12-28). font.am is only a parked domain, no fonts there. Cloud sessions cannot open fonter.am: he downloads and sends the zip.
+- Free Armenian fonts on GitHub, seen in search, not tried yet: Gitunik (gagik/gitunik, OFL, Soviet Armenian print), Nin (b4rb13/nin, OFL, Armenian and Latin display serif).
 
 ## Armenian fonts we have
 | Font | Voice | Where | Licence |
 |---|---|---|---|
+| **GAA Gayane** (12 cuts, Regular to ExtraBold, italics), by Gayane Andreasyan | soft poster face; Armenian, Latin and digits drawn by one hand | sent by Tigran 2026-12-28 as a zip from fonter.am; the files stay with him, not in this repo | «All rights reserved» in the file: ask the author or fonter.am before paid use |
 | Noto Serif Armenian, ExtraCondensed Black | cinema headline, strong contrast | `files/SerifXC.ttf` | OFL, free for paid work |
 | Noto Serif Armenian, ExtraCondensed ExtraLight | elegant, melodrama, second line under a black headline | `files/SerifXCThin.ttf` | OFL |
 | Noto Serif Armenian, Black | historical, monumental | `files/SerifBlack.ttf` | OFL |
@@ -27,6 +29,7 @@ only free-licence font files go in `files/`; for others keep the name and the li
 The files in `files/` are fixed cuts taken from the Google Fonts variable fonts with fonttools (width 62.5, weights 900 / 250).
 
 ## Pairs
+- **GAA Gayane ExtraBold for giant words and numbers + Regular for the second line + SemiBold for small labels** (logo film v5). One family for everything; never stretch it, change the size.
 - Headline SerifXC + second line SerifXCThin + labels Montserratarm SemiBold (logo film v3, waiting for Tigran's verdict).
 - Bebas-Arm + Montserratarm: Maghakian posts, in use.
 - Never two look-alikes together. More rules, brand fonts and sources: `../memory/design-references.md`, «Which font goes with which».

@@ -11,6 +11,7 @@
 - Tigran after v3: «ԿԴրերը մի ավելացրա, ավելի կրեատիվ կադրեր սարքի», read as "add shots and make them more creative". v4: 33.5 s, 20 shots (`film4.py`, `film4_audio.py`, new sets in `paper2.py`): puppets on a pencil, dominoes, one zoom through five screens, 80 000 pages as an 8 m pile.
 - Then his rule: «վիզուալ նմանը չլինի, էլ պետք է պատմությունը լինի մեր» (now in CLAUDE.md and the poster folder). Two sets close to references were dropped (face with a card, stacked tower). The film now tells our story: Yerevan 2016, one lit window; «Օտարը», 2017, 99 episodes; Ani writes, Tigran produces; genres, services, screens, today's numbers, the house of lit windows.
 - v4 finished, checked and sent with a cover (the 2016 window). Left: his verdict on v4, and whether the names «Անի» and «Տիգրան» stay in the film. Nothing published.
+- v5, his words: «Կարահանում ենք, անունները հանի», «Բոլոր նկարները ճիշտ պոստեռային կոմպոզիցիա սարքի, թվերի լավ ֆոնտ ընտրի», «հայերեն ֆոնտեր ընտրի», and his GAA Gayane zip. No names. `film5.py`: each shot is a poster, one word in two giant lines on the wall, the object between them, small type cut to one line above and one below. Needs his font folder in `GAYANE=`; without it Noto is used. Checked (1005 frames, -14.8 LUFS, all shots viewed) and sent 2026-12-28. Left: his verdict on v5; licence of GAA Gayane before paid use.
 
 ## 2026-12-28, Cloud: logo film v2
 - Tigran on v1: too standard, too short; wants small type and lines at the top, middle and bottom, mixed effects, more creative.

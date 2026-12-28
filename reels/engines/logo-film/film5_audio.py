@@ -1,4 +1,4 @@
-"""Sound of logo film v4 and the final mp4. python film4_audio.py <dir with part-*.mkv> [mix]    ("mix" = sound only)
+"""Sound of logo film v5 and the final mp4. python film5_audio.py <dir with part-*.mkv> [mix]    ("mix" = sound only)
 120 BPM; the beat is built from the trade: thud = kick, clapperboard = snare, typewriter = hats. All files CC0 (reel/audio manifests)."""
 import json, math, random, subprocess, sys
 from functools import lru_cache
@@ -48,8 +48,8 @@ boom(135, .4, "671306", .4); [put(hits, "332670", 135 + i * 5.6, .26 + .06 * (i 
 for i in range(6): boom(225 + i * 30, .42, ("671306", "408141")[i % 2], .5); put(fx, "464302", 227 + i * 30, .42, .3, .2)
 woosh(238, .3, "425706"); put(fx, "348225", 346, .6); [put(hits, "332670", 285 + i * 7.5, .22, .12) for i in range(4)]
 # 9 two hands: the pencil scratches, the small slate shuts; 10 the big slate answers
-woosh(408, .4, "449996"); woosh(412, .35, "427823"); [tick(414 + i * 2, .16, -.5) for i in range(5)]; put(hits, "484323", 426, .5, .2, pre=.01)
-put(fx, "859482", 449, .3, .01, .02, pre=.45); put(hits, "484323", 450, 1.0); boom(450, .45, "671306", .5)
+woosh(408, .4, "449996"); woosh(412, .35, "427823"); [tick(411 + i * 1.7, .15 + .05 * (i % 3), -.4 + i * .08) for i in range(13)]
+put(fx, "859482", 452, .3, .01, .02, pre=.45); put(hits, "484323", 453, 1.0); boom(453, .45, "671306", .5)
 # 11 accordion: one low hit and one whoosh per stage; 12 the package, 13 two ways to work
 for i in range(4): boom(465 + i * 15, .4 + i * .05, "408141", .3); woosh(467 + i * 15, .32, ("427823", "449996")[i % 2])
 woosh(526, .3, "812680"); boom(540, .6, "754422", .8); boom(570, .4, "671306", .4); woosh(574, .35, "427823"); woosh(585, .35, "449996"); put(fx, "676375", 586, .3, .12, pre=.02)
@@ -71,7 +71,7 @@ for f in (945, 960, 975): kick(f, .28); tick(f + 7.5, .12, .4)
 put(fx, "148930", 1003, .22, .02, .02, pre=.5); woosh(1002, .3, "427823")
 bed = load("856174")[int(.9 * SR):int(2.4 * SR)]; bed = bed / np.abs(bed).max(); xf = int(.3 * SR); q = np.linspace(0, 1, xf)[:, None]; loop = bed[:-xf].copy(); loop[:xf] = bed[:xf] * q + bed[-xf:] * (1 - q)
 bed = np.tile(loop, (L // len(loop) + 1, 1))[:L] * .06; g = np.ones(L, np.float32)
-for f in (60, 435, 450, 540, 615, 930): b = f * SR // FPS; n = 3 * SR // FPS; g[b - n:b - 240] *= np.linspace(.5, .12, n - 240)      # a short hole before the big ones
+for f in (60, 435, 453, 540, 615, 930): b = f * SR // FPS; n = 3 * SR // FPS; g[b - n:b - 240] *= np.linspace(.5, .12, n - 240)      # a short hole before the big ones
 mix = (hits + fx) * g[:, None] + bed * np.minimum(1, g * 1.0)[:, None]; mix[-int(.03 * SR):] *= np.linspace(1, .2, int(.03 * SR))[:, None]
 RAW = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", str(O / "mix2.f32")]
 for _ in range(4):

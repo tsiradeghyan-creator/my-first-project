@@ -133,7 +133,7 @@ def s_anatomy(c, f, t):
     for y, l in ((y0, "A"), (y1, "D"), (m(0, 520)[1], "B"), (m(0, 585)[1], "C")): ln(c, 0, y, W * u, y, RD, 2); text(c, l, 24, y - 10, "m", 24, RD)
     for x in (x0, x1): ln(c, x, 420, x, 420 + 1080 * u, RD, 2)
     ln(c, x0, 470, x1, 470, K, 2); [c.drawPath(poly([(x, 470), (x + s * 20, 461), (x + s * 20, 479)]), fill(K)) for x, s in ((x0, 1), (x1, -1))]
-    text(c, "1 X", 540, 452, "m", 26, K, "c"); ln(c, x0, 1450, x0 + 90, 1450, K, 2); text(c, "ԱԶԱՏ ԴԱՇՏ", x0, 1486, "m", 24, K, track=2)
+    text(c, "1 X", 540, 452, "m", 26, K, "c")
     c.save(); on(c, 540, 960, w); fl = cl((t - .62) / .1)
     for i, q in enumerate(LET + [SCR]):
         e = cl(t * 2.1 - i * .045); p = line(K, 2 / k); me = skia.PathMeasure(q, False)

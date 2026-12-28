@@ -1,5 +1,5 @@
-"""More paper theatre for logo film v4. python paper2.py <window|duo|strings|domino|tower> <fonts> <out> [poses] [scale%] [samples]
-Poses: window 15, duo 15, strings 23, domino 23, tower 23. Helpers and render loop come from paper.py."""
+"""More paper theatre for logo film v4. python paper2.py <window|duo|slate|strings|domino|tower> <fonts> <out> [poses] [scale%] [samples]
+Poses: window 15, duo 15, slate 15, strings 23, domino 23, tower 23. Helpers and render loop come from paper.py."""
 from pathlib import Path
 _p = (Path(__file__).resolve().parent / "paper.py").read_text(); _h, _r = _p.split('\nif shot == "drama"', 1); _t = "\nfor o in S.objects:\n    if o.type" + _r.split("\nfor o in S.objects:\n    if o.type", 1)[1]
 exec(compile(_h, "paper.py", "exec"))
@@ -24,25 +24,35 @@ if shot == "window":                                   # Yerevan, 2016: one lit 
         d.energy = (0 if t < .10 else .25 if t < .16 else .02 if t < .22 else 1.15); pen.location.x = pen["x"] + .012 * math.sin(t * 40); pen.location.z = pen["z"] + .004 * math.cos(t * 55)
         for i, h in enumerate(pg): grow(h, 1 if t > .3 + i * .16 else .001)
         g = io((t - .12) / .88); co.location = (.25 * (1 - g), -4.2 + 2.45 * g, .05 + .04 * g); aim(co, (0, .1, .0 + .075 * g))
-elif shot == "duo":                                    # Ani writes, Tigran produces
-    set_(WHITE, light=.9); LH, RH = empty(-60, 700, 0), empty(1140, 1180, 0)
-    def fist(h, org, x, y, s):                         # four fingers and a thumb closed round something
+elif shot == "duo":                                    # the writer's hand: a pencil as tall as the frame draws the line
+    set_(REDW); LH = empty(-60, 960, 0); a = (-60, 700)
+    def fist(h, org, x, y):                            # four fingers closed round the pencil
         at0(cut([[(x - 62, y - 84), (x + 62, y - 84), (x + 70, y + 84), (x - 62, y + 84)]], 0, WHITE, h, org, .02), .02)
-        for i in range(4): at0(cut([[(b, a) for a, b in pill(y - 63 + i * 42, x - 74, x + 40, 20)] + [(x + 58, y - 43 + i * 42), (x + 58, y - 83 + i * 42)]] if s < 0 else [[(2 * x - b, a) for a, b in pill(y - 63 + i * 42, x - 74, x + 40, 20)] + [(x - 58, y - 43 + i * 42), (x - 58, y - 83 + i * 42)]], 0, WHITE, h, org, .02), -.055 - .002 * i)
-    a = (-60, 700); at0(cut([[(-700, 610), (230, 590), (230, 810), (-700, 850)]], 0, BLACK, LH, a, .03), .0); at0(cut([rect(214, 582, 262, 818)], 0, REDP, LH, a, .03), -.02); fist(LH, a, 325, 700, 1)
-    pn = empty(540, 960, 0, LH); pn.location = ((325 + 60) / 1000, -.02, 0); P_ = lambda pts, m, y: at0(cut([pts], 0, m, pn, (325, 700), .02), y); P_(rect(302, 440, 348, 960), REDP, 0); P_(rect(318, 440, 332, 960), BLACK, -.014); P_([(302, 960), (348, 960), (325, 1050)], WHITE, 0); P_([(314, 1010), (336, 1010), (325, 1052)], BLACK, -.014); P_(rect(302, 410, 348, 442), GREY, 0); rot(pn, 24)
-    b = (1140, 1180); at0(cut([[(1700, 1080), (900, 1075), (900, 1290), (1700, 1330)]], 0, REDP, RH, b, .03)); at0(cut([rect(868, 1067, 916, 1298)], 0, BLACK, RH, b, .03), -.02); fist(RH, b, 800, 1180, -1)
-    sl = empty(540, 960, 0, RH); sl.location = ((740 - 1140) / 1000, .0, 0); K_ = lambda pts, m, y: at0(cut([pts], 0, m, sl, (740, 1180), .02), y); K_(rect(520, 890, 905, 1215), BLACK, 0)
-    for yy in (960, 1035): K_(rect(540, yy, 885, yy + 4), WHITE, -.013)
-    ar = empty(540, 960, 0, sl); ar.location = ((520 - 740) / 1000, 0, (1180 - 890) / 1000); at0(cut([rect(520, 826, 905, 884)], 0, BLACK, ar, (520, 890), .02))
-    for i in range(5): at0(cut([[(540 + i * 76, 884), (574 + i * 76, 826), (608 + i * 76, 826), (574 + i * 76, 884)]], 0, WHITE, ar, (520, 890), .005), -.014)
-    W1 = word("Անի", F / "SerifXC.ttf", 420, 790, 520, -.10, BLACK); W2 = word("Տիգրան", F / "SerifXC.ttf", 640, 385, 1540, -.10, REDP)
+        for i in range(4): at0(cut([[(2 * x - b, a) for a, b in pill(y - 63 + i * 42, x - 74, x + 40, 20)] + [(x - 58, y - 43 + i * 42), (x - 58, y - 83 + i * 42)]], 0, WHITE, h, org, .02), -.055 - .002 * i)
+    at0(cut([[(-1400, 600), (230, 590), (230, 810), (-1400, 870)]], 0, BLACK, LH, a, .03), .0); at0(cut([rect(214, 582, 262, 818)], 0, WHITE, LH, a, .03), -.02); fist(LH, a, 325, 700)
+    pn = empty(540, 960, 0, LH); pn.location = ((325 + 60) / 1000, -.02, 0); P_ = lambda pts, m, y: at0(cut([pts], 0, m, pn, (325, 700), .02), y); P_(rect(300, 470, 350, 900), BLACK, 0); P_(rect(318, 470, 332, 900), GREY, -.014); P_([(300, 900), (350, 900), (325, 990)], WHITE, 0); P_([(314, 951), (336, 951), (325, 992)], BLACK, -.014); P_(rect(300, 432, 350, 472), WHITE, 0); rot(pn, 34)
+    GP = (1.45, 960, 785, 0); W_ = poster("ԳՐՈՒՄ", "ԵՆՔ", WHITE); tr = cut([rect(0, 0, 1000, 12)], .1, WHITE, None, (0, 0)); tr["fix"] = 1
     def step(t):
-        LH.location.x = LH["x"] - 1.0 * (1 - back(t / .28, 1.1)) + .018 * math.sin(t * 26) * (t > .28); LH.location.z = LH["z"] + .014 * math.cos(t * 31) * (t > .28); RH.location.x = RH["x"] + 1.0 * (1 - back((t - .12) / .28, 1.1)); rot(RH, 2 * math.sin(t * 9))
-        rot(ar, 30 * (1 - io((t - .60) / .10)) if t < .72 else 5 * math.exp(-(t - .72) * 14))
-        for L, z0 in ((W1, .06), (W2, .22)):
-            for i, h in enumerate(L): h.location.z = h["z"] - .4 * (1 - back((t - z0 - i * .025) / .22)); grow(h, max(.001, min(1, (t - z0 - i * .025) / .08)))
-        drift(t, .7)
+        g = io((t - .14) / .8); LH.location.x = LH["x"] - 1.0 * (1 - out(t / .2)) + .30 * g; LH.location.z = LH["z"] + .008 * math.sin(t * 40); settle(W_, t)
+        tip = (LH.location.x + .385 + .292 * math.sin(math.radians(34)), LH.location.z - .292 * math.cos(math.radians(34))); x1, z1 = 1.45 * tip[0], Z(785) + 1.45 * tip[1]; x0 = -.48; tr.location = (x0, .1, z1 * 1.0); tr.scale = (max(.001, x1 - x0 + .01) if t > .12 else .001, 1, 1); drift(t, .4)
+elif shot == "slate":                                  # black slate on white, the two words stand behind it
+    from PIL import Image, ImageDraw, ImageFont
+    exec(compile("def decal(" + (Path(__file__).resolve().parent / "objects.py").read_text().split("\ndef decal(")[1].split("\ndef aim(")[0], "objects.py", "exec")); D = OUT
+    im = Image.new("RGBA", (1560, 1040), (0, 0, 0, 0)); q = ImageDraw.Draw(im); w_ = (240, 240, 238, 255); fs, fb = ImageFont.truetype(str(F / "SB.otf"), 84), ImageFont.truetype(str(F / "XB.otf"), 190)
+    lo = Image.open(F / "logo_white.png").convert("RGBA"); lo = lo.resize((1180, round(lo.height * 1180 / lo.width)), Image.LANCZOS); im.alpha_composite(lo, (190, 330 - lo.height // 2 + 20)); q.line((70, 680, 1490, 680), fill=w_, width=6)
+    for x, a, b in ((70, "Տեսարան", "1"), (610, "Կադր", "10"), (1150, "Դուբլ", "1")): q.text((x, 775), a, font=fs, fill=w_, anchor="ls"); q.text((x - 6, 940), b, font=fb, fill=w_, anchor="ls")
+    im.save(OUT / "_slate.png"); set_(WHITE, light=.9); W1 = poster("ՆԿԱՐԱ", "ԵՆՔ", BLACK, REDP); W2 = poster("ՀԱՆՈՒՄ", None, BLACK, y_top=468)
+    e = empty(540, 1010, 0); at0(cut([rect(150, 800, 930, 1320)], 0, BLACK, e, (540, 1010), .04)); dc = decal("_slate.png", .78, .52, (0, -.024, -.05)); dc.parent = e
+    def stick(par, org, up):
+        at0(cut([rect(150, org[1] - 84, 930, org[1])], 0, BLACK, par, org, .04), -.002)
+        for i in range(-1, 6):
+            p = [(150 + i * 156 + (62 if up else 0), org[1] - 84), (228 + i * 156 + (62 if up else 0), org[1] - 84), (228 + i * 156 + (0 if up else 62), org[1]), (150 + i * 156 + (0 if up else 62), org[1])]
+            p = [(min(930, max(150, x)), y) for x, y in p]
+            if max(x for x, _ in p) - min(x for x, _ in p) > 30: at0(cut([p], 0, WHITE, par, org, .006), -.026)
+    lo_ = empty(540, 960, 0, e); lo_.location = (-.39, 0, .22); stick(lo_, (150, 790), 0); ar = empty(540, 960, 0, e); ar.location = (-.39, 0, .310); stick(ar, (150, 700), 1); GP = (.81, 960, 925, 0)
+    def step(t):
+        settle(W1 + W2, t, .14); u = 1 - back((t - .05) / .25, 1.3); e.location.z = e["z"] - 1.5 * u; hit = .62; k = max(0, t - hit); rot(e, -7 + 14 * u - 2.4 * math.exp(-k * 16) * (t >= hit)); rot(ar, 26 * (1 - max(0, min(1, (t - .48) / (hit - .48))) ** 2.2) if t < hit else 3 * math.exp(-k * 22) * abs(math.cos(k * 40)))
+        co.location = (.25 * (1 - 2 * t), -4.2 + (.12 if hit <= t < hit + .08 else 0), .1); aim(co, (0, .1, 0))
 elif shot == "strings":                                # the writer's pencil is the bar that moves the characters
     T = 23; set_(WHITE, light=.85); pc = empty(540, 430, .0)
     for q, m, y in (([[(170, 385), (790, 385), (790, 475), (170, 475)]], REDP, 0), ([rect(170, 414, 790, 446)], BLACK, -.013), ([[(790, 385), (905, 430), (790, 475)]], WHITE, 0), ([[(872, 417), (905, 430), (872, 443)]], BLACK, -.013), ([rect(120, 385, 175, 475)], GREY, -.006), ([rect(75, 390, 125, 470)], BLACK, 0)): at0(cut(q, 0, m, pc, (540, 430)), y)
@@ -57,14 +67,14 @@ elif shot == "strings":                                # the writer's pencil is 
             a = empty(540, 960, 0, b); a.location = (s * .058 if k == 0 else s * .028, .013, .015 if k == 0 else 0); C([pill(px, 860, 1035, 17)], m, a, (px, 877)); C([ring(px, 1040, 23)], WHITE if k == 0 else BLACK, a, (px, 877), -.012)
             l = empty(540, 960, 0, b); l.location = (s * .034, .02, -.17 if k == 0 else -.20); C([pill(px, 1020, 1235, 19)], BLACK, l, (px, 1035)); C([[(px - 20, 1235), (px + 20, 1235), (px + s * 58, 1262), (px - s * 20, 1262)]], REDP if k == 0 else BLACK, l, (px, 1035), -.01); lim.append((a, l, s))
         PU.append((b, lim, [seg(BLACK, 3) for _ in range(3)], k))
-    W_ = word("Հերոսներ", F / "SerifXC.ttf", 860, 540, 1510, -.10, BLACK)
+    W_ = poster("ՀԵՐՈՍ", "ՆԵՐ", BLACK); GP = (.92, 825, 858, 0)
     def step(t):
         tl = 9 * math.sin(t * 9.5); rot(pc, tl); pc.location.z = pc["z"] + .02 * math.sin(t * 19); ca, sa = math.cos(math.radians(tl)), math.sin(math.radians(tl)); bar = lambda d: (d * ca, pc.location.z + d * sa - .03)
         for b, lim, st, k in PU:
             base = -.21 if k == 0 else .21; top = bar(base); ph = t * 9.5 + k * 2.2; b.location.x = b["x"] + .03 * math.sin(ph); b.location.z = b["z"] + (top[1] - (pc["z"] - .03)) * 1.1; rot(b, 6 * math.cos(ph)); wx, wz = b.location.x, b.location.z; hd = math.radians(6 * math.cos(ph)); span(st[0], top, (wx - math.sin(hd) * .20, wz + math.cos(hd) * .20), .07)
             for i, (a, l, s) in enumerate(lim):
                 ang = s * (72 + 52 * math.sin(ph * 1 + (i + k) * math.pi)); rot(a, ang); rot(l, s * 9 + 26 * math.sin(ph + i * math.pi)); r = math.radians(ang) + hd; ax, az = a.location.x, a.location.z; sx, sz = wx + ax * math.cos(hd) - az * math.sin(hd), wz + ax * math.sin(hd) + az * math.cos(hd); span(st[1 + i], bar(base + s * .13), (sx + .165 * math.sin(r), sz - .165 * math.cos(r)), .085)
-        for i, h in enumerate(W_): h.location.z = h["z"] - .3 * (1 - back((t - .04 - i * .018) / .22))
+        settle(W_, t)
         drift(t, .8)
 elif shot == "domino":                                 # one push: black tiles fall and leave a red road
     T = 23; box((30, 30, .02), (0, 0, -.01), WHITE, 0); world(.12); area(420, (-2.6, 1.6, 4.2), .4, (0, 0, 0)); area(60, (3, -3, 3), 2.5); n = 30; D_ = []

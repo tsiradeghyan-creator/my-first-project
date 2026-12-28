@@ -34,9 +34,9 @@ Type-only carousel, two colours per slide (rules: memory/design-references.md). 
 3D: `python objects.py <storm|clap|stage> <decals> <renders> 0,1,..,29 67 14` (about 11 s a frame; run `art.script_page('<decals>')` first). Also needs `skia-python opencv-python-headless` and the system package `libegl1`.
 Look: `python film2.py <renders> <out> sheet 0,30,60`. Render in parts: `python film2.py <renders> <out> part 0 75` ... up to 555. Then `python film2_audio.py <out>` mixes the sound and writes the mp4.
 
-## logo-film v4 (33.5 s, 2026-12-28; v3, 24.5 s, is at commit 7c1a707)
+## logo-film v5 (33.5 s, 2026-12-28; v4, 33.5 s, is at commit 223e2ea; v3, 24.5 s, is at commit 7c1a707)
 Same folder, uses the helpers of `film2.py` and the fonts in `/fonts/files`. Order:
 1. `art.py` decals and script page, then `objects.py storm|clap` (30 frames each) into one render folder.
-2. `python paper.py <drama|melo|comedy|history|family|kids|book> <fonts> <renders> <poses> 70 18` : genres 15 poses, book 30. `<fonts>` is `fonts/files`; the kids title uses Montserratarm Black.
-3. `python paper2.py <window|duo|strings|domino|tower> <fonts> <renders> <poses> 70 18` (15, 15, 23, 23, 23 poses), then `python film4.py <renders> <out> part A B` in pieces that cover 0 to 1005 and `python film4_audio.py <out>` for the mix and the mp4. `film4.py ... sheet f,f,f` gives a contact sheet.
+2. `python paper.py <drama|melo|comedy|history|family|kids|book> <fonts> <renders> <poses> 70 18` : genres 15 poses, book 30. `<fonts>` is a folder with GAA Gayane cuts named XB.otf, SB.otf, Reg.otf and `logo_white.png` from art.py; set the same folder in `GAYANE` for film5.py. The font is not free, so it is not in this repo.
+3. `python paper2.py <window|duo|slate|strings|domino|tower> <fonts> <renders> <poses> 70 16` (15, 15, 15, 23, 23, 23 poses), then `python film5.py <renders> <out> part A B` in pieces that cover 0 to 1005 and `python film5_audio.py <out>` for the mix and the mp4. `film5.py ... sheet f,f,f` gives a contact sheet.
 Blender on 4 CPU cores needs roughly 13 s for a paper frame, about 35 minutes in all.
