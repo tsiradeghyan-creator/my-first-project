@@ -48,3 +48,6 @@ This is the concise entrypoint. The older full playbook is preserved in `referen
 - Do not use private likeness, voice, protected identity, or rights-sensitive material without clear authorization.
 - Do not delete, overwrite, or move user files unless explicitly asked.
 - Treat model names, platform features, prices, schedules, and public claims as time-sensitive.
+
+## Design references
+Carousel and colour references Tigran likes: `memory/design-references.md` (repo root). Read before designing a carousel or post.

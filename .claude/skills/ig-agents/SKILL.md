@@ -69,6 +69,7 @@ read it before every run, so ideas get "closer to how he thinks" — this is the
 - `agents/1-trends-ideas.md`, `agents/2-scriptwriter.md`, `agents/3-editor.md`, `agents/4-analytics-comments.md` — each agent's procedure.
 - `apify.md` — actors, inputs and spend caps.
 - Data (repo root): `ig/maghakianscripts/board.md`, `ig/ani_maghaqia/board.md`, `ig/analytics.md`, `ig/learnings.md`, `ig/comments/`.
+- Design references Tigran likes: `memory/design-references.md`. Read before designing a carousel.
 - Engines: `reels/engines/` (reel engine, shattered-glass carousel, fonts, logo) — see its README.
 
 ## Hard rules (Tigran's standing rules — check before every output)
