@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (scheduled IG analytics)
+- Week 12-21…12-28 in ig/analytics.md, free via Windsor (3 reads): cartoon ep 2 DhNyaR_pcML 196,913 views / reach 92,640 / skip 34.7%, ep 3 DhSyEsuM2If 48,726 / 25,801; +195 followers in the week, daily reach 62,555 → 782 with no post since 12-23. Apify $5.05/$5 (resets after 12-29) → Apify part stopped, @ani_maghaqia unmeasured. 2 learnings, 3 reply drafts (replies-2026-12-28.md), ՍՑԵՆԱՐ 0, ep 2–3 on the M board «Հրապարակված». Left: ep 4 (rights still open), footage for ep 1–3, Ani's page to Windsor or her Insights screenshot.
+
 ## 2026-12-28 — Cloud (multclod: «Սիրելի Սահմի» cartoon)
 - Tigran asked for a cartoon from «Սիրելի Սահմի» (PanArmenian TV, 2024, 10 ep.) in the Mels & Bella formula. YouTube blocks the cloud shell (bot check), so at his yes: vidIQ 10 credits (2 left until 2027-01-09) for the top 100 comments of ep 1 (vCVZUMun37U) and the final ep (vrAhIujgins); ep 2–3 not read (Apify resets 12-30). Tigran then bought vidIQ credits: +40 credits for ep 2–9 top 100 comments each (~2,012 left). Strongest trigger in all 10 eps: comments are written in Armenian letters (ep 6: 824 likes; ep 9: 166) and Alik/Alexander, Sahmi's brother, is the comedy favourite (ep 8: 313/247). Episode-1 script «Ի՞նչ գիր է սա» v2 (Alik writes in Latin letters) given in chat only (trigger: a Latin-letter comment asking for season 2). Left: his style pick, Ani confirms character facts, actors' likeness and character rights.
 
