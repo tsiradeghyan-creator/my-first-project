@@ -21,7 +21,7 @@ def hud(c, f, n, stage, col, mode=0, t=0.):            # small type, lines and m
             for y in (300, 1560): cross(c, x, y, 11, col)
     ln(c, 60, 1640, 1020, 1640, col, 2, .45); px = 60 + 960 * f / N; ln(c, 60, 1640, px, 1640, col, 5); c.drawPath(poly([(px, 1632), (px - 11, 1613), (px + 11, 1613)]), fill(col))
     barcode(c, 60, 1664, 210, 44, col); text(c, "50 ՆԱԽԱԳԻԾ  /  2300+ ՍԵՐԻԱ", 1020, 1684, "m", 23, col, "r", track=tr); text(c, "ԵՐԵՎԱՆ, 2016-ԻՑ", 1020, 1716, "m", 23, col, "r", track=tr)
-A.hud = lambda c, f, n, stage, col, mode=0, t=0.: hud(c, f, 19 if n == 14 else n, stage, col, 0, t)
+A.hud = lambda c, f, n, stage, col, mode=0, t=0.: hud(c, f, {14: 19, 3: 4}.get(n, n), "ՄԵԿ ՎԱՌ ՊԱՏՈՒՀԱՆԻՑ՝ ԵԹԵՐ" if n == 14 else stage, col, 0, t)
 TITLES = [t.split(" / ")[0].replace("«", "").replace("»", "") for t in A.TITLES]
 def big(c, t, k, w, x, y, col, al="l", sy=1., a=1.):  # a line fitted to width w; y = baseline
     s = fit(t, k, w); c.save(); c.translate(x, y); c.scale(1, sy); text(c, t, 0, 0, k, s, col, al, a=a); c.restore(); return s
@@ -46,20 +46,20 @@ def s_pipe(c, f, t):                                   # an accordion: the activ
             if h > 110: text(c, f"{i + 1}", 60, y + 38, "m", 26, RD if bg != RD else WH); ln(c, 96, y + 29, 1020, y + 29, ink, 2, .6)
             c.restore()
         y += h
-    m = min(3, g / 15); hud(c, f, 10, "ԳԱՂԱՓԱՐԻՑ ՄԻՆՉԵՎ ՓՈՍՏՓՐՈԴԱՔՇՆ", WH, 1, 1)
+    m = min(3, g / 15); hud(c, f, 11, "ԳԱՂԱՓԱՐԻՑ ՄԻՆՉԵՎ ՓՈՍՏՓՐՈԴԱՔՇՆ", WH, 1, 1)
 def s_pack(c, f, t):                                   # everything in one box, drawn as a dieline that folds shut around the triangle
     c.clear(RD); e = out(t * 2.2, 4); T = eq(540, 640, 300 * back(t * 2.6), 0)
     for i in range(7): c.drawPath(poly(eq(540, 640, 300 + i * 78 * e, 0)), line(WH, 2, .75 - i * .1))
     tripts(c, T, WH, 6)
     for i, l in enumerate(("ԳԱՂԱՓԱՐ", "ՍՑԵՆԱՐ", "ՆԿԱՐԱՀԱՆՈՒՄ", "ՓՈՍՏՓՐՈԴԱՔՇՆ")): a = cl((t - .15 - i * .07) / .08); text(c, l, 540, 662 + i * 34, "m", (15, 20, 24, 26)[i], RD, "c", track=1.5, a=a)
     u = 1 - out(t * 2.4, 4); c.save(); c.clipRect(skia.Rect.MakeLTRB(0, 900, W, 1335)); big(c, "Ամբողջական", "S", 960, 540, 1240 + 330 * u, WH, "c", 1.25); c.restore()
-    c.save(); c.clipRect(skia.Rect.MakeLTRB(0, 1290, W, 1610)); big(c, "փաթեթ", "s", 600, 540, 1500 + 300 * u, WH, "c", 1.1); c.restore(); hud(c, f, 11, "ՄԵԿ ԹԻՄ", WH, 1, 1)
+    c.save(); c.clipRect(skia.Rect.MakeLTRB(0, 1290, W, 1610)); big(c, "փաթեթ", "s", 600, 540, 1500 + 300 * u, WH, "c", 1.1); c.restore(); hud(c, f, 12, "ՄԵԿ ԹԻՄ", WH, 1, 1)
 def s_two(c, f, t):                                    # two ways to work: the triangle is the slope between them
     c.clear(K); e = out(t * 2.4, 4); k = lerp(-700, 0, e); c.drawPath(poly([(0, 1180 + k), (W, 700 - k), (W, H), (0, H)]), fill(WH)); c.drawPath(poly([(0, 1180 + k), (W, 700 - k), (W, 712 - k), (0, 1192 + k)]), fill(RD))
     u = out((t - .08) * 3, 4); c.save(); c.translate(-W * (1 - u), 0); big(c, "Աութսորս", "S", 900, 60, 560, WH, sy=1.25)
     text(c, "Միանում ենք ձեր նախագծին", 60, 660, "m", 36, WH); text(c, "ցանկացած փուլից", 60, 710, "m", 36, WH); c.restore()
     u = out((t - .30) * 3, 4); c.save(); c.translate(W * (1 - u), 0); big(c, "Պատվեր", "S", 900, 1020, 1400, K, "r", 1.25); text(c, "Ստեղծում ենք զրոյից", 1020, 1545, "m", 36, K, "r"); c.restore()
-    z = back((t - .22) * 4); m = 940; tripts(c, eq(540, m, 120 * z, -24 + 6 * math.sin(f * .35)), RD, 10); hudmix(c, f, 12, "ԱՇԽԱՏԱՆՔԻ ՁԵՎԸ")
+    z = back((t - .22) * 4); m = 940; tripts(c, eq(540, m, 120 * z, -24 + 6 * math.sin(f * .35)), RD, 10); hudmix(c, f, 13, "ԱՇԽԱՏԱՆՔԻ ՁԵՎԸ")
 def hudmix(c, f, n, s): c.save(); c.clipRect(skia.Rect.MakeLTRB(0, 0, W, 1000)); hud(c, f, n, s, WH, 1); c.restore(); c.save(); c.clipRect(skia.Rect.MakeLTRB(0, 1000, W, H)); hud(c, f, n, s, K, 1); c.restore()
 
 @lru_cache(1)
@@ -163,16 +163,18 @@ def img3(c, name, cnt, t): c.drawImage(skia.Image.fromarray(np.dstack([r4(name, 
 def s_domino(c, f, t):
     img3(c, "domino", 23, t)
     for j, (l, k) in enumerate((("Մեկ", "s"), ("գաղափար", "S"))): u = 1 - out((t - .02 - j * .05) * 5, 4); c.save(); c.clipRect(R_(0, 240 + j * 130, W, 400 + j * 130 + 20)); text(c, l, 60, 370 + j * 130 + 170 * u, k, 132 if j == 0 else 112, K); c.restore()
-    for j, (l, k) in enumerate((("ամբողջ", "s"), ("սերիալ", "S"))): u = 1 - out((t - .70 - j * .05) * 6, 4); c.save(); c.clipRect(R_(0, 1330 + j * 130, W, 1490 + j * 130 + 20)); text(c, l, 60, 1450 + j * 130 + 170 * u, k, 132 if j == 0 else 118, K if j == 0 else RD); c.restore()
-    hud(c, f, 9, "ՄԵԿ ՀՐՈՒՄ", K, 1)
+    for j, (l, k) in enumerate((("99", "S"), ("սերիա", "s"))): u = 1 - out((t - .70 - j * .05) * 6, 4); c.save(); c.clipRect(R_(0, 1310 + j * 170, W, 1476 + j * 140)); text(c, l, 60, (1465 + 112 * j) + 170 * u, k, 190 if j == 0 else 120, RD if j == 0 else K); c.restore()
+    hud(c, f, 7, "2017, «ՕՏԱՐԸ», ԱՌԱՋԻՆ ՍԵՐԻԱԼԸ", K, 1)
 def s_tower(c, f, t):
     img3(c, "tower", 23, t); e = out(t / .72, 1.7); top, bot = 420, 1572; y = lerp(bot, top, e); ln(c, 900, bot, 900, y, WH, 3); ln(c, 876, bot, 924, bot, WH, 3); ln(c, 876, y, 924, y, WH, 3)
     for i in range(1, 8): yy = lerp(bot, top, i / 8); (yy > y) and ln(c, 888, yy, 912, yy, WH, 2)
     text(c, f"{e * 8:.0f} մ" if e < .98 else "≈ 8 մ", 1020, max(300, y - 26), "S", 78, WH, "r"); v = int(round(80000 * e, -2)); text(c, f"{v:,}".replace(",", " ") + ("+" if e > .98 else ""), 60, 372, "S", 150, WH); text(c, "էջ սցենար", 60, 470, "s", 92, WH); text(c, "1.75 մ", 132, 1240, "m", 26, RD); hud(c, f, 18, "ԹՂԹԻ ՏԵՍՔՈՎ", WH, 1)
 
 GEN = [("drama", WH), ("melo", WH), ("comedy", K), ("history", WH), ("family", WH), ("kids", K)]
-CUT = [(0, A.s_hook), (30, A.s_anatomy), (60, A.s_type), (75, s3("storm", 4, "80 000+ ԷՋ", 30)), (105, s3("face", 5, "ՊԱՏՄՈՒԹՅՈՒՆԸ ՍԿՍՎՈՒՄ Է", 15))] + [(135 + i * 30, s3(n, 6, f"ԺԱՆՐ {i + 1}/6", 15, c)) for i, (n, c) in enumerate(GEN)] + [
-       (315, s3("strings", 7, "ՍՑԵՆԱՐԻՍՏԻ ՄԱՏԻՏԸ", 23, K)), (360, s3("clap", 8, "ՆԿԱՐԱՀԱՆՈՒՄ", 30)), (390, s_domino), (435, s_pipe), (510, s_pack), (540, s_two), (585, s3("balance", 13, "ԱՄԵՆ ԻՆՉ ԻՐ ՏԵՂՈՒՄ", 15)), (615, s_ai), (660, s3("book", 15, "ՀՐԱՏԱՐԱԿՉՈՒԹՅՈՒՆ", 30)),
+def s_window(c, f, t):                                 # the story starts here: 2016, one lit window
+    img3(c, "window", 15, t); u = 1 - out(t * 4, 4); c.save(); c.clipRect(R_(0, 1330, W, 1620)); text(c, "2016", 54, 1590 + 290 * u, "S", 330, WH); c.restore(); hud(c, f, 3, "ԵՐԵՎԱՆ, ՄԵԿ ՎԱՌ ՊԱՏՈՒՀԱՆ", WH, 1)
+CUT = [(0, A.s_hook), (30, A.s_anatomy), (60, s_window), (90, A.s_type), (105, s3("storm", 5, "80 000+ ԷՋ", 30)), (135, s3("strings", 6, "ԹՂԹԻ ՎՐԱ ՆՐԱՆՔ ԿԵՆԴԱՆԱՆՈՒՄ ԵՆ", 23, K)), (180, s_domino)] + [(225 + i * 30, s3(n, 8, f"ԺԱՆՐ {i + 1}/6", 15, c)) for i, (n, c) in enumerate(GEN)] + [
+       (405, s3("duo", 9, "ՄԵԿԸ ԳՐՈՒՄ Է, ՄՅՈՒՍԸ՝ ԱՐՏԱԴՐՈՒՄ", 15, K)), (435, s3("clap", 10, "ՆԿԱՐԱՀԱՆՈՒՄ", 30)), (465, s_pipe), (540, s_pack), (570, s_two), (615, s_ai), (660, s3("book", 15, "ՀՐԱՏԱՐԱԿՉՈՒԹՅՈՒՆ", 30)),
        (720, s_zoom), (795, s_numbers), (825, s_tower), (870, lambda c, f, t: A.s_house(c, f, t)), (900, s_final), (N, None)]
 def frame(f):
     for (a, d), (b, _) in zip(CUT, CUT[1:]):
@@ -181,7 +183,7 @@ def frame(f):
     for k in range(flat):
         g = min(f + .55 * k / flat, b - 1e-3); s = skia.Surface(W, H); c = s.getCanvas(); d(c, g, (g - a) / (b - a)); x = s.toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32); acc = x if acc is None else acc + x
     x = acc / flat
-    if f in (75, 76, 360, 615, 616, 870): x = tear(x, f, 45)
+    if f in (105, 106, 435, 615, 616, 870): x = tear(x, f, 45)
     m = x.mean(2, keepdims=True) / 255; g = A.GR[f % 6] * (1.1 - m * .75) * np.clip(m * 14, .12, 1) * (.5 if f in (0, N - 1) else .8); return np.clip(x + g, 0, 255).astype(np.uint8)
 
 if __name__ == "__main__":

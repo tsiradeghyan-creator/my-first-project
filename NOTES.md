@@ -8,7 +8,8 @@
 - Studio total is 50 projects. The two newest titles are not public: never write them here. Not changed yet: "48" on the website, the 8-slide carousel and older texts.
 - v3 finished, checked and sent: 735 frames, 24.5 s, −14.9 LUFS, peak −4.3 dBFS, 2 big brightness changes a second at most, clean loop. Sound judged by measurement only.
 - Poster folder also has: HUSH (five steps), drench frames, ZF (red half), MQ85 (card over a face).
-- Tigran after v3: «ԿԴրերը մի ավելացրա, ավելի կրեատիվ կադրեր սարքի», read as "add shots and make them more creative". v4: 33.5 s, 20 shots (`film4.py`, `film4_audio.py`, new sets in `paper2.py`): face behind a card, puppets on a pencil, dominoes, balance tower, one zoom through five screens, 80 000 pages as an 8 m pile.
+- Tigran after v3: «ԿԴրերը մի ավելացրա, ավելի կրեատիվ կադրեր սարքի», read as "add shots and make them more creative". v4: 33.5 s, 20 shots (`film4.py`, `film4_audio.py`, new sets in `paper2.py`): puppets on a pencil, dominoes, one zoom through five screens, 80 000 pages as an 8 m pile.
+- Then his rule: «վիզուալ նմանը չլինի, էլ պետք է պատմությունը լինի մեր» (now in CLAUDE.md and the poster folder). Two sets close to references were dropped (face with a card, stacked tower). The film now tells our story: Yerevan 2016, one lit window; «Օտարը», 2017, 99 episodes; Ani writes, Tigran produces; genres, services, screens, today's numbers, the house of lit windows.
 - Left: his verdict on v4. Nothing published.
 
 ## 2026-12-28, Cloud: logo film v2

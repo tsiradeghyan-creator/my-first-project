@@ -2,6 +2,7 @@
 
 RULE (Tigran, 2026-12-28): graphic-design posters he sends go here: their composition and their style. Newest first.
 Read this before making any poster, cover or key visual. Learn the principle, never copy a poster, a slogan or a photo.
+RULE (Tigran, 2026-12-28): «Վիզուալ նմանը չլինի, էլ պետք է պատմությունը լինի մեր». The picture must not resemble the reference, and the story must be our own (true facts of the studio, our series, our books).
 Public repo: no pictures of other people's work here, only links and notes. Fonts: `../fonts/README.md`. Older lessons: `../memory/design-references.md`.
 
 ## Quick choice
@@ -33,7 +34,7 @@ https://www.instagram.com/reel/DfjCgomz1a4/ (5.4 s). Cover seen directly; the fi
 2. One sign, three ways in one picture: metal, relief, and nothing else.
 3. A tower gives tension: everything could fall, so we look longer.
 4. Order for showing a logo: construction lines, the sign alone, the sign in life.
-- For Maghakian: used at once in logo film v4 as our own tower (book, film can, script, slate, cup, red triangle on a ball). Next: a book cover photographed between raw objects of its story.
+- For Maghakian: a book cover photographed between raw objects of its own story, not stones.
 
 ## White card over a face: «MQ85» (saved 2026-12-28)
 https://www.instagram.com/p/Dgs1jiCjer9/ , 6 slides, all seen directly at preview size (his link opens on slide 2). A creative studio's website shown as a carousel; the account's handle was not shown.
@@ -56,7 +57,7 @@ https://www.instagram.com/p/Dgs1jiCjer9/ , 6 slides, all seen directly at previe
 2. The covering shape is also the place for the name: one move does two jobs.
 3. Big empty margin round a small page makes it look expensive.
 4. Different pictures, one height, one caption size.
-- For Maghakian: the card is a script page over an actor's face, the series title in the centre, true facts at the bottom left. The finger on the lips suits a secret or a premiere.
+- For Maghakian: take only the principle (one shape hides and names at once), with our own object, for example a script page over a set or a window. Not a face with a card and a finger on the lips: that is their picture.
   The table over a face can carry our public titles with year and episode count. A real actor only with permission; otherwise a generated person who does not exist.
 
 ## Red half, black half: «ZF» (saved 2026-12-28)

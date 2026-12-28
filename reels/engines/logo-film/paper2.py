@@ -1,36 +1,47 @@
-"""More paper theatre for logo film v4. python paper2.py <face|strings|domino|tower|balance> <fonts> <out> [poses] [scale%] [samples]
-Poses: face 15, strings 23, domino 23, tower 23, balance 15. Helpers and render loop come from paper.py."""
+"""More paper theatre for logo film v4. python paper2.py <window|duo|strings|domino|tower> <fonts> <out> [poses] [scale%] [samples]
+Poses: window 15, duo 15, strings 23, domino 23, tower 23. Helpers and render loop come from paper.py."""
 from pathlib import Path
 _p = (Path(__file__).resolve().parent / "paper.py").read_text(); _h, _r = _p.split('\nif shot == "drama"', 1); _t = "\nfor o in S.objects:\n    if o.type" + _r.split("\nfor o in S.objects:\n    if o.type", 1)[1]
 exec(compile(_h, "paper.py", "exec"))
 def pill(x, y0, y1, r): return [(x + r * math.cos(a), y0 + r + r * math.sin(a)) for a in [math.pi + k / 24 * math.pi for k in range(25)]] + [(x + r, y1), (x - r, y1)]
-def lens(cx, cy, w, h, n=30): return [(cx - w + 2 * w * i / n, cy - h * (1 - (2 * i / n - 1) ** 2)) for i in range(n + 1)] + [(cx + w - 2 * w * i / n, cy + h * .8 * (1 - (2 * i / n - 1) ** 2)) for i in range(1, n)]
 def at0(h, y=0.): h.location = (0, y, 0); return h
 def seg(m, w=3):                                       # a string between two moving points
     h = cut([rect(540 - w / 2, 0, 540 + w / 2, 1000)], 0, m, None, (540, 0)); h.scale = (1, 1, 1); return h
 def span(h, p, q, y): dx, dz = q[0] - p[0], q[1] - p[1]; h.location = (p[0], y, p[1]); h.rotation_euler = (0, math.atan2(-dx, -dz), 0); h.scale = (1, 1, math.hypot(dx, dz))
 
-if shot == "face":                                     # a face as big as the frame, a card over the nose, a finger on the lips
-    set_(BLACK); fc = empty(540, 960, .20); at0(cut([ring(540, 820, 600, 90, 900)], 0, REDP, fc))
-    for s in (-1, 1):
-        for i in range(4): at0(cut([[(540 - s * 12, -200), (540 + s * 900, -200), (540 + s * 900, 1500 + i * 60), (540 + s * (610 - i * 14), 1500 + i * 60), (540 + s * (500 + i * 24), 700), (540 + s * (440 + i * 26), 285 - i * 30), (540 - s * 12, 190 - i * 34)]], 0, BLACK, fc), -.03 - .012 * (3 - i))
-    E_ = []
-    for s in (-1, 1):
-        x = 540 + s * 225; e = empty(x, 530, 0, fc); e.location = ((x - 540) / 1000, -.02, .43); at0(cut([lens(x, 530, 172, 92)], 0, BLACK, e, (x, 530))); at0(cut([lens(x, 532, 150, 74)], 0, WHITE, e, (x, 530)), -.014)
-        ir = empty(540, 960, 0, e); at0(cut([ring(x, 526, 66)], 0, BLACK, ir, (x, 530)), -.028); at0(cut([[(x, 488), (x - 34, 547), (x + 34, 547)]], 0, WHITE, ir, (x, 530)), -.040)
-        br = empty(540, 960, 0, fc); br.location = ((x - 540) / 1000, -.03, .60); at0(cut([[(x - s * 165, 392), (x + s * 40, 318), (x + s * 190, 352), (x + s * 40, 352)]], 0, BLACK, br, (x, 360))); E_.append((e, ir, br))
-    lip = [[(330, 1365), (450, 1305), (540, 1330), (630, 1305), (750, 1365), (540, 1385)]], [[(330, 1372), (540, 1394), (750, 1372), (640, 1450), (540, 1470), (440, 1450)]]
-    for q in lip: at0(cut(q, 0, WHITE, fc), -.02)
-    fi = empty(540, 1900, -.02); at0(cut([pill(560, 1225, 2300, 74)], 0, REDP, fi, (540, 1900))); at0(cut([pill(560, 1246, 1345, 46)], 0, WHITE, fi, (540, 1900)), -.014)
-    for i, (x, y) in enumerate(((735, 1650), (880, 1690))): at0(cut([pill(x, y, 2300, 78)], 0, REDP, fi, (540, 1900)), .02 + .015 * i)
-    cd = empty(540, 940, -.12); at0(cut([rect(70, 720, 1010, 1170)], 0, WHITE, cd, (540, 940))); L_ = word("Շշշ…", F / "SerifXC.ttf", 560, 540, 1030, -.145, BLACK, .03)
-    for h in L_: p = h.location.copy(); h.parent = cd; h.location = (p.x, -.03, p.z - .02)
+if shot == "window":                                   # Yerevan, 2016: one lit window in a tuff house, somebody writes
+    set_(BLACK, light=.30); cut([ring(735, 235, 60)], .56, WHITE, None, (540, 960))
+    cut([[(-200, 760), (250, 330), (330, 210), (400, 250), (560, 420), (700, 400), (800, 300), (1300, 760), (1300, 2600), (-200, 2600)]], .5, GREY, None, (540, 960)); wx, wy = 540, 905
+    def arch(cx, y0, w, h): return [(cx - w / 2, y0 + h), (cx - w / 2, y0 + w / 2)] + [(cx - w / 2 * math.cos(k / 18 * math.pi), y0 + w / 2 - w / 2 * math.sin(k / 18 * math.pi)) for k in range(1, 18)] + [(cx + w / 2, y0 + w / 2), (cx + w / 2, y0 + h)]
+    WN = [(x, y) for y in (560, 905 - 125, 1000, 1220, 1440) for x in (240, 540, 840)]
+    cut([[(90, 480), (990, 480), (990, 2600), (90, 2600)]] + [arch(x, y, 190, 178 if y != 780 else 178) for x, y in WN], .10, REDW, None, (540, 960), .05); cut([rect(60, 450, 1020, 486)], .07, REDP, None, (540, 960), .06); cut([rect(90, 480, 990, 2600)], .34, BLACK, None, (540, 960))
+    for x, y in WN: cut([rect(x - 108, y + 178, x + 108, y + 192)], .05, REDP, None, (540, 960), .05); (x, y) != (540, 780) and [cut([rect(x - 3, y, x + 3, y + 178)], .14, BLACK, None, (540, 960)), cut([rect(x - 95, y + 80, x + 95, y + 86)], .14, BLACK, None, (540, 960))]
+    cut([rect(430, 770, 650, 970)], .30, WHITE, None, (540, 960)); q = lambda pts, m, y: cut([pts], y, m, None, (540, 960))
+    q(rect(452, 930, 640, 938), BLACK, .19); q([(478, 958), (478, 906), (492, 886), (522, 884), (540, 900), (566, 922), (562, 931), (532, 922), (528, 958)], BLACK, .20); q(ring(506, 862, 19), BLACK, .20); q(ring(489, 850, 11), BLACK, .205)
+    pen = empty(564, 926, .18); at0(cut([[(562, 926), (566, 926), (578, 898), (573, 896)]], 0, REDP, pen, (564, 926))); q(rect(610, 880, 613, 931), BLACK, .19); q([(611, 846), (590, 884), (633, 884)], REDP, .18); pg = [q([(556 + i, 930 - i * 4), (596 + i, 930 - i * 4), (596 + i, 927 - i * 4), (556 + i, 927 - i * 4)], WHITE, .185) for i in range(4)]
+    d = bpy.data.lights.new("p", "POINT"); d.shadow_soft_size = .02; po = bpy.data.objects.new("p", d); S.collection.objects.link(po); po.location = (.07, .22, .065)
     def step(t):
-        g = -1 + 2 * io((t - .30) / .16) if t < .62 else 1 - io((t - .62) / .12)
-        for i, (e, ir, br) in enumerate(E_):
-            b = max(.06, abs(math.cos(min(1, max(0, (t - .80) / .16)) * math.pi))); e.scale = (1, 1, b); ir.location.x = .062 * g; ir.location.z = 0; br.location.z = .60 + .035 * out((t - .3) / .2); rot(br, (4, -4)[i] * io((t - .3) / .2))
-        cd.location.x = 1.3 * (1 - back(t / .30, 1.1)); rot(cd, 7 * (1 - out(t / .4))); fi.location.z = fi["z"] - .75 * (1 - back((t - .22) / .26, 1.2))
-        for i, h in enumerate(L_): h.location.z = h["z"] + .012 * math.sin(t * 16 + i * 1.4)
+        d.energy = (0 if t < .10 else .25 if t < .16 else .02 if t < .22 else 1.15); pen.location.x = pen["x"] + .012 * math.sin(t * 40); pen.location.z = pen["z"] + .004 * math.cos(t * 55)
+        for i, h in enumerate(pg): grow(h, 1 if t > .3 + i * .16 else .001)
+        g = io((t - .12) / .88); co.location = (.25 * (1 - g), -4.2 + 2.45 * g, .05 + .04 * g); aim(co, (0, .1, .0 + .075 * g))
+elif shot == "duo":                                    # Ani writes, Tigran produces
+    set_(WHITE, light=.9); LH, RH = empty(-60, 700, 0), empty(1140, 1180, 0)
+    def fist(h, org, x, y, s):                         # four fingers and a thumb closed round something
+        at0(cut([[(x - 62, y - 84), (x + 62, y - 84), (x + 70, y + 84), (x - 62, y + 84)]], 0, WHITE, h, org, .02), .02)
+        for i in range(4): at0(cut([[(b, a) for a, b in pill(y - 63 + i * 42, x - 74, x + 40, 20)] + [(x + 58, y - 43 + i * 42), (x + 58, y - 83 + i * 42)]] if s < 0 else [[(2 * x - b, a) for a, b in pill(y - 63 + i * 42, x - 74, x + 40, 20)] + [(x - 58, y - 43 + i * 42), (x - 58, y - 83 + i * 42)]], 0, WHITE, h, org, .02), -.055 - .002 * i)
+    a = (-60, 700); at0(cut([[(-700, 610), (230, 590), (230, 810), (-700, 850)]], 0, BLACK, LH, a, .03), .0); at0(cut([rect(214, 582, 262, 818)], 0, REDP, LH, a, .03), -.02); fist(LH, a, 325, 700, 1)
+    pn = empty(540, 960, 0, LH); pn.location = ((325 + 60) / 1000, -.02, 0); P_ = lambda pts, m, y: at0(cut([pts], 0, m, pn, (325, 700), .02), y); P_(rect(302, 440, 348, 960), REDP, 0); P_(rect(318, 440, 332, 960), BLACK, -.014); P_([(302, 960), (348, 960), (325, 1050)], WHITE, 0); P_([(314, 1010), (336, 1010), (325, 1052)], BLACK, -.014); P_(rect(302, 410, 348, 442), GREY, 0); rot(pn, 24)
+    b = (1140, 1180); at0(cut([[(1700, 1080), (900, 1075), (900, 1290), (1700, 1330)]], 0, REDP, RH, b, .03)); at0(cut([rect(868, 1067, 916, 1298)], 0, BLACK, RH, b, .03), -.02); fist(RH, b, 800, 1180, -1)
+    sl = empty(540, 960, 0, RH); sl.location = ((740 - 1140) / 1000, .0, 0); K_ = lambda pts, m, y: at0(cut([pts], 0, m, sl, (740, 1180), .02), y); K_(rect(520, 890, 905, 1215), BLACK, 0)
+    for yy in (960, 1035): K_(rect(540, yy, 885, yy + 4), WHITE, -.013)
+    ar = empty(540, 960, 0, sl); ar.location = ((520 - 740) / 1000, 0, (1180 - 890) / 1000); at0(cut([rect(520, 826, 905, 884)], 0, BLACK, ar, (520, 890), .02))
+    for i in range(5): at0(cut([[(540 + i * 76, 884), (574 + i * 76, 826), (608 + i * 76, 826), (574 + i * 76, 884)]], 0, WHITE, ar, (520, 890), .005), -.014)
+    W1 = word("Անի", F / "SerifXC.ttf", 420, 790, 520, -.10, BLACK); W2 = word("Տիգրան", F / "SerifXC.ttf", 640, 385, 1540, -.10, REDP)
+    def step(t):
+        LH.location.x = LH["x"] - 1.0 * (1 - back(t / .28, 1.1)) + .018 * math.sin(t * 26) * (t > .28); LH.location.z = LH["z"] + .014 * math.cos(t * 31) * (t > .28); RH.location.x = RH["x"] + 1.0 * (1 - back((t - .12) / .28, 1.1)); rot(RH, 2 * math.sin(t * 9))
+        rot(ar, 30 * (1 - io((t - .60) / .10)) if t < .72 else 5 * math.exp(-(t - .72) * 14))
+        for L, z0 in ((W1, .06), (W2, .22)):
+            for i, h in enumerate(L): h.location.z = h["z"] - .4 * (1 - back((t - z0 - i * .025) / .22)); grow(h, max(.001, min(1, (t - z0 - i * .025) / .08)))
         drift(t, .7)
 elif shot == "strings":                                # the writer's pencil is the bar that moves the characters
     T = 23; set_(WHITE, light=.85); pc = empty(540, 430, .0)
@@ -80,28 +91,4 @@ elif shot == "tower":                                  # 80 000 sheets are about
         g = out(t / .72, 1.7) * (n + 6)
         for i, (o, z) in enumerate(SL): u = max(0, min(1, (g - i) / 5)); o.location.z = z + (1 - out(u)) * .5; o.hide_render = u <= 0
         rot(arm, 60 + 85 * io((t - .1) / .5)); q = back((t - .74) / .2, 2.4); grow(fl, q); fl.location.z = fl["z"] + .25 * (1 - min(1, q)); co.location = (.35 - .5 * t, -4.2, .05 + .1 * t); aim(co, (0, .1, 0))
-elif shot == "balance":                                # everything one production needs, standing on one point
-    set_(GREY, light=1.25); parts = []; SM = mat("sm", (.012, .012, .012), .35, 0, spec=.5)
-    def cyl(r, h, m, z, px=0):
-        bm = bmesh.new(); bmesh.ops.create_cone(bm, cap_ends=True, segments=96, radius1=r, radius2=r, depth=h); me = bpy.data.meshes.new("c"); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new("c", me); S.collection.objects.link(o); v = o.modifiers.new("v", "BEVEL"); v.width = .006; v.segments = 3; v.limit_method = "ANGLE"; me.materials.append(m); o.location = (px, 0, z); return o
-    def grp(z): h = empty(540, 960, 0); h.location = (0, .05, z); parts.append(h); return h
-    def add(h, *os):
-        for o in os: o.parent = h
-    z = -.40; h = grp(z); bm = bmesh.new(); bmesh.ops.create_icosphere(bm, subdivisions=5, radius=.115); me = bpy.data.meshes.new("s"); bm.to_mesh(me); bm.free(); o = bpy.data.objects.new("s", me); S.collection.objects.link(o); [setattr(p, "use_smooth", True) for p in me.polygons]; me.materials.append(REDP); o.location = (0, 0, .115); add(h, o); z += .23
-    h = grp(z); add(h, box((.74, .5, .012), (0, 0, .006), BLACK), box((.72, .485, .066), (.008, 0, .045), WHITE), box((.74, .5, .012), (0, 0, .084), BLACK), box((.012, .5, .09), (-.37, 0, .045), BLACK)); z += .09                      # book
-    h = grp(z); add(h, cyl(.23, .10, SM, .05), cyl(.24, .018, SM, .012), cyl(.24, .018, SM, .092)); [add(h, box((.012, .012, .07), (.232 * math.sin(a / 9 * math.pi), -.232 * math.cos(a / 9 * math.pi), .052), WHITE, .002, (0, 0, a / 9 * math.pi))) for a in range(-4, 5)]; z += .101      # film can
-    rs = random.Random(1); h = grp(z); [add(h, box((.50, .34, .013), (rs.uniform(-.008, .008), 0, .007 + i * .0135), WHITE, .001, (0, 0, rs.uniform(-.05, .05)))) for i in range(11)]; z += .150        # script
-    h = grp(z); add(h, box((.44, .05, .19), (0, 0, .095), BLACK, .004)); [add(h, box((.05, .054, .06), (-.17 + i * .085, 0, .160), WHITE, .001, (0, .5, 0))) for i in range(5)]; [add(h, box((.40, .054, .005), (0, 0, q), WHITE, 0)) for q in (.03, .078, .122)]; z += .19         # slate
-    h = grp(z); add(h, cyl(.075, .13, WHITE, .065)); bm = 0; cu = bpy.data.curves.new("k", "CURVE"); cu.dimensions = "3D"; cu.bevel_depth = .012; s = cu.splines.new("POLY"); s.points.add(12); [setattr(p, "co", (.07 + .05 * math.sin(k / 12 * math.pi), 0, .03 + .07 * k / 12, 1)) for k, p in enumerate(s.points)]; cu.materials.append(WHITE); o = bpy.data.objects.new("k", cu); S.collection.objects.link(o); add(h, o); z += .13      # coffee
-    tr = empty(540, 960, .05); at0(cut([[(540, 760), (425, 960), (655, 960)]], 0, REDP, tr, (540, 960), .06)); tr.location = (0, .05, z)
-    W_ = word("Պրոդյուսինգ", F / "SerifXC.ttf", 830, 540, 1520, -.34, WHITE); box((3, .8, .02), (0, .2, -.411), BLACK, 0)
-    def step(t):
-        a = 5.2 * math.sin(t * 8.5) * (1 - .35 * t); x = 0.; px, pz = 0., 0.; th = 0.; prev = None
-        for i, h in enumerate(parts):
-            zz = h["z"]
-            if prev is not None: d = zz - prev; px += -math.sin(math.radians(th)) * d; pz += math.cos(math.radians(th)) * d
-            h.location.x = px; h.location.z = parts[0]["z"] + pz; th = a * (i / 5) * (1 if i else 0) + (0, 0, 1.5, -2.5, 2, -1)[i] * math.sin(t * 8.5 + i); rot(h, th); prev = zz
-        d = tr["z"] - prev; px += -math.sin(math.radians(th)) * d; pz += math.cos(math.radians(th)) * d; q = back((t - .18) / .3, 1.0) if t > .18 else 0; tr.location.x = px; tr.location.z = parts[0]["z"] + pz + .9 * (1 - min(1, out((t - .1) / .34, 1))) ; rot(tr, th + 200 * (1 - out((t - .1) / .36, 1)))
-        for i, h in enumerate(W_): h.location.z = h["z"] - .3 * (1 - back((t - i * .015) / .25))
-        drift(t, -.8)
 exec(compile(_t, "paper.py", "exec"))

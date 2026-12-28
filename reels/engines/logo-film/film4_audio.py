@@ -28,33 +28,31 @@ woosh = lambda f, g=.3, n="449996": put(fx, n, f, g, .22, .15)
 rnd = random.Random(4)
 # 1-4 as in v2: the red closes, the logo is drafted, a line is typed, the pages fly
 boom(0, .6, "671306", .8); woosh(13, .35, "427823"); [tick(16 + i * 3, .2, (-1) ** i * .5) for i in range(4)]; put(fx, "859482", 30, .22, .02, .02, pre=.7)
-QUIET = {7, 24, 43, 59}                                  # beats left empty: before the face, the slate, the book, the last hop
+QUIET = {4, 29, 43, 59}                                  # beats left empty: the night, the slate, the book, the last hop
 for b in range(2, 59):
     f = b * 15
     if b in QUIET: continue
     kick(f, .6 if b % 2 == 0 else .46)
-    if b % 2 and not 345 <= f < 435: snap(f, .22)
-    if 135 <= f < 345 or f >= 435: tick(f + 7.5, .16, .4); (b % 2 == 0) and tick(f + 11.25, .1, -.4)
+    if b % 2 and not 60 <= f < 105 and not 420 <= f < 465: snap(f, .22)
+    if 105 <= f < 420 or f >= 465: tick(f + 7.5, .16, .4); (b % 2 == 0) and tick(f + 11.25, .1, -.4)
 [tick(32 + i * 2.1, .09 + .05 * rnd.random(), rnd.uniform(-.6, .6)) for i in range(8)]
-f = 60
-while f < 74: tick(f, .28 + .12 * rnd.random(), rnd.uniform(-.3, .3)); f += rnd.choice((1.25, 1.5, 1.9, 2.3))
-put(fx, "464302", 76, .5, .35, .2); woosh(84, .45, "812645"); woosh(96, .28, "425706"); boom(75, .35)
-# 5 the face: the card slides in, the eyes tick left and right, a breath of silence
-boom(105, .5, "754422", .6); woosh(109, .4, "449996"); [tick(f, .26, p) for f, p in ((117, -.5), (125, .5), (129, 0))]; woosh(114, .22, "425706")
-# 6 paper theatre: every set slides in with paper, the genre hits on the downbeat
-for i in range(6): boom(135 + i * 30, .42, ("671306", "408141")[i % 2], .5); put(fx, "464302", 137 + i * 30, .42, .3, .2)
-woosh(148, .3, "425706"); put(fx, "348225", 256, .6); [put(hits, "332670", 195 + i * 7.5, .22, .12) for i in range(4)]
-# 7 the puppets: wooden knocks as the legs swing
-boom(315, .4, "671306", .4); [put(hits, "332670", 315 + i * 5.6, .26 + .06 * (i % 2), .10, pan=(-1) ** i * .4) for i in range(8)]; woosh(317, .3, "812680")
-# 8 slate
-put(fx, "859482", 374, .3, .01, .02, pre=.45); put(hits, "484323", 375, 1.0); boom(375, .45, "671306", .5)
-# 9 dominoes: thirty clicks from left to right, then the last one lands
-[put(hits, "332670", 391 + i * 1.18, .16 + i * .006, .07, pan=math.sin(i * .22) * .6) for i in range(30)]; boom(428, .5, "408141", .4)
-# 10 accordion: one low hit and one whoosh per stage
-for i in range(4): boom(435 + i * 15, .4 + i * .05, "408141", .3); woosh(437 + i * 15, .32, ("427823", "449996")[i % 2])
-woosh(496, .3, "812680"); boom(510, .6, "754422", .8); boom(540, .4, "671306", .4); woosh(544, .35, "427823"); woosh(555, .35, "449996"); put(fx, "676375", 556, .3, .12, pre=.02)
-# 13 balance: the triangle spins down and touches the cup
-woosh(592, .34, "812645"); put(hits, "332670", 599, .5, .15); put(fx, "676375", 599, .22, .15, pre=.02); boom(585, .38, "671306", .4)
+# 3 the night of 2016: the lamp flickers on, slow keys; 4 the line is typed, 5 the pages fly
+boom(60, .5, "754422", .8); put(fx, "458065", 63, .3, .12); put(fx, "676375", 66.5, .34, .12, pre=.02); [tick(f, .22 + .05 * rnd.random(), rnd.uniform(-.2, .2)) for f in (70, 73, 77, 79, 83, 86)]; f = 90
+while f < 104: tick(f, .28 + .12 * rnd.random(), rnd.uniform(-.3, .3)); f += rnd.choice((1.25, 1.5, 1.9, 2.3))
+put(fx, "464302", 106, .5, .35, .2); woosh(114, .45, "812645"); woosh(126, .28, "425706"); boom(105, .35)
+# 6 the puppets: wooden knocks as the legs swing
+boom(135, .4, "671306", .4); [put(hits, "332670", 135 + i * 5.6, .26 + .06 * (i % 2), .10, pan=(-1) ** i * .4) for i in range(8)]; woosh(137, .3, "812680")
+# 7 dominoes: thirty clicks from left to right, then the last one lands
+[put(hits, "332670", 181 + i * 1.18, .16 + i * .006, .07, pan=math.sin(i * .22) * .6) for i in range(30)]; boom(218, .5, "408141", .4)
+# 8 paper theatre: every set slides in with paper, the genre hits on the downbeat
+for i in range(6): boom(225 + i * 30, .42, ("671306", "408141")[i % 2], .5); put(fx, "464302", 227 + i * 30, .42, .3, .2)
+woosh(238, .3, "425706"); put(fx, "348225", 346, .6); [put(hits, "332670", 285 + i * 7.5, .22, .12) for i in range(4)]
+# 9 two hands: the pencil scratches, the small slate shuts; 10 the big slate answers
+woosh(408, .4, "449996"); woosh(412, .35, "427823"); [tick(414 + i * 2, .16, -.5) for i in range(5)]; put(hits, "484323", 426, .5, .2, pre=.01)
+put(fx, "859482", 449, .3, .01, .02, pre=.45); put(hits, "484323", 450, 1.0); boom(450, .45, "671306", .5)
+# 11 accordion: one low hit and one whoosh per stage; 12 the package, 13 two ways to work
+for i in range(4): boom(465 + i * 15, .4 + i * .05, "408141", .3); woosh(467 + i * 15, .32, ("427823", "449996")[i % 2])
+woosh(526, .3, "812680"); boom(540, .6, "754422", .8); boom(570, .4, "671306", .4); woosh(574, .35, "427823"); woosh(585, .35, "449996"); put(fx, "676375", 586, .3, .12, pre=.02)
 # 14 AI: a grain of ticks gathers, digital glitches
 [tick(615 + 24 * rnd.random(), .05 + .1 * rnd.random(), rnd.uniform(-.9, .9)) for _ in range(46)]; put(fx, "458065", 615, .35, .14); put(fx, "458065", 630, .28, .12); boom(630, .4, "671306", .5); [tick(639 + i * 1.5, .13, rnd.uniform(-.3, .3)) for i in range(12)]
 # 15 the book opens, the story stands up
@@ -73,7 +71,7 @@ for f in (945, 960, 975): kick(f, .28); tick(f + 7.5, .12, .4)
 put(fx, "148930", 1003, .22, .02, .02, pre=.5); woosh(1002, .3, "427823")
 bed = load("856174")[int(.9 * SR):int(2.4 * SR)]; bed = bed / np.abs(bed).max(); xf = int(.3 * SR); q = np.linspace(0, 1, xf)[:, None]; loop = bed[:-xf].copy(); loop[:xf] = bed[:xf] * q + bed[-xf:] * (1 - q)
 bed = np.tile(loop, (L // len(loop) + 1, 1))[:L] * .06; g = np.ones(L, np.float32)
-for f in (105, 360, 375, 510, 615, 930): b = f * SR // FPS; n = 3 * SR // FPS; g[b - n:b - 240] *= np.linspace(.5, .12, n - 240)      # a short hole before the big ones
+for f in (60, 435, 450, 540, 615, 930): b = f * SR // FPS; n = 3 * SR // FPS; g[b - n:b - 240] *= np.linspace(.5, .12, n - 240)      # a short hole before the big ones
 mix = (hits + fx) * g[:, None] + bed * np.minimum(1, g * 1.0)[:, None]; mix[-int(.03 * SR):] *= np.linspace(1, .2, int(.03 * SR))[:, None]
 RAW = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", str(O / "mix2.f32")]
 for _ in range(4):
