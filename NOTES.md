@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (reel reference: «drench»)
+- Tigran liked reel DfuNd8fNcAs; analysis saved in memory/design-references.md (10 vidIQ credits). The machine viewing was coarse and the clip was not downloaded (not ours). Left: his answer on making a Maghakian version, and a screen recording if he wants exact cuts.
+
 ## 2026-12-28 — Cloud (type carousel for Maghakian)
 - New engine reels/engines/carousel-type/ (make.py + JSON spec, 1080x1440, two colours per slide, Bebas-Arm, contrast check). First carousel: 8 slides, life in screenplay language, each slide headed in Ani's scene format; spec specs/2026-12-28-kyanqy-scenar.json. PNGs and caption sent in chat, not published. The multicolour palette is for this series only: slides 1 and 8 are brand red + cream, the logo is one colour. Left: Tigran's yes or edits.
 

@@ -88,3 +88,24 @@ Likes: Dcc_Rm7F46M 116.6K, Dc8V4Nsl8HF 82.4K, DVmFcxJDc1J 72.4K; six December on
 - Built for us: `reels/engines/carousel-type/make.py` (first carousel 2026-12-28, waiting for Tigran's verdict).
 
 **How to look again:** post links open free with vidIQ `vidiq_get_images` (kind instagram_media, slide N).
+
+## Reel «drench» (saved 2026-12-28)
+https://www.instagram.com/reel/DfuNd8fNcAs/ (6.4 s). Tigran: «շատ եմ հավանել». He has not said which part he likes.
+
+**Seen directly:** the cover only. A dark navy hand holds a clear glass plate against warm cream; the wordmark sits on the plate.
+**From vidIQ's automatic viewing (coarse, about one frame a second, it missed the cover shot; timings are not reliable):**
+- One wordmark, «drench», heavy lowercase grotesque, always in the centre, while the world behind it changes: cream grid layout,
+  dark type poster, San Francisco address card, black leather jacket with the name on the back, a rock floating over fog.
+- Two tones only, warm cream and near-black navy, swapped between shots; tiny monospace technical captions around the big word.
+- Hard cuts only, very fast; flat graphics first, physical objects last. No speech; bass hits and glitches on the cuts.
+
+**Working rules (our reading):**
+1. The name never moves; everything else does. That is why it is remembered after six seconds.
+2. Two tones hold unrelated images together as one film.
+3. Move from paper to object: layout first, then things you could touch.
+4. Huge word against tiny captions, nothing medium-sized.
+5. Every cut has its own sound.
+
+**For Maghakian:** the signature wordmark fixed in the centre over a script page, clapperboard, director's chair, book cover, set light.
+Black, white and one red instead of cream and navy. Do not reuse their objects, layouts or captions.
+**Open:** exact cuts and sound need the video file or a screen recording from Tigran.
