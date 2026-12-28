@@ -8,7 +8,8 @@
 - Studio total is 50 projects. The two newest titles are not public: never write them here. Not changed yet: "48" on the website, the 8-slide carousel and older texts.
 - v3 finished, checked and sent: 735 frames, 24.5 s, −14.9 LUFS, peak −4.3 dBFS, 2 big brightness changes a second at most, clean loop. Sound judged by measurement only.
 - Poster folder also has: HUSH (five steps), drench frames, ZF (red half), MQ85 (card over a face).
-- Left: his verdict on v3. Nothing published.
+- Tigran after v3: «ԿԴրերը մի ավելացրա, ավելի կրեատիվ կադրեր սարքի», read as "add shots and make them more creative". v4: 33.5 s, 20 shots (`film4.py`, `film4_audio.py`, new sets in `paper2.py`): face behind a card, puppets on a pencil, dominoes, balance tower, one zoom through five screens, 80 000 pages as an 8 m pile.
+- Left: his verdict on v4. Nothing published.
 
 ## 2026-12-28, Cloud: logo film v2
 - Tigran on v1: too standard, too short; wants small type and lines at the top, middle and bottom, mixed effects, more creative.

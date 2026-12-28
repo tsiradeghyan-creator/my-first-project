@@ -15,7 +15,25 @@ Public repo: no pictures of other people's work here, only links and notes. Font
 | Two-tone blur + data columns (drench) | fashion, archive, cold | studio posts, series teasers |
 | Red field, two letters, micro columns (ZF) | system, confidence, studio | our own ads, services, numbers, reel covers |
 | White card over a close face (MQ85) | bold, curious, fashion | series announcement, author portrait, carousel cover |
+| Product in a tower of stones (Origins) | calm, weight, luxury | book cover on objects, box or script as a precious thing |
 | Flower in front of the title (HUSH) | quiet, precious | book covers, melodrama, announcements |
+
+## A box between stones: «Origins of» (saved 2026-12-28)
+https://www.instagram.com/reel/DfjCgomz1a4/ (5.4 s). Cover seen directly; the film by vidIQ's automatic viewing. Identity of a home-fragrance brand, no speech.
+**Cover**
+- Five things stacked on one vertical axis on a black ground: flat stone, thicker stone, the box, a wide rough stone, a round one cut by the lower edge. The tower fills almost the whole height.
+- The box is the only straight, smooth, man-made shape among raw ones, so the eye goes to it without any title. It sits a little above the middle.
+- One colour family (sand, cream, a little rust) on near-black. The only foreign material is the chrome letter O in the exact centre of the box; the same O is pressed into the cardboard as a quiet pattern.
+- Not a single word on the picture. Hard side light shows every grain of the stone.
+
+**In the film:** guide lines and a dashed oval on black, then the chrome O alone on white with tiny monospace facts in the four corners (name, year, studio, coordinates), the O as a profile picture, the O on a bottle neck.
+
+**Working rules**
+1. Contrast of materials works like a title: smooth among rough, metal among paper.
+2. One sign, three ways in one picture: metal, relief, and nothing else.
+3. A tower gives tension: everything could fall, so we look longer.
+4. Order for showing a logo: construction lines, the sign alone, the sign in life.
+- For Maghakian: used at once in logo film v4 as our own tower (book, film can, script, slate, cup, red triangle on a ball). Next: a book cover photographed between raw objects of its story.
 
 ## White card over a face: «MQ85» (saved 2026-12-28)
 https://www.instagram.com/p/Dgs1jiCjer9/ , 6 slides, all seen directly at preview size (his link opens on slide 2). A creative studio's website shown as a carousel; the account's handle was not shown.
