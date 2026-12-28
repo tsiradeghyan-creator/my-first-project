@@ -21,3 +21,6 @@ Sound rules from Tigran (2026-12-07): no 8-bit/"Dendy" music, no synth blips or 
 
 ## fonts/ and logo/
 Montserrat Armenian + Bebas Armenian (from fonter.am), real Maghakian signature logo (light).
+
+## carousel-type
+Type-only carousel, two colours per slide (rules: memory/design-references.md). `python3 carousel-type/make.py carousel-type/specs/<name>.json <out_dir>`; needs Pillow and numpy.

@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (type carousel for Maghakian)
+- New engine reels/engines/carousel-type/ (make.py + JSON spec, 1080x1440, two colours per slide, Bebas-Arm, contrast check). First carousel: 8 slides, life in screenplay language, each slide headed in Ani's scene format; spec specs/2026-12-28-kyanqy-scenar.json. PNGs and caption sent in chat, not published. The multicolour palette is for this series only: slides 1 and 8 are brand red + cream, the logo is one colour. Left: Tigran's yes or edits.
+
 ## 2026-12-28 — Cloud (design reference: @nadiadiuu)
 - Tigran likes her carousels and posts (graphic-design discipline, colour combinations), not reels. memory/design-references.md now holds 39 measured slides from 9 carousels: colour pairs, colour rules, grid. Linked from ig-agents and maghakian-brand. Post list came from one Firecrawl read at his yes; 10 vidIQ credits spent earlier. Left: try the system on a Maghakian carousel when he asks.
 

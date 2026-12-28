@@ -85,4 +85,6 @@ Likes: Dcc_Rm7F46M 116.6K, Dc8V4Nsl8HF 82.4K, DVmFcxJDc1J 72.4K; six December on
   fewer words per line.
 - Her slogans, her mark and the date/credit arrangement as a set are hers: do not reproduce them.
 
+- Built for us: `reels/engines/carousel-type/make.py` (first carousel 2026-12-28, waiting for Tigran's verdict).
+
 **How to look again:** post links open free with vidIQ `vidiq_get_images` (kind instagram_media, slide N).
