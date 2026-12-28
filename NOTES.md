@@ -4,7 +4,8 @@
 - He wants a separate agency with its own Instagram page that brings orders. Three naming teams with three different briefs (Lexicon method), web and domain check. Recommendation and runners-up given in chat only: this repo is public, so the names are not written here until he has registered the domain and handle.
 - He allowed rdap.org, rdap.verisign.com, dns.google in the environment (domain checks). Instagram handles and trademarks NOT checked.
 - FINAL name chosen by Tigran 2026-12-28 after hearing the risks (the name is his and Ani's numbers joined; ask him, it is kept out of this public repo until registered). Do not reopen the choice. Logo v1 sent in chat as a zip (SVG, PNG, source script).
-- Left: his pick between the two logo versions; domain, Instagram handle, trademark; then bio and first nine posts.
+- His words on v1: black on white, thinner, especially the letters, better fonts for digits and letters. v2 sent: A Instrument Serif + Jost Light (recommended), B Jost Light, C Big Shoulders + Jost Light, all OFL.
+- Left: his pick A, B or C; domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
 - Tigran: study how the world's best senior broadcast motion designers work, their tools and the trends towards 2027, and make a skill for the team.
