@@ -24,3 +24,8 @@ Montserrat Armenian + Bebas Armenian (from fonter.am), real Maghakian signature 
 
 ## carousel-type
 Type-only carousel, two colours per slide (rules: memory/design-references.md). `python3 carousel-type/make.py carousel-type/specs/<name>.json <out_dir>`; needs Pillow and numpy.
+
+## logo-film
+6 s vertical logo film: the signature stays on the same pixels while flat layouts and 3D objects change on hard cuts. Needs a venv with `bpy numpy pillow`.
+1. `python -c "import art; art.decals('<decals>')"` 2. `python objects.py <page|slate|chair|book|light> <decals> <renders> <frames> 100 20`
+(slate 0-6; light 0,19; the others 0,2,..,18,19; about 25 s a frame on 4 cores) 3. `python build.py <renders> <out>` cuts, mixes the CC0 sounds, writes mp4, cover, contact sheet.

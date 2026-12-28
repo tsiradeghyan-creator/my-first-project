@@ -2,7 +2,7 @@
 
 ## 2026-12-28 — Cloud (four more references; logo film started)
 - memory/design-references.md: @charles.unemployed (poster steps, type-size table), «Madilinks», DJ reel DhedtNrx4Ao. 75 vidIQ credits (six viewings, profile, reel list, search). Later the same day: «18 Font Styles» reel added (10 more), and a font pairing + brand fonts section.
-- «Սարքիր»: 6 s Maghakian logo film, plan in projects/logo-film-6s/plan.md, code in reels/engines/logo-film/. Final frames were rendering when this was written.
+- «Սարքիր»: 6 s Maghakian logo film, plan in projects/logo-film-6s/plan.md, code in reels/engines/logo-film/. Finished and sent to him in chat (mp4 + cover, no paid generation; the files are not in the repo, rebuild with the engine). Left: his verdict; nothing published.
 
 ## 2026-12-28 — Cloud (reel reference: «drench»)
 - Tigran liked reel DfuNd8fNcAs; analysis saved in memory/design-references.md (10 vidIQ credits). The machine viewing was coarse and the clip was not downloaded (not ours). Left: his answer on making a Maghakian version, and a screen recording if he wants exact cuts.
