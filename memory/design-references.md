@@ -167,3 +167,30 @@ light and dark in turn; speaker below. The empty numbers make people wait for th
 serif = NotoSerifArmenian, GHEA Mariam (regular, bold, italic); monospace = FreeMono. Script, slab, stencil, pixel, fat face, Tuscan, reverse contrast,
 blackletter: no Armenian font in the repo; find one with a clear licence before using the style.
 **For Maghakian:** the same frame with film genres or scene types instead of fonts, each word set in the type of its genre.
+
+## Which font goes with which (researched 2026-12-28)
+**Rules** (type guides: fonts.google.com/knowledge, smashingmagazine.com 2010 «Best practices of combining typefaces», myfonts.com «How to mix type»;
+read through search summaries, not in full): contrast is the point, serif with sans is the safest pair; never two look-alikes (Helvetica with Arial);
+match the height of small letters, resize one font if needed; a family with both serif and sans is the low-risk choice (Noto Sans + Noto Serif); same mood.
+
+**Armenian pairs from fonts we have.** Letter heights measured from the files, «ո» height as a share of font size. Pairs are our proposal, not yet tried on a job.
+
+| Mood | Headline | Text | Small letters |
+|---|---|---|---|
+| Maghakian posts (in use) | Bebas-Arm | Montserratarm | Bebas has no real lowercase (0.71 = capitals): headlines only |
+| Book, literary | GHEA Mariam Bold | Montserratarm Regular | 0.505 / 0.532, set Montserratarm about 5% smaller |
+| Calm, children's text | Noto Serif Armenian | Noto Sans Armenian | 0.502 / 0.502, equal |
+| Script page, detective | FreeMono | Montserratarm | 0.438 / 0.532, set FreeMono about 20% larger |
+
+Do not pair: Montserratarm with Noto Sans Armenian (too alike), GHEA Mariam with Noto Serif Armenian (two serifs).
+**Licence inside the files:** Montserratarm and Noto = SIL OFL (free, commercial too). GHEA Mariam = Armenian National Book Chamber: ask them before
+a book goes on sale. Bebas-Arm = no licence written in the file: check with fonter.am before a paid job. FreeMono = GNU FreeFont, read its terms first.
+**Armenian in Google Fonts** (package google-font-metadata 6.0.8, 1908 families): only four, Google Sans, Handjet, Noto Sans Armenian, Noto Serif Armenian.
+
+**Brand fonts, from secondary sources unless marked:**
+- Netflix: Netflix Sans, made with Dalton Maag (the foundry's own page), replaced Gotham in 2018.
+- Spotify: custom Circular (Lineto). Airbnb: Cereal (Dalton Maag, 2018). Google: Product Sans in the logo.
+- Nike: lettering derived from Futura, also Trade Gothic. Saint Laurent logo 2012: Helvetica. Burberry: sources disagree. Chanel: bold geometric capitals.
+- Penguin classic covers: Gill Sans. Fashion magazines: the Didot / Bodoni type.
+- Stranger Things: ITC Benguiat. Wes Anderson: Futura in most films before Moonrise Kingdom. Trajan: historical posters; Gotham: the common modern poster font.
+- Not found: Gucci, A24, HBO, Apple. A brand's own custom font cannot be used by us; take the class (geometric, serif...), not the file.

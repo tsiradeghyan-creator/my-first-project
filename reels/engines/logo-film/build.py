@@ -46,23 +46,37 @@ def put(d, n, f, gain, length=None, fade=.08):
     m = min(len(x), int(fade * SR)); x[-m:] *= np.linspace(1, 0, m)[:, None]
     x = x[:max(0, L - s)]; mix[s:s + len(x)] += x * gain
 H, H2 = "fs-408141.mp3", "fs-671306.mp3"
-put("sfx2", H2, 0, .75, .9, .4)
-put("sfx", "fs-464302.mp3", 14, .22, .2)
-for f in (20, 30): put("sfx2", "fs-879272.mp3", f, .9); put("sfx2", "fs-96137.mp3", f, .5)
-put("sfx2", H, 40, .6, .6, .3); put("sfx", "fs-464302.mp3", 42, .3, .3)
-put("sfx", "fs-484323.mp3", 64, .95); put("sfx2", "fs-879272.mp3", 60, .7)
-put("sfx2", H, 80, .6, .6, .3)
-put("sfx2", H2, 100, .95, .6, .3); put("sfx2", "fs-332670.mp3", 100, .6)
-for f in (121, 123, 125): put("sfx", "fs-348225.mp3", f, .55)
-put("sfx2", "fs-148930.mp3", 139, .3, .03, .03)
-put("sfx2", "fs-754422.mp3", 140, 1.0, 1.3, .5); put("sfx2", H2, 140, .7, 1.3, .5)
+T1, T2 = "fs-879272.mp3", "fs-96137.mp3"
+def hit(f, g, tail=None, length=.42):                   # dry thud on the frame, low tail under it
+    put("sfx2", T1, f, g); put("sfx2", T2, f, g * .6)
+    if tail: put("sfx2", tail, f, g * .5, length, .3)
+bed = load("sfx", "fs-856174.mp3"); bed = bed[int(.9 * SR):int(2.4 * SR)]; bed /= np.abs(bed).max()      # low rumble, no holes
+xf = int(.3 * SR); r = np.linspace(0, 1, xf)[:, None]
+loop = bed[:-xf].copy(); loop[:xf] = bed[:xf] * r + bed[-xf:] * (1 - r)
+mix += np.tile(loop, (L // len(loop) + 1, 1))[:L] * .05
+hit(0, .55, H2); put("sfx", "fs-464302.mp3", 14, .22, .2)
+hit(20, .6); hit(30, .6)
+hit(40, .6, H); put("sfx", "fs-464302.mp3", 43, .3, .3)
+hit(60, .45); put("sfx", "fs-484323.mp3", 64, 1.0); put("sfx2", H, 64, .3, .5, .3)
+hit(80, .6, H)
+hit(100, .8, H2)
+for f in (121, 123, 125): put("sfx", "fs-348225.mp3", f, .6)
+put("sfx2", "fs-148930.mp3", 139, .35, .03, .03)
+hit(140, 1.0, H2, 1.3); put("sfx2", "fs-754422.mp3", 140, .7, 1.3, .5)
+for f in (20, 30, 40, 60, 64, 80, 100, 140):            # two quiet frames before a hit make the hit
+    b = f * SR // FPS; n = 2 * SR // FPS; mix[b - n:b - 240] *= np.linspace(.6, .2, n - 240)[:, None]
 mix[-int(.12 * SR):] *= np.linspace(1, 0, int(.12 * SR))[:, None]
-mix = np.tanh(mix * 1.1) * .85
+mix = np.tanh(mix * 1.1)
+RAW = ["-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", str(OUT / "mix.f32")]
+for _ in range(3):                                      # one fixed gain to -14 LUFS, so the hits keep their proportions
+    (OUT / "mix.f32").write_bytes(mix.astype("<f4").tobytes())
+    log = subprocess.run(["ffmpeg", "-hide_banner", *RAW, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    lufs = float(log.rsplit("I:", 1)[1].split("LUFS")[0]); mix = np.tanh(mix * 10 ** ((-14 - lufs) / 20) / .8) * .8
 (OUT / "mix.f32").write_bytes(mix.astype("<f4").tobytes())
 
 mp4 = OUT / "maghakian-logo-6s.mp4"
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", "30", "-i", "-",
-    "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", str(OUT / "mix.f32"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+    *RAW,
     "-vf", "scale=out_color_matrix=bt709:out_range=tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
     "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "256k", "-t", "6", "-movflags", "+faststart", str(mp4)], stdin=subprocess.PIPE)
 rng = np.random.default_rng(3); grain = [rng.normal(0, 1.6, (1920, 1080, 1)).astype(np.float32) for _ in range(5)]
