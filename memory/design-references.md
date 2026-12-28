@@ -3,31 +3,86 @@
 Read before designing any carousel, post or cover. Learn the principles; never copy a slide, a slogan,
 a character or a logo. No reference images are stored here (public repo), only links and notes.
 
-## @nadiadiuu: carousels (saved 2026-12-28)
-https://www.instagram.com/nadiadiuu/ (artist and designer, 100.5K followers, 1.8K posts on 2026-12-28)
+## @nadiadiuu: carousels (saved 2026-12-28, rewritten the same day from the real carousels)
+https://www.instagram.com/nadiadiuu/ (artist and designer, 100.5K followers)
 
-**What Tigran likes (his words, 2026-12-28):** her carousels are built by the rules of graphic design,
-and he likes how she combines colours.
+**What Tigran likes (his words):** her carousels are built by the rules of graphic design, and he likes
+how she combines colours. He means the CAROUSELS and POSTS, not the reels.
 
-**What was actually seen.** One carousel slide (3 of 18, 23.9K likes, 8,218 sends), visible inside a screen
-recording on the cover of reel DWs80O2CIpe, plus three reel covers. Her other carousels were NOT seen.
+**What was seen:** 39 slides from 9 text carousels (the first 3 to 6 slides of each, not every last slide).
+Likes: Dcc_Rm7F46M 116.6K, Dc8V4Nsl8HF 82.4K, DVmFcxJDc1J 72.4K; six December ones 3.3K to 8.3K.
 
-| Seen | Colours (read from compressed previews, approximate) | Construction |
-|---|---|---|
-| Carousel slide «Нежность - новый панк» | flat red #F42130, warm cream type #FFFFEF, small balloon in pink + leaf green | one flat field; two lines of heavy condensed caps, left-aligned, about 60% of the width; one soft glowing object above; small mark bottom centre; the rest empty |
-| Cover DPCLZa5jcKS | red #FE2C2B on black | pure geometry, two colours, hard edges |
-| Covers Da1a6QqDmr1, DbdP9mzuF1_ | near-black, washed grey, small acid-lime type | dark photo, the accent only on the short text |
+### Colour system
+1. **Two colours per slide, never three.** One flat field, one text colour. The mark, date and credit take the text colour.
+2. **A new pair on every slide, one layout.** Colour changes, the grid does not: that makes the swipe. (DVmFcxJDc1J is
+   the exception: one pink/cream pair, inverted on every second slide.)
+3. **Hues sit far apart** (most pairs 100° or more on the wheel): plum on orange, peach on teal, pink on green, lime on violet.
+4. **One colour bright, one held back.** Usually a light or acid colour with a deep one (navy, plum, bottle green, wine).
+5. **Tinted darks and lights.** No pure black or white in any measured slide: dark is navy or plum, light is cream, pink or peach.
+6. **Same-family pairs** are the quiet slides: pink on wine, violet on lilac, red on sand.
+7. **Vibrating pairs** (lilac on red, mint on red) are used on purpose at huge type size. Contrast there is only 1.9 to 2.6:
+   never use them for small Armenian text.
 
-**Working rules drawn from these (our reading, not hers):**
-1. One saturated field or near-black fills the slide. No gradient background.
-2. Two main colours. A small complementary touch (green on red, lime on grey) lives only in the object or the short text.
-3. Warm cream instead of pure white on a strong colour.
-4. One thought per slide, 3 to 5 words, heavy condensed caps, one left edge.
-5. Hard type against one soft object: the contrast carries the idea.
-6. At least half of the slide stays empty; the mark is small and always in the same place.
+### Layout system (percent of a 3:4 slide)
+- Text block is vertically centred on every slide, whatever the number of lines. Left-aligned, ragged right.
+- Early version: the whole block also centred by width, mark at bottom centre.
+- December version: hard left margin at 8%, right edge up to about 85%; date top right; vertical credit on the right side;
+  mark bottom left on the same margin; sometimes a small two-line English translation top left.
+- Heavy condensed caps, one typeface, tight leading. Type size changes so the block fills the width: 2 to 5 lines.
+- Letters cover only about 10% of the slide. The rest is empty colour.
+- Fine paper grain over the field: looks printed, not digital. No photo, icon, gradient or shadow.
+- One thought per slide: short setup, full stop, turn.
 
-**For Maghakian:** brand red #D90429, black and white already fit rules 1, 2 and 4. Cream and a small
-complementary accent are outside the brand palette: use them for a topic palette, or ask Tigran first.
+### Measured pairs (read from previews, approximate; contrast = WCAG ratio)
+| Post | Slide | Field | Text | Contrast |
+|---|---|---|---|---|
+| Dcc_Rm7F46M | 1 | #A22A36 | #A4E0FD | 5.0 |
+| Dcc_Rm7F46M | 2 | #024659 | #FEA04E | 5.1 |
+| Dcc_Rm7F46M | 3 | #016A5B | #FE9D44 | 3.1 |
+| Dcc_Rm7F46M | 4 | #F74835 | #6FEFE6 | 2.6 |
+| Dcc_Rm7F46M | 5 | #016757 | #FCA5A6 | 3.6 |
+| Dcc_Rm7F46M | 6 | #3E2B59 | #FEC041 | 7.6 |
+| Dc8V4Nsl8HF | 1 | #AAE139 | #F21969 | 2.6 |
+| Dc8V4Nsl8HF | 2 | #F6B6D9 | #023934 | 7.7 |
+| Dc8V4Nsl8HF | 3 | #A9D485 | #8A0E3E | 5.6 |
+| Dc8V4Nsl8HF | 4 | #FFA654 | #651D58 | 5.8 |
+| Dc8V4Nsl8HF | 5 | #016E65 | #FCB9C9 | 3.8 |
+| Dc8V4Nsl8HF | 6 | #A5DF35 | #670E6C | 7.1 |
+| DVmFcxJDc1J | 1 | #FE2A8E | #FFF2EB | 3.2 |
+| DVmFcxJDc1J | 2 | #FFF2E9 | #F92C8B | 3.3 |
+| DVmFcxJDc1J | 3 | #FE2A8E | #FFF2EB | 3.2 |
+| DVmFcxJDc1J | 4 | #FFF2E9 | #FC2B8C | 3.3 |
+| DVmFcxJDc1J | 5 | #FE2A8E | #FFF2EA | 3.2 |
+| Dhds7W7pF35 | 1 | #0E0C4F | #FC9FC1 | 9.2 |
+| Dhds7W7pF35 | 2 | #C3E51E | #4D0F63 | 9.3 |
+| Dhds7W7pF35 | 3 | #FD4F25 | #C2E3C4 | 2.4 |
+| Dhds7W7pF35 | 4 | #B796DF | #AE1815 | 2.9 |
+| DhQR6_PJBCT | 1 | #D99D39 | #9B2457 | 3.2 |
+| DhQR6_PJBCT | 2 | #EB9460 | #443990 | 4.0 |
+| DhQR6_PJBCT | 3 | #B6CC41 | #A22B44 | 3.9 |
+| DhQR6_PJBCT | 4 | #529085 | #FDAB64 | 2.0 |
+| DhMBmm3JMYR | 1 | #FDABBE | #475905 | 4.4 |
+| DhMBmm3JMYR | 2 | #EC99E9 | #024C2E | 5.0 |
+| DhMBmm3JMYR | 3 | #FD3F23 | #C8B1F4 | 1.9 |
+| DhMBmm3JMYR | 4 | #742AC8 | #D6E73A | 5.3 |
+| DhBu6IqJZGX | 1 | #E8D7CD | #AE192B | 5.1 |
+| DhBu6IqJZGX | 2 | #442632 | #EE9EB4 | 6.5 |
+| DhBu6IqJZGX | 3 | #E4C49A | #AE1A23 | 4.3 |
+| DhBu6IqJZGX | 4 | #072740 | #EDCE9A | 10.1 |
+| DhDS1ksJDDV | 1 | #56586D | #F6AECC | 3.9 |
+| DhDS1ksJDDV | 2 | #C698E3 | #291A36 | 6.9 |
+| DhDS1ksJDDV | 3 | #DFCCEC | #5C3D91 | 5.5 |
+| Dg5yasRl0nr | 1 | #FB5F24 | #512863 | 3.7 |
+| Dg5yasRl0nr | 2 | #81CD32 | #1A2D3F | 7.2 |
+| Dg5yasRl0nr | 3 | #7D1C44 | #FA94B7 | 4.7 |
 
-**Open:** see 3 to 5 full carousels (Tigran's post links or screenshots) and extend the colour table.
-Post links open free with vidIQ `vidiq_get_images` (kind instagram_media, slide N).
+### For Maghakian
+- Take: two colours per slide, fixed grid, vertical centring, 8% margin, paper grain, one thought per slide.
+- Closest to the brand red: red on cream or sand (DhBu6IqJZGX 1 and 3). With brand red #D90429 on cream it stays ours.
+- Multicolour pairs are outside the brand palette (black, white, graphite, one red). Use them for a series or topic
+  palette, for example children's books, or ask Tigran first.
+- Armenian caps are wider than condensed Cyrillic: use a condensed Armenian font (`reels/engines/fonts/Bebas-Arm.ttf`) and
+  fewer words per line.
+- Her slogans, her mark and the date/credit arrangement as a set are hers: do not reproduce them.
+
+**How to look again:** post links open free with vidIQ `vidiq_get_images` (kind instagram_media, slide N).

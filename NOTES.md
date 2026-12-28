@@ -1,7 +1,7 @@
 # Handoff log
 
 ## 2026-12-28 — Cloud (design reference: @nadiadiuu)
-- Tigran likes her carousels (graphic-design discipline, colour combinations) and asked to save it: new memory/design-references.md, linked from ig-agents and maghakian-brand. Based on one real carousel slide and three reel covers; the feed itself was not readable. 10 vidIQ credits spent (profile + reels list). Left: 3 to 5 post links or screenshots from Tigran to complete the colour table.
+- Tigran likes her carousels and posts (graphic-design discipline, colour combinations), not reels. memory/design-references.md now holds 39 measured slides from 9 carousels: colour pairs, colour rules, grid. Linked from ig-agents and maghakian-brand. Post list came from one Firecrawl read at his yes; 10 vidIQ credits spent earlier. Left: try the system on a Maghakian carousel when he asks.
 
 ## 2026-12-28 — Cloud (scheduled IG analytics)
 - Week 12-21…12-28 in ig/analytics.md, free via Windsor (3 reads): cartoon ep 2 DhNyaR_pcML 196,913 views / reach 92,640 / skip 34.7%, ep 3 DhSyEsuM2If 48,726 / 25,801; +195 followers in the week, daily reach 62,555 → 782 with no post since 12-23. Apify $5.05/$5 (resets after 12-29) → Apify part stopped, @ani_maghaqia unmeasured. 2 learnings, 3 reply drafts (replies-2026-12-28.md), ՍՑԵՆԱՐ 0, ep 2–3 on the M board «Հրապարակված». Left: ep 4 (rights still open), footage for ep 1–3, Ani's page to Windsor or her Insights screenshot.
