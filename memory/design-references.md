@@ -109,3 +109,50 @@ https://www.instagram.com/reel/DfuNd8fNcAs/ (6.4 s). Tigran: «շատ եմ հա�
 **For Maghakian:** the signature wordmark fixed in the centre over a script page, clapperboard, director's chair, book cover, set light.
 Black, white and one red instead of cream and navy. Do not reuse their objects, layouts or captions.
 **Open:** exact cuts and sound need the video file or a screen recording from Tigran.
+
+## @charles.unemployed, poster lessons (saved 2026-12-28)
+Charles Liu, design and tech, 141.1K followers. Tigran: «Իրա էջը մտի տես ինչեր ա անում, սովորի» (paraphrased). His wish to learn composition and type sizes was written just before this link, after the DJ reel, which has no type.
+**Basis:** nine reel covers seen directly; four reels (DhBdZE6RpKu, Dha6Ap7RIOU, Dhdibq8RTeN, DhV7YOyx_dr) through vidIQ's automatic viewing.
+Speech is quoted by that tool; heights in % are its estimates, not measurements.
+
+**How he builds a poster (same order in two lessons):**
+1. Crop in until the subject fills the poster. The weak "before" is always a small picture with wide margins and a small caption.
+2. Treat the picture: motion blur, or black and white with very high contrast. One colour grade over everything.
+3. One huge title in a corner, not in the centre. Condensed, tight, lines almost touching.
+4. Tiny labels round the edges: barcode, coordinates, number, date, one ornament. All on the same margin lines.
+5. One flat loud colour and grain to finish.
+
+**Type sizes, as % of poster height:**
+
+| Look | Biggest | Middle | Smallest | Ratio |
+|---|---|---|---|---|
+| Micrographics (sport, «14») | 14 | 1.6 | 0.7 | 20 : 2.3 : 1 |
+| Brutal («SOFT POWER») | 8.5 per line | 2.2 | 1.2 | 7 : 2 : 1 |
+| Quiet luxury | 7.5-9 | 3-3.8 | 2-2.5 | 3.8 : 1.5 : 1 |
+| Skincare | 13-16 | none | 2.5-3.2 | 5 : 1 |
+| Gadget | 7-8.5 | none | 2.2-3 | 3.2 : 1 |
+
+The louder the mood, the larger the jump. Calm brands stay near 4 : 1, posters go to 7 : 1 and further. Two or three sizes, never five.
+
+**Brand type recipes, his words in short:** luxury = serif headline, tiny capitals with wide tracking, black, cream, burgundy.
+Skincare = bold lowercase, tight tracking, brown on beige. Gadget = monospace, name in dot matrix, light grey with a little orange or blue.
+**Gradient trios, his names:** butter, raspberry, eggplant (Japanese Swiss); aqua, ultramarine, black (space age); lime, fuchsia, forest green
+(neo-Swiss); ice blue, violet, midnight (ethereal).
+**His reel format:** work on the top 40%, his face below, a bold white or pill caption at the join, counter 1/5 to 5/5, before next to after.
+
+**For Maghakian:** series posters by steps 1-5 with one red instead of lime; micro labels carry true facts (scene, series count, year), never invented
+numbers. A before/after reel with Ani: a plain title page becomes a poster in five steps. On Armenian text, check that tiny labels stay readable on
+a phone: about 26 px minimum on a 1080 px wide frame (our rule).
+
+## Reel «Madilinks» (saved 2026-12-28)
+https://www.instagram.com/reel/Df2M_96BtK8/ (6.4 s). A digital agency's identity film. Tigran sent it without a comment. Cover seen directly, the rest by vidIQ.
+- Black, off-white, one red mark: our palette already. Mark in or near the centre in most shots, about 80-95% of the frame empty.
+- Six hard cuts of about a second: mark on paper, services list, outlined word, construction sheet, dark interior, blurred black and white portrait.
+- Captions are tiny capitals with very wide tracking, 0.6-0.8% of frame height. Good as texture, too small to be read on a phone.
+- Its new idea against «drench»: the construction sheet (clear space, minimum size) shown as a picture. Slow push-in inside each shot keeps stills alive.
+
+## Reel DhedtNrx4Ao (saved 2026-12-28)
+Tigran: «Էս վյբն էլ». One continuous 18 s shot from above and behind: a DJ at a desk, no added text, no cuts. The lesson is light, not type:
+dark room, one red practical light, cool green daylight behind, everything on the centre axis. For Maghakian: a writer at a desk at night,
+red lamp, a cold window. Always dressed; the light is what we take.
+

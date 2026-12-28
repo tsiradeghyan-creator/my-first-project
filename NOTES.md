@@ -1,5 +1,9 @@
 # Handoff log
 
+## 2026-12-28 — Cloud (four more references; logo film started)
+- memory/design-references.md: @charles.unemployed (poster steps, type-size table), «Madilinks», DJ reel DhedtNrx4Ao. 75 vidIQ credits (six viewings, profile, reel list, search).
+- «Սարքիր»: 6 s Maghakian logo film, plan in projects/logo-film-6s/plan.md, code in reels/engines/logo-film/. Final frames were rendering when this was written.
+
 ## 2026-12-28 — Cloud (reel reference: «drench»)
 - Tigran liked reel DfuNd8fNcAs; analysis saved in memory/design-references.md (10 vidIQ credits). The machine viewing was coarse and the clip was not downloaded (not ours). Left: his answer on making a Maghakian version, and a screen recording if he wants exact cuts.
 
