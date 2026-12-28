@@ -13,7 +13,27 @@ Public repo: no pictures of other people's work here, only links and notes. Font
 | Ink marks | handmade, rage, theatre | stage plays, a writer's page |
 | Motion smear | memory, a lost second | melodrama, psychological series |
 | Two-tone blur + data columns (drench) | fashion, archive, cold | studio posts, series teasers |
+| Red field, two letters, micro columns (ZF) | system, confidence, studio | our own ads, services, numbers, reel covers |
 | Flower in front of the title (HUSH) | quiet, precious | book covers, melodrama, announcements |
+
+## Red half, black half: «ZF» (saved 2026-12-28)
+https://www.instagram.com/reel/DhRGpORMgtg/ (5.6 s). Tigran sent it as «Պոստեռ». Cover seen directly; the film by vidIQ's automatic viewing, so its small details are not certain.
+It is a promo for website templates, no speech. The handle was not shown.
+- **Composition (cover):** the frame is cut in two equal halves. Top: flat pure red, empty except two black letters in the centre. Bottom: a black web page.
+  The top never moves, the bottom keeps changing: that is the whole film.
+- **Letters:** built from straight bars and one diagonal, with small cuts at the joints, like a stencil. About a third of the red field's height.
+  In the film the pair changes on each cut (GD, ZF, MO, PT), one pair for each template.
+- **Small type:** tiny black capitals in short columns, pinned to the four corners of the red field. All one size, no lines or boxes round them.
+- **Second level (black half):** a statement in tight white capitals, five lines, first line indented far to the right. Nothing between it and the tiny labels.
+- **Colour:** red, black, white. Exactly our palette, so it can be used almost without translation.
+
+**Working rules**
+1. Half the frame is one flat colour with one sign: it is read in a second, even as a thumbnail.
+2. One half stands still, the other changes. The still half holds the film together.
+3. Short text in four corners makes an empty field look designed.
+4. Indent the first line of a statement: a plain paragraph becomes a composition.
+- For Maghakian: red half with the triangle or a two-letter code for each genre or series, black half with real pages, stills, book covers.
+  Armenian letters can be drawn from the same bars (to be tried). Do not copy their letters, texts or page designs.
 
 ## «HUSH», one poster in five steps (saved 2026-12-28)
 https://www.instagram.com/reel/DhWNAvlqxiA/ (16 s). Cover seen directly, the steps by vidIQ's automatic viewing. The handle was not shown to us.
