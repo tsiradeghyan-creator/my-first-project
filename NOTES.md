@@ -1,5 +1,10 @@
 # Handoff log
 
+## 2026-12-28, Cloud: name for Tigran's new agency
+- He wants a separate agency with its own Instagram page that brings orders. Three naming teams with three different briefs (Lexicon method), web and domain check. Recommendation and runners-up given in chat only: this repo is public, so the names are not written here until he has registered the domain and handle.
+- He allowed rdap.org, rdap.verisign.com, dns.google in the environment (domain checks). Instagram handles and trademarks NOT checked.
+- Left: his choice of name; then domain + handle + trademark check, logo, bio, first posts.
+
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
 - Tigran: study how the world's best senior broadcast motion designers work, their tools and the trends towards 2027, and make a skill for the team.
 - `.claude/skills/broadcast-motion/`: seven gates, five motion rules, methods and tools, on-air package specs, 2027 trends with evidence grades, motion bible template, sources, `scripts/qc.py` (format, loudness, peak, flashes, safe-area sheet; tested on two strobe clips, one calm clip and logo film v5). Added to the skill-router map and film-crew neighbours.
