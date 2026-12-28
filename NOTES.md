@@ -7,6 +7,7 @@
 - His words on v1: black on white, thinner, especially the letters, better fonts for digits and letters. v2 sent: A Instrument Serif + Jost Light (recommended), B Jost Light, C Big Shoulders + Jost Light, all OFL.
 - He picked Michroma from the 24-font sheet (his screenshot; Poiret One was my wrong reading of «6»), black on white, the three words in one line under the digits. Final logo pack sent in chat (SVG, PNG, avatar, heavier cut for small sizes). Font saved in `fonts/README.md`.
 - He then asked for the methods of the field's best and to apply them. Master version sent: digits redrawn from scratch (Michroma stays for the words), every window of the 8 is a 2.39:1 frame, overshoot, thinner horizontals, optical spacing, blur and small-size checks. Waiting for his yes: master or v3.
+- He asked the same for naming. The name stays; the three-word line was tested and a new line proposed in chat (his answer pending). Checked: first-choice domain and handle look free, the handle without the dot is taken by an empty account; web search found one US web design company with the same number, no film company. Trademark registers still NOT checked.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
