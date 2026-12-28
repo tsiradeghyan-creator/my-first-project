@@ -45,6 +45,7 @@ Vermette, Murch, buyers Bloys/Quinn/Bajaria) with Tigran's own line-producer sea
 | `cinema-worldbuilder-pro-2.0` | Final prompt for Veo, Kling, other engines | Use when the model is not Seedance |
 | `higgsfield` | Higgsfield platform: model/preset choice, Soul ID, Cinema Studio, credits | Platform questions, not prompt craft |
 | `jackvsai-fashion-campaign-prompt-framework` | Fashion/streetwear campaign videos | Only for clothing |
+| `broadcast-motion` | Title sequences, show opens, idents, bumpers, lower thirds, logo films, whole on-air packages, motion bible, 2027 trends, measured QC | **First for any motion design.** It picks the builder (our Blender/skia engine, Remotion, plugins). «տիտր», «ինտրո», «заставка», «լոգոյի անիմացիա» |
 | `remotion-video-creation` | Motion graphics, captions, animated text in code | For titles, lyric/kinetic text, explainers |
 | `fal-ai-media` | Actually generating images/video/voice via fal.ai | Needs FAL_KEY |
 | archive: `video-editing`, `manim-video`, `videodb` | Editing pipelines, math animation | via `skill-library` |

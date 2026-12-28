@@ -240,6 +240,8 @@ Record results and changes in `10_review.md`. Do not hand over with an open FAIL
 
 ## Neighbours
 
+Title sequences, idents, lower thirds, logo animation and other graphics → `broadcast-motion` (it calls this crew for any footage inside the graphics).
+
 Single prompt → single-shot mode here first, then `seedance-25-director` (Seedance 2.5), `banana-pro-director-2.0`
 (stills) or `cinema-worldbuilder-pro-2.0` (other models) writes the final text. Stills for keyframes in depth →
 `banana-pro-director-2.0`. Genre beats for one-idea shorts → `references/genre-templates/` (the five-stage method, moved here from the retired shortfilm-prompt). Story development before a crew is needed →

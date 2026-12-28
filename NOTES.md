@@ -1,5 +1,11 @@
 # Handoff log
 
+## 2026-12-28, Cloud: new skill `broadcast-motion`
+- Tigran: study how the world's best senior broadcast motion designers work, their tools and the trends towards 2027, and make a skill for the team.
+- `.claude/skills/broadcast-motion/`: seven gates, five motion rules, methods and tools, on-air package specs, 2027 trends with evidence grades, motion bible template, sources, `scripts/qc.py` (format, loudness, peak, flashes, safe-area sheet; tested on two strobe clips, one calm clip and logo film v5). Added to the skill-router map and film-crew neighbours.
+- The source pages could not be opened (network), facts come from search results: open a page before quoting its numbers to a client. Trends are stale after June 2027.
+- Found on logo film v5: passes the flash and sound checks, but the second line of many shots, the services list and the website sit below the strict Reels text zone (bottom 35 %). Left: his yes to a version with the text moved up; his verdict on v5.
+
 ## 2026-12-28, Cloud: logo film v3, font folder
 - Tigran on v2: all genres except crime; say that we do the full package from idea to post-production, outsourced or to order, AI, books; more creative, better fonts; 50 projects now.
 - v3: 24.5 s, 14 shots. Genres are a 3D paper theatre, each with its own typeface (`paper.py`); accordion of stages, full package, outsource / order, AI point cloud, pop-up book (`film3.py`, `film3_audio.py`). No paid generation.
