@@ -156,7 +156,7 @@ def s_anatomy(c, f, t):
 LINES = ["1. ՆԵՐՔԻՆ. ՍԵՆՅԱԿ - ԳԻՇԵՐ", "", "Սեղանին դատարկ էջ է։", "Լամպը միակ լույսն է։", "", "        ՁԱՅՆ", "    Սկսենք։"]
 def s_type(c, f, t):
     c.clear(skia.Color(240, 240, 238)); n = int(t * 1.15 * sum(map(len, LINES))); c.save(); c.translate(540, 960); c.rotate(-7); s = lerp(1.5, 1.12, out(t)); c.scale(s, s); c.translate(-470 + 90 * (1 - t), -300)
-    ln(c, 60, -900, 60, 1500, RD, 2); x, y = 100, 0
+    ln(c, 60, -900, 60, 1500, RD, 2); x, y, yy = 100, 0, 0
     for l in LINES:
         q = l[:max(0, n)]; n -= len(l); random.seed(l)
         for i, ch in enumerate(q): c.drawString(ch, 100 + i * 34 + random.uniform(-.8, .8), y + random.uniform(-1.5, 1.5), font("t", 56), fill(K)); c.drawString(ch, 101 + i * 34, y, font("t", 56), fill(K, .85)); c.drawString(ch, 100 + i * 34, y + 1, font("t", 56), fill(K, .85))

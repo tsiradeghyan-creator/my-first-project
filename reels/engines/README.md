@@ -29,3 +29,7 @@ Type-only carousel, two colours per slide (rules: memory/design-references.md). 
 6 s vertical logo film: the signature stays on the same pixels while flat layouts and 3D objects change on hard cuts. Needs a venv with `bpy numpy pillow`.
 1. `python -c "import art; art.decals('<decals>')"` 2. `python objects.py <page|slate|chair|book|light> <decals> <renders> <frames> 100 20`
 (slate 0-6; light 0,19; the others 0,2,..,18,19; about 25 s a frame on 4 cores) 3. `python build.py <renders> <out>` cuts, mixes the CC0 sounds, writes mp4, cover, contact sheet.
+
+### logo-film v2 (18.5 s)
+3D: `python objects.py <storm|clap|stage> <decals> <renders> 0,1,..,29 67 14` (about 11 s a frame; run `art.script_page('<decals>')` first). Also needs `skia-python opencv-python-headless` and the system package `libegl1`.
+Look: `python film2.py <renders> <out> sheet 0,30,60`. Render in parts: `python film2.py <renders> <out> part 0 75` ... up to 555. Then `python film2_audio.py <out>` mixes the sound and writes the mp4.

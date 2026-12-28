@@ -1,9 +1,9 @@
 # Handoff log
 
-## 2026-12-28, Cloud: logo film v2 (in progress)
+## 2026-12-28, Cloud: logo film v2
 - Tigran on v1: too standard, too short; wants small type and lines at the top, middle and bottom, mixed effects, more creative.
 - v2: 18.5 s, 16 shots, the red triangle leaves the "i" and comes back. Plan `projects/logo-film-6s/plan-v2.md`; engine `reels/engines/logo-film/film2.py`, `film2_audio.py`, new 3D shots storm/clap/stage in `objects.py`. No paid generation.
-- Left: the final render was still running when this was written; check it, send it, get his verdict. Nothing published.
+- Rendered, checked and sent to him in chat (the mp4 is not in the repo; rebuild with the engine). Left: his verdict, and his yes on the six genre names shown (comedy, detective, historical). Nothing published.
 
 ## 2026-12-28 — Cloud (four more references; logo film started)
 - memory/design-references.md: @charles.unemployed (poster steps, type-size table), «Madilinks», DJ reel DhedtNrx4Ao. 75 vidIQ credits (six viewings, profile, reel list, search). Later the same day: «18 Font Styles» reel added (10 more), and a font pairing + brand fonts section.
