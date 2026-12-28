@@ -5,7 +5,7 @@
 - He allowed rdap.org, rdap.verisign.com, dns.google in the environment (domain checks). Instagram handles and trademarks NOT checked.
 - FINAL name chosen by Tigran 2026-12-28 after hearing the risks (the name is his and Ani's numbers joined; ask him, it is kept out of this public repo until registered). Do not reopen the choice. Logo v1 sent in chat as a zip (SVG, PNG, source script).
 - His words on v1: black on white, thinner, especially the letters, better fonts for digits and letters. v2 sent: A Instrument Serif + Jost Light (recommended), B Jost Light, C Big Shoulders + Jost Light, all OFL.
-- He picked Poiret One (number 6 on the 24-font sheet), black on white. Final logo pack sent in chat (SVG, PNG, avatar, heavier cut for small sizes). Font saved in `fonts/README.md`.
+- He picked Michroma from the 24-font sheet (his screenshot; Poiret One was my wrong reading of «6»), black on white, the three words in one line under the digits. Final logo pack sent in chat (SVG, PNG, avatar, heavier cut for small sizes). Font saved in `fonts/README.md`.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
