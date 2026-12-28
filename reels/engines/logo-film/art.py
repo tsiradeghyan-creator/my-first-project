@@ -67,6 +67,14 @@ def decals(d):
         b.save(d / f"{n}.png")
 
 
+def script_page(d):
+    """Texture for the flying pages: a script page in monospace."""
+    im = Image.new("RGB", (900, 1274), (244, 244, 242)); q = ImageDraw.Draw(im); f = ImageFont.truetype(str(ROOT / ".claude/skills/director-desk/fonts/FreeMono.ttf"), 30)
+    T = ["1. ՆԵՐՔԻՆ. ՍԵՆՅԱԿ - ԳԻՇԵՐ", "", "Սեղանին դատարկ էջ է։ Լամպը", "միակ լույսն է սենյակում։", "", "            ՁԱՅՆ", "       Սկսենք։", "", "2. ԱՐՏԱՔԻՆ. ԲԱԿ - ԳԻՇԵՐ", "", "Բոլոր պատուհանները մութ են,", "մեկից բացի։", "", "            ՁԱՅՆ", "       Այնտեղ գրում են։"]
+    for i in range(24): q.text((130, 120 + i * 44), T[i % len(T)] if i < 24 else "", font=f, fill=(20, 20, 20))
+    im.save(Path(d) / "script.png")
+
+
 def center(im, l):
     im.paste(l, ((im.width - l.width) // 2, (im.height - l.height) // 2), l)
 

@@ -101,7 +101,7 @@ if shot == "page":
     k = bpy.data.objects.new("k", cu); S.collection.objects.link(k); k.location = (-.40, -.009, .84); cu.materials.append(clip)
     key = area(125, (-3, -1.6, 2.4), .35)
     def step(t): key.location = (-3.4 + 2.6 * t, -1.5, 2.6 - .5 * t); aim(key, (0, 0, 0))
-elif shot == "slate":
+elif shot in ("slate", "clap"):
     world(.03)
     box((8, .02, 8), (0, .9, 0), mat("bg", (.007, .007, .007), .9, .2, 12), 0)
     blk = mat("slate", (.012, .012, .012), .42, .12, 200)
@@ -162,9 +162,72 @@ elif shot == "light":
     pat = (0, .25, 0, .9, .35, 1, 1.5, 1.15)
     def step(t): k = round(t * 19); d.energy = 600 * (pat[k] if k < len(pat) else 1)
 
+elif shot == "storm":
+    import random; random.seed(5); world(.012)
+    paper = mat("paper", (.86, .86, .85), .85); txt = bpy.data.images.load(str(D / "script.png")); T = 30
+    n, l = paper.node_tree.nodes, paper.node_tree.links; tx = n.new("ShaderNodeTexImage"); tx.image = txt; l.new(tx.outputs[0], n["Principled BSDF"].inputs["Base Color"])
+    def sheet(m, bend, seg=10):
+        me = bpy.data.meshes.new("s"); v, fa, uvs = [], [], []
+        for j in range(seg + 1):
+            for i in (0, 1): v.append((.65 * (2 * i - 1), bend * math.sin(j / seg * math.pi * 1.3), 1.84 * (j / seg - .5)))
+        for j in range(seg): fa.append((2 * j, 2 * j + 1, 2 * j + 3, 2 * j + 2)); uvs += [(0, j / seg), (1, j / seg), (1, (j + 1) / seg), (0, (j + 1) / seg)]
+        me.from_pydata(v, [], fa); u = me.uv_layers.new()
+        for k, c in enumerate(uvs): u.data[k].uv = c
+        for p in me.polygons: p.use_smooth = True
+        o = bpy.data.objects.new("s", me); S.collection.objects.link(o); me.materials.append(m); return o
+    fly = []
+    for i in range(70):
+        o = sheet(paper, random.uniform(-.28, .28)); y = random.uniform(-3.5, 14); r = .7 + (y + 6) * .16
+        a = random.uniform(0, 6.28); R = random.uniform(.9, 2.6) * r * .75
+        fly.append((o, Vector((R * math.cos(a), y, R * 1.4 * math.sin(a))), [random.uniform(-1.2, 1.2) for _ in range(3)], [random.uniform(-2, 2) for _ in range(3)], random.uniform(-.5, .9)))
+    hero = sheet(mat("hero", (.9, .9, .89), .85), 0); hl = decal("logo_black.png", .95); hl.parent = hero; hl.location = (0, -.003, 0)
+    me = bpy.data.meshes.new("plane"); me.from_pydata([(0, -.55, 0), (-.34, .45, .05), (0, .45, 0), (.34, .45, .05), (0, .45, -.16)], [], [(0, 1, 2), (0, 2, 3), (0, 2, 4)])
+    pl = bpy.data.objects.new("plane", me); S.collection.objects.link(pl); me.materials.append(mat("red", RED, .6))
+    area(520, (-5, -4, 5), 1.2); area(250, (4, -2, -2), 1.5); area(420, (3, 9, 6), 2, (0, 4, 0))
+    cam.dof.use_dof = True; cam.dof.aperture_fstop = .9; cam.lens_unit = "FOV"; cam.angle = math.radians(52)
+    def step(t):
+        for o, p, r0, dr, vz in fly:
+            o.location = p + Vector((0, -1.2 * t, vz * t)); o.rotation_euler = [r0[k] + dr[k] * t for k in range(3)]
+        e = 1 - (1 - t) ** 3
+        hero.location = (0, 7 - 6 * e, 0); hero.rotation_euler = (.5 * (1 - e), .35 * (1 - e), 1.6 * (1 - e))
+        pl.location = (-1.6 + 3.4 * t, 1.5 - 4.6 * t, -1.0 + 2.1 * t); pl.rotation_euler = (.35, .5, .75)
+        co.location = (.5 * (1 - e), -4.2 + 1.7 * e, -.5 * (1 - e)); aim(co, (0, 2, 0)); cam.dof.focus_distance = max(1.2, hero.location.y - co.location.y)
+elif shot == "stage":
+    world(.004); T = 30
+    box((30, 30, .02), (0, 8, -.93), mat("floor", (.05, .05, .05), .28, .25, 25), 0)
+    wood = mat("wood", (.05, .047, .043), .35, .1, 40); can = weave("canvas", (.02, .02, .02))
+    box((.86, .012, .36), (0, .007, 0), can, .005); decal("logo_white.png", LW, rough=.8)
+    for x in (-.43, .43):
+        box((.045, .045, 1.02), (x, .02, -.27), wood, .010); box((.06, .62, .032), (x, .30, -.32), wood, .012); box((.035, .035, .32), (x, .56, -.48), wood, .008)
+        box((.045, .62, .035), (x, .30, -.64), wood, .008); box((.045, .62, .035), (x, .30, -.895), wood, .008)
+    box((.86, .50, .014), (0, .31, -.625), can, .005)
+    for y in (.06, .54):
+        for r in (1, -1): box((.92, .028, .036), (0, y + .03 * r, -.765), wood, .006, (0, r * math.radians(16), 0))
+    top = Vector((0, .6, 4.2)); d = bpy.data.lights.new("s", "SPOT"); d.spot_size = math.radians(36); d.spot_blend = .08; d.shadow_soft_size = .03; d.energy = 4200; d.color = (1, 1, 1)
+    sp = bpy.data.objects.new("s", d); S.collection.objects.link(sp); sp.location = top; aim(sp, (0, .3, -.93))
+    me = bpy.data.meshes.new("cone"); N = 96; R = 5.13 * math.tan(math.radians(18))
+    me.from_pydata([tuple(top)] + [(R * math.cos(i / N * 6.2832), .3 + R * math.sin(i / N * 6.2832), -.92) for i in range(N)], [], [(0, i + 1, (i + 1) % N + 1) for i in range(N)])
+    for p in me.polygons: p.use_smooth = True
+    co2 = bpy.data.objects.new("cone", me); S.collection.objects.link(co2); m = bpy.data.materials.new("beam"); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links
+    n.clear(); out = n.new("ShaderNodeOutputMaterial"); mix = n.new("ShaderNodeMixShader"); tr = n.new("ShaderNodeBsdfTransparent"); em = n.new("ShaderNodeEmission"); lw = n.new("ShaderNodeLayerWeight")
+    inv = n.new("ShaderNodeMath"); inv.operation = "MULTIPLY_ADD"; inv.inputs[1].default_value = -.17; inv.inputs[2].default_value = .17
+    em.inputs[0].default_value = (*RED, 1); em.inputs[1].default_value = 3.0; l.new(lw.outputs["Facing"], inv.inputs[0]); geo = n.new("ShaderNodeNewGeometry"); bf = n.new("ShaderNodeMath"); bf.operation = "MULTIPLY"; l.new(inv.outputs[0], bf.inputs[0]); l.new(geo.outputs["Backfacing"], bf.inputs[1]); l.new(bf.outputs[0], mix.inputs[0]); m["beam"] = 1; l.new(tr.outputs[0], mix.inputs[1]); l.new(em.outputs[0], mix.inputs[2]); l.new(mix.outputs[0], out.inputs[0]); me.materials.append(m); co2.visible_shadow = False
+    area(30, (-3, 4, 1.5), .6, (0, .3, -.3)); area(130, (-1.5, -5, .6), .8, (0, 0, 0)); cam.angle = math.radians(40)
+    def step(t):
+        e = ease(t); a = math.radians(-38 + 38 * e); r = 6.2 - 1.4 * e
+        co.location = (r * math.sin(a), .3 - r * math.cos(a), -.55 + .75 * e); aim(co, (0, .3, .35 - .1 * e))
+
+if shot == "clap":
+    T = 30; cam.angle = math.radians(24)
+    def step(t):
+        f = t * 29; ang = 30 * (1 - max(0, (f - 9) / 6) ** 2) if f < 15 else (2.2 if int(f) == 16 else 0)
+        piv.rotation_euler = (0, -math.radians(ang), 0); e = 1 - (1 - t) ** 3; a = math.radians(42 * (1 - e) - 4)
+        r = 3.1 + 1.5 * e - (.10 if int(f) in (15, 16) else 0); co.location = (r * math.sin(a), -r * math.cos(a), -.9 * (1 - e) + .05); aim(co, (0, 0, .12)); co.rotation_euler.rotate_axis("Z", math.radians(-9 * (1 - e)))
+
 S.render.engine = "CYCLES"; C = S.cycles; C.samples = samples; C.use_denoising = True; C.denoiser = "OPENIMAGEDENOISE"
 C.use_adaptive_sampling = True; C.adaptive_threshold = .03; C.max_bounces = 5; S.render.use_persistent_data = True
 S.render.resolution_x, S.render.resolution_y, S.render.resolution_percentage = 1080, 1920, scale
 S.view_settings.view_transform = "Standard"; S.render.image_settings.file_format = "PNG"
+T = globals().get("T", 20)
 for f in frames:
-    step(f / 19); S.render.filepath = str(OUT / f"{shot}-{f:02d}.png"); bpy.ops.render.render(write_still=True)
+    step(f / (T - 1)); S.render.filepath = str(OUT / f"{shot}-{f:02d}.png"); bpy.ops.render.render(write_still=True)
