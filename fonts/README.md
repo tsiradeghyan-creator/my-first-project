@@ -12,6 +12,9 @@ only free-licence font files go in `files/`; for others keep the name and the li
 - **fonter.am** : Armenian fonts; check the licence of each one. Tigran's source (2026-12-28). font.am is only a parked domain, no fonts there. Cloud sessions cannot open fonter.am: he downloads and sends the zip.
 - Free Armenian fonts on GitHub, seen in search, not tried yet: Gitunik (gagik/gitunik, OFL, Soviet Armenian print), Nin (b4rb13/nin, OFL, Armenian and Latin display serif).
 
+## Latin fonts he chose
+- **Poiret One** (Google Fonts, OFL, free for paid work): thin art-deco line, the 8 is a small circle on a big one, sharp 7. Tigran picked it from 24 for the new agency's logo, 2026-12-28 («6-ը հավանեցի»). One weight only, no Armenian: thicken with a stroke at small sizes, pair Armenian text with another font.
+
 ## Armenian fonts we have
 | Font | Voice | Where | Licence |
 |---|---|---|---|
