@@ -4,6 +4,7 @@
 - Tigran on v2: all genres except crime; say that we do the full package from idea to post-production, outsourced or to order, AI, books; more creative, better fonts; 50 projects now.
 - v3: 24.5 s, 14 shots. Genres are a 3D paper theatre, each with its own typeface (`paper.py`); accordion of stages, full package, outsource / order, AI point cloud, pop-up book (`film3.py`, `film3_audio.py`). No paid generation.
 - New `fonts/` folder: his rule, everything he likes about fonts goes to `fonts/README.md`. First entry: fontsinuse.com.
+- New `poster-պոստեռ/` folder: his posters, composition and style. First entry: «5 design trends for 2027».
 - Studio total is 50 projects. The two newest titles are not public: never write them here. Not changed yet: "48" on the website, the 8-slide carousel and older texts.
 - Left: the 3D render was running when this was written; check, send, get his verdict. Nothing published.
 

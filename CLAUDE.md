@@ -8,6 +8,7 @@ Since 2026-11-26 Tigran works cloud-only: Claude Code cloud sessions (claude.ai/
 - RULE from Tigran (2026-11-03): when a prompt, text or file he will copy changes, always give the WHOLE updated version, ready to copy. Never say "replace line X with Y" or give only the changed part.
 - Studio facts: maghakian-roast-room/business.md. Portfolio (50 projects since 2026-12-28; the two newest titles are not public, never write their names in this public repo): .claude/skills/maghakian-brand/portfolio.md, source maghakianscripts.com/projects. Brand: black #000000, white #FFFFFF, graphite #111111, one red accent #D90429.
 - RULE from Tigran (2026-12-28): fonts/ is his font folder. Whenever he praises or asks to keep a font, a pair or a font site, save it in fonts/README.md and push. Read it before choosing type.
+- RULE from Tigran (2026-12-28): `poster-պոստեռ/` is his poster folder. Graphic-design posters he sends are analysed there (composition, style, type), links only, no pictures. Read it before making a poster or cover.
 - Never commit API keys, tokens or passwords. Check commits with `git diff --cached -U0 | python3 -I scripts/secret-scan.py --diff`.
 - The Roast Room (AI advisory council) is in maghakian-roast-room/. Run councils from inside that folder.
 - memory/ is the studio memory (long-term, project, recent, trends-radar). It is the source now: Cloud sessions and the scheduled tasks write it directly and push.
