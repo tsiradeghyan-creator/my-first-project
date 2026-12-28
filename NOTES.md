@@ -10,6 +10,7 @@
 - He asked the same for naming. The name stays; the three-word line was tested and a new line proposed in chat (his answer pending). Checked: first-choice domain and handle look free, the handle without the dot is taken by an empty account; web search found one US web design company with the same number, no film company. Trademark registers still NOT checked.
 - Tigran: the agency is wider than film. Services: film, motion design, automation of systems, images and videos (his word was garbled, read this way), ads. So the logo line must not name film only; a wider line was sent in chat, his answer pending.
 - Colour: black and white, no accent, never the Maghakian red. He asked for other shades of black and white; five measured pairs sent in chat. Recommended pair 5, projector black #0D0E0F + silver screen #E3E5E6. His pick pending.
+- He chose pair 5 and asked for the identity and brand book. Sent in chat: 25-page brand book (PDF) and a zip with logos, avatars, post and story templates, card, letterhead, 4 s logo animation, fonts, source. System: two 2.39:1 windows from the digit in the logo, the written thing above (black), the made thing below (the only colour on the page); 53 degree cut in motion. Pair fonts: Michroma for short Latin labels, Montserratarm for all Armenian. The files are not in this repo (public); he should keep the zip in Drive. Sample artwork and card details are placeholders.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
