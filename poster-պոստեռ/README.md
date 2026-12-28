@@ -12,6 +12,42 @@ Public repo: no pictures of other people's work here, only links and notes. Font
 | Textured glass | secret, distance | drama, a family that hides something |
 | Ink marks | handmade, rage, theatre | stage plays, a writer's page |
 | Motion smear | memory, a lost second | melodrama, psychological series |
+| Two-tone blur + data columns (drench) | fashion, archive, cold | studio posts, series teasers |
+| Flower in front of the title (HUSH) | quiet, precious | book covers, melodrama, announcements |
+
+## «HUSH», one poster in five steps (saved 2026-12-28)
+https://www.instagram.com/reel/DhWNAvlqxiA/ (16 s). Cover seen directly, the steps by vidIQ's automatic viewing. The handle was not shown to us.
+Before: small photo in the middle, small title above it, much empty paper. After, in his order:
+1. Make the photo far bigger: it fills the lower half, the upper half stays clean paper.
+2. The title becomes huge, in a heavy serif, almost the full width, standing on the photo's top edge.
+3. Take the title's colour from the photo itself (there: the deep red of the shadows).
+4. Cut the subject out and bring it in front of the title, so a petal covers part of a letter. The untouched photo goes small into the top corner, like a stamp.
+5. Halftone dots dissolve the photo's hard edge into the paper.
+- Small type: two short two-line captions at the top left and top right, nothing else.
+- His system: the same five steps on other pictures (a portrait in a red hat, flowers, an orange) make a whole series.
+- For Maghakian: title in `../fonts/files/SerifXC.ttf`; red wall and cream subject already fit our palette. Never cover so much that the Armenian word cannot be read.
+
+## drench.bottles, two frames (saved 2026-12-28)
+Two screenshots from Tigran, seen directly; the reel is «drench» (analysis of the film: `../memory/design-references.md`). 27.8K likes, 38.7K saves on his screen: more saves than likes.
+
+**Frame A, the blurred portrait**
+- A figure turned away, cropped hard on the left; the dark coat fills the lower two thirds. Strong soft blur, hair and shoulder smeared sideways.
+- Two tones: near-black navy and warm cream, even in the skin.
+- The wordmark is in the centre and changes colour by what is under it: cream over the light part, navy-blue over the dark, so half of it nearly disappears.
+- Under it a short sentence is broken over a grid («PIXELS / PERFECTION», «DEPT.», «TO»), a pill with «©2026», a roman numeral XIV in a thin condensed serif. Monospace, serif and pill together, all tiny.
+
+**Frame B, the data sheet**
+- No subject at all: grain and a dark stain on cream paper.
+- One column of tiny technical capitals from the top edge to the bottom edge, all on one left line, running off the frame. Blocks separated by one empty line.
+- One smaller block is pushed right (place and coordinates): this single step breaks the column and keeps it alive.
+- The wordmark sits in a gap of the column, about 5 times taller than a text line, wider than the margin on the left.
+
+**Working rules**
+1. The logo is the only big thing; the rest is one tiny size.
+2. The text is texture first: it may run off the edge, but it is on one strict line.
+3. Let the logo half vanish into the picture once; the eye completes it.
+4. Two tones over everything, then grain.
+- For Maghakian: the column carries true facts: titles from the portfolio, years, episode counts, «ՏԵՍԱՐԱՆ», «ԿԱԴՐ». Black, white, one red. Do not copy their captions.
 
 ## «5 design trends for 2027» (saved 2026-12-28)
 https://www.instagram.com/p/Dgs0DQXGytB/ , 7 slides, all seen directly at 480×640. The author's handle was not shown. "For Maghakian" lines are ours.
