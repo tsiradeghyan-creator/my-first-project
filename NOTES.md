@@ -24,6 +24,7 @@
 - He sent a ruby director's chair with the white logo and said ruby is HIS colour. Proposed rule, waiting for his yes: page and logo stay black and white; ruby only as a real material in a photo (chair, cover, fabric), one ruby frame per nine posts, logo on it always white. If yes: add a ruby page to the brand book together with the white avatar.
 - He said yes. Done: ruby rule page in the brand book (now 28 pages), white avatar across the kit (zip rebuilt but held back until the black is chosen), plus a still-image prompt for a vertical 3:4 ruby chair shot (film-crew single shot + banana-pro). The picture itself is not generated yet; exact ruby shade to be picked from fabric or a Pantone fan.
 - He wants the black to be related to his ruby, not neutral. Sent three options next to the current #1D1D1F: 1 #1D181A, 2 #241A1C (recommended, with grey #776A6D and paper #F7F4F3), 3 #32262A. Waiting for a number; then recolour the whole kit and send one final zip.
+- DECIDED: brand black is #241A1C. With it: paper #F7F4F3, small text #776A6D, helpers #8F8286 and #DAD3D3; avatar background stays #FFFFFF. This replaces #1D1D1F / #F5F5F7 / #6E6E73. Whole kit recoloured (logos, posts, reels, animations, print, 28-page book) and sent as the final zip; all earlier zips are retired.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
