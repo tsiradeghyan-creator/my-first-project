@@ -22,7 +22,8 @@
 - He accepted kit v3 with no edits and decided: the agency's page is fully black and white, minimal, client works included (this replaces the old rule "client's work keeps its colours" on the page; the client still gets the file in colour). Brand book updated and re-sent.
 - He asked about a white Instagram avatar with black digits. Compared both in light and dark theme, recommended white, sent the 1080 file. If he says yes: swap it in the kit (preview, README, brand book page with the profile).
 - He sent a ruby director's chair with the white logo and said ruby is HIS colour. Proposed rule, waiting for his yes: page and logo stay black and white; ruby only as a real material in a photo (chair, cover, fabric), one ruby frame per nine posts, logo on it always white. If yes: add a ruby page to the brand book together with the white avatar.
-- He said yes. Done: ruby rule page in the brand book (now 28 pages), white avatar across the kit, new zip sent, plus a still-image prompt for a vertical 3:4 ruby chair shot (film-crew single shot + banana-pro). The picture itself is not generated yet; exact ruby shade to be picked from fabric or a Pantone fan.
+- He said yes. Done: ruby rule page in the brand book (now 28 pages), white avatar across the kit (zip rebuilt but held back until the black is chosen), plus a still-image prompt for a vertical 3:4 ruby chair shot (film-crew single shot + banana-pro). The picture itself is not generated yet; exact ruby shade to be picked from fabric or a Pantone fan.
+- He wants the black to be related to his ruby, not neutral. Sent three options next to the current #1D1D1F: 1 #1D181A, 2 #241A1C (recommended, with grey #776A6D and paper #F7F4F3), 3 #32262A. Waiting for a number; then recolour the whole kit and send one final zip.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
