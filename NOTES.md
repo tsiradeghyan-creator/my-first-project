@@ -19,6 +19,7 @@
 - He likes B and asked if it can be better. Sent B / C / D: C = B refined (heavier digits, tighter spacing, own ampersand, "written" under the 88 and "made" starting exactly at the 7); D = the two 8s share one wall. Recommended C. Waiting for his choice, then kit v3.
 - He asked for the line at the side of the digits. Sent four side layouts; recommended no. 2 ("written" level with the top edge, "& made" on the baseline) as the main horizontal logo, C stacked for square places, digits alone for the avatar. Waiting for his yes, then kit v3.
 - 2026-12-29: he APPROVED side layout no. 4 (words follow the leg of the 7) as the main logo. Stacked C stays for square places, digits alone for the avatar. Kit v3 built on it and sent as a zip: 27-page brand book, logo files, nine posts, three reels, highlights, texts, card, letterhead, logo animation (5.3 s, full logo holds 1.9 s). Automation is out of the page and offers, only for existing clients. v1 and v2 are retired. Files live in the chat, not in this public repo. Next: 3-4 real works for the middle row, prices and terms for the two offers.
+- He accepted kit v3 with no edits and decided: the agency's page is fully black and white, minimal, client works included (this replaces the old rule "client's work keeps its colours" on the page; the client still gets the file in colour). Brand book updated and re-sent.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
