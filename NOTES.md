@@ -26,6 +26,7 @@
 - He wants the black to be related to his ruby, not neutral. Sent three options next to the current #1D1D1F: 1 #1D181A, 2 #241A1C (recommended, with grey #776A6D and paper #F7F4F3), 3 #32262A. Waiting for a number; then recolour the whole kit and send one final zip.
 - DECIDED: brand black is #241A1C. With it: paper #F7F4F3, small text #776A6D, helpers #8F8286 and #DAD3D3; avatar background stays #FFFFFF. This replaces #1D1D1F / #F5F5F7 / #6E6E73. Whole kit recoloured (logos, posts, reels, animations, print, 28-page book) and sent as the final zip; all earlier zips are retired.
 - He sent his own page mockup: ruby avatar and logo tile, photo and film frames, animation row. Told him it beats the drawn grid; advised: ruby avatar instead of white, post in threes, add ads/motion and an order line to the bio, say which frames are real works. Also raised that a lone "88" can be read as a neo-Nazi code and proposed full birth years instead. Waiting for his yes on both before changing the kit.
+- DECIDED: avatar = the digits printed in off-white on the ruby canvas of the director's chair (texture taken from his photo, made in code, 1080 px). It replaces the white avatar. His mockup is being finished by another agent: sent him a full Russian brief with nine fixes plus the asset files as a zip. Kit and brand book still show the white avatar and the old drawn grid; update them after the new mockup is approved.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
