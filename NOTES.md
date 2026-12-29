@@ -17,6 +17,7 @@
 - He sent a written review of the v2 kit (digits too thin, page too sterile, automation weakens the positioning, full logo on screen only 0.6 s). Answered with the merged logo, a new 5.3 s logo animation (full logo holds 1.9 s) and a bolder nine-post page preview; automation taken out of the bio, grid and offers (two offers left). Waiting for his yes, then rebuild the whole kit as v3. The page needs 3-4 real works from him.
 - He sent a mockup (medium weight digits with open windows, lowercase line) and said he likes this font too. Drew that direction as vector (B) and compared it flat with the merged logo (A); recommended B. Waiting for his A or B, then build kit v3 with the bolder page, the 1.9 s animation hold and no automation.
 - He likes B and asked if it can be better. Sent B / C / D: C = B refined (heavier digits, tighter spacing, own ampersand, "written" under the 88 and "made" starting exactly at the 7); D = the two 8s share one wall. Recommended C. Waiting for his choice, then kit v3.
+- He asked for the line at the side of the digits. Sent four side layouts; recommended no. 2 ("written" level with the top edge, "& made" on the baseline) as the main horizontal logo, C stacked for square places, digits alone for the avatar. Waiting for his yes, then kit v3.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
