@@ -31,6 +31,7 @@
 - FINAL on the avatar (replaces the canvas one): black digits on white. Burgundy stays an occasional accent, never the logo's own colour: canvas in the centre post, the coat, the oval on the script card. New asset zip and full edit list for the other agent sent.
 - Highlight covers made: five objects folded from blank script paper on the brand black (camera, rotary phone, half-folded plane, two director's chairs, question mark). He asked for Midjourney; it is not connected, so they were generated in Higgsfield (Nano Banana 3, about 4 credits), evened out in code, and he got Midjourney prompts too. They replace the white "&" cover. Asset zip for the other agent updated. The Higgsfield file host is now allowed in this environment.
 - The final files are in his Google Drive, in a folder named after the agency, with Russian file names that say where each one goes (Instagram, logo, video, print, for the agent, fonts, brand book). Uploads through the connector are limited to about 7 MB a file. When a file changes, replace it there too.
+- Brand book (28 pages) and kit rebuilt for the new page: white avatar, paper highlights, photo grid, burgundy #860C24 rules, script-line card redrawn, captions for the nine posts. The old drawn posts and reels are out of the kit. Google Drive folder updated.
 - Left: domain, Instagram handle, trademark; then bio and first nine posts.
 
 ## 2026-12-28, Cloud: new skill `broadcast-motion`
