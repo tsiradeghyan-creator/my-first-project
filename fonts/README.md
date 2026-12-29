@@ -32,6 +32,7 @@ only free-licence font files go in `files/`; for others keep the name and the li
 The files in `files/` are fixed cuts taken from the Google Fonts variable fonts with fonttools (width 62.5, weights 900 / 250).
 
 ## Pairs
+- **Wide squared lowercase for a logo line** (Eurostile / Microgramma Extended look, from a mockup he sent 2026-12-29: «էս էլ եմ հավանում, նոր ֆոնտը»). The exact font in the mockup is not identified. Free match we use: Michroma in lowercase, OFL.
 - **Michroma (short Latin labels, capitals only) + Montserratarm Bold / Regular / SemiBold (all Armenian)**: the new agency's brand book, 2026-12-28, waiting for Tigran's verdict. Both OFL.
 - **GAA Gayane ExtraBold for giant words and numbers + Regular for the second line + SemiBold for small labels** (logo film v5). One family for everything; never stretch it, change the size.
 - Headline SerifXC + second line SerifXCThin + labels Montserratarm SemiBold (logo film v3, waiting for Tigran's verdict).
