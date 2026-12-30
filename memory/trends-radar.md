@@ -4,6 +4,8 @@
 
 ## 📈 Rising
 
+- **[2026-12-25]** New Engen’s “Copy the Monkey Challenge”: one person tosses a stuffed toy, the group copies its landing pose, 3–4 rounds in 10–20 seconds; “Mambo No. 5” is licensed, so business accounts use original sound. ([source](https://newengen.com/insights/instagram-trends/))
+- **[2026-12-25]** New Engen’s “I’m With You Slow-Motion Moment”: a slowed “I’m With You” over an ordinary scene, lip-sync or slow motion while life carries on, 8–15 seconds; the song passed 75K Reels, licensed (creator accounts). ([source](https://newengen.com/insights/instagram-trends/))
 - **[2026-12-25]** New Engen’s “Losing Our Baby Faces Together” runs 8–15 photos of the same pair from earliest to today with the year on each; the licensed audio (Masud Khan, “Yenabi”) passed 28K Reels — creator accounts, business accounts check in-app. ([source](https://newengen.com/insights/instagram-trends/))
 - **[2026-12-25]** New Engen’s “Huss Huss Huss Locked In” cuts from a checked-out team to the one person still working, 7–12 seconds, original audio usually available to all accounts. ([source](https://newengen.com/insights/instagram-trends/))
 - **[2026-12-25]** New Engen’s “Honest Out-of-Office Replies” is a carousel styled as an email auto-reply: a polite slide, then an honest one; no audio needed. ([source](https://newengen.com/insights/instagram-trends/))

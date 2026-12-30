@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2026-12-30 — Cloud (scheduled IG ideas)
+- 5+5 ideas M-1230-1…5 / A-1230-1…5 (fresh-reviewer fixes applied). Apify reset on 12-30: peers $0.0842 + Ani's own reels $0.0322 = $0.1164 of $5. Found: Ani's «Եթե դժվար չի...» episodes with a guest actor are her top reels (12-19 125,384 = 5.2×, 12-29 85,693 in a day); the cartoon reels are not Collab on her page. Studio page: no post since 12-23, daily reach 300 on 12-29, 0 new followers. 2 New Engen trends added to the radar. Left: Tigran answers by number (now 50 open per page); 4 ready designs still unpublished; cartoon rights open.
+
 ## 2026-12-28, Cloud: name for Tigran's new agency
 - He wants a separate agency with its own Instagram page that brings orders. Three naming teams with three different briefs (Lexicon method), web and domain check. Recommendation and runners-up given in chat only: this repo is public, so the names are not written here until he has registered the domain and handle.
 - He allowed rdap.org, rdap.verisign.com, dns.google in the environment (domain checks). Instagram handles and trademarks NOT checked.
