@@ -76,6 +76,28 @@ Same screen, at 3 (±0.5) / 4.5 (±0.25) / 24 (±3) / 72 (±6) / 168 (±12) h, `
 One change per episode, written down before release together with what result would prove it wrong.
 Compare with the account's own episodes, not with other people's hits.
 
+## Subagents (added 2026-12-30)
+The coordinator (main session) holds the decisions and is the only one that writes files. Writing and directing stay
+with it (`film-crew` for shots). Read-only helpers in `.claude/agents/` run in parallel, get a narrow brief and
+return a short verdict. Each run costs tokens, so call them only here:
+
+| Step | Agent | Give it |
+|---|---|---|
+| before a decision that rests on a number | `mult-evidence` | the question and where to look |
+| 1 Idea, 3 Script lock | `mult-blind-reader` | the scene only, without your opinion |
+| 1, 3 and any Armenian text for a client | `mult-armenian-ear` | all lines, not only changed ones |
+| 6 Release gate | `mult-release-qa` | the exact file and what is silent or black on purpose |
+| order hunting | `mult-buyer-scout` | offer, market, known partners, names to skip |
+
+If the agent type is not loaded yet, give a general-purpose agent the card file to read. An AI reader never counts as
+one of the 6 people in step 2. A FAIL reaches Tigran word for word.
+
+## When the goal is orders, not views
+Write the goal before the first episode. For orders count each week: offers sent, replies, meetings, paid orders.
+Views and reach explain these numbers, they do not replace them. A series sells only next to an offer page and direct
+letters. Real brands appear in our own episodes only with their written consent; before that the brand is invented.
+Tigran sends every letter himself. After 20 offers with no meeting change the offer, not the cartoon.
+
 ## Rules
 - Cut times, shot counts and beats belong to one cut. A new cut starts with them empty; never inherit them.
 - One current premise per episode. A script import must keep every beat, silent ones included (`count`).

@@ -1,5 +1,12 @@
 # Handoff log
 
+## 2026-12-30, Cloud: subagents + advertising cartoons
+- Learned the Codex subagents page and built our version: five read-only helpers in `.claude/agents/mult-*` (evidence, blind reader, Armenian ear, release QA, buyer scout). Blind reader 8/8, Armenian ear 6/6, release QA 3/3 on small test sets; evidence and buyer scout have no such test. `mult-hit` says when to call each and has an orders mode; router updated.
+- Tigran wants our own cartoon series that brings orders, built around advertising. Three concepts, a one-page offer, nine letter drafts and a 20-row buyer list (9 rows checked at the source) are in his Drive, folder «Գովազդային մուլտեր». No names, plots, buyers or prices here: this repo is public. Nothing sent, posted or generated.
+- He asked to make `zavod-om` private. Not possible from a cloud session (403 on repository settings). STILL PUBLIC at the end of this session: he must do it in GitHub, Settings, Danger Zone. When he says it is closed, check it and fix the zavod-om line in CLAUDE.md.
+- He asked for a new "AI browser that replaces Claude" repo, name unknown. Closest: openbrowse-ai/openbrowse, then RitOnchain/unlimited-code and jackwener/Kaze. Read only in part, none installed; waiting for his link or screenshot.
+- Left (Tigran): concept 1, 2 or 3 with Ani; price and lead time; may buyers see the December cartoon numbers; which name signs the letters; credit cap per episode; yes for taking branch `claude/vigilant-cori-bmrzu4` to main.
+
 ## 2026-12-30 — Cloud (scheduled IG ideas)
 - 5+5 ideas M-1230-1…5 / A-1230-1…5 (fresh-reviewer fixes applied). Apify reset on 12-30: peers $0.0842 + Ani's own reels $0.0322 = $0.1164 of $5. Found: Ani's «Եթե դժվար չի...» episodes with a guest actor are her top reels (12-19 125,384 = 5.2×, 12-29 85,693 in a day); the cartoon reels are not Collab on her page. Studio page: no post since 12-23, daily reach 300 on 12-29, 0 new followers. 2 New Engen trends added to the radar. Left: Tigran answers by number (now 50 open per page); 4 ready designs still unpublished; cartoon rights open.
 
