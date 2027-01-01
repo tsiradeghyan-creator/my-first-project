@@ -2,15 +2,15 @@
   "2027-01-01:A:peers": {
     "apify": {
       "cap": "0.15",
-      "spent": null,
-      "status": "pending"
+      "spent": "0.0322",
+      "status": "ok"
     }
   },
   "2027-01-01:M:peers": {
     "apify": {
       "cap": "0.15",
-      "spent": null,
-      "status": "pending"
+      "spent": "0.0842",
+      "status": "ok"
     }
   }
 }

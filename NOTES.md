@@ -1,5 +1,8 @@
 # Handoff log
 
+## 2027-01-01 — Cloud (scheduled IG ideas)
+- 5+4 ideas M-20270101-1…5 / A-20270101-1…4 (A-5 left open: no fresh non-repeat evidence), fresh-reviewer fixes applied. Apify $0.1164 (M $0.0842, A $0.0322; cycle 12-30…01-29, $0.25 of $5 used), Firecrawl search 2 credits. No new peer outliers. Studio posted a «8 doors» recap reel 12-31 (day 1: 1,424 reach vs cartoon reels 24K–93K). Ani: guest reel 12-29 at 112,494 in 3 days, no reel since. New Engen/Later pages could not be opened (no permission in the unattended run); radar still dated 12-25. Left: Tigran answers by number (55 open M, 54 open A); 4 ready designs unpublished; cartoon rights open; record the 12-31 reel's 7-day reach on 01-07 (baseline for M-20270101-1).
+
 ## 2026-12-30 — Cloud (scheduled IG ideas)
 - 5+5 ideas M-1230-1…5 / A-1230-1…5 (fresh-reviewer fixes applied). Apify reset on 12-30: peers $0.0842 + Ani's own reels $0.0322 = $0.1164 of $5. Found: Ani's «Եթե դժվար չի...» episodes with a guest actor are her top reels (12-19 125,384 = 5.2×, 12-29 85,693 in a day); the cartoon reels are not Collab on her page. Studio page: no post since 12-23, daily reach 300 on 12-29, 0 new followers. 2 New Engen trends added to the radar. Left: Tigran answers by number (now 50 open per page); 4 ready designs still unpublished; cartoon rights open.
 
