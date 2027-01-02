@@ -1,5 +1,9 @@
 # Handoff log
 
+## 2027-01-02 — Cloud: Armenian font made from a picture
+- Tigran sent a picture of a high-contrast Armenian typeface and asked for a working font. Redrawn by hand geometry, checked against the picture letter by letter: **Hay Didone** v1.000, OTF/TTF/WOFF2, 38 capitals, 39 lowercase, digits, Armenian punctuation, dram sign, extra signs, kerning. No Latin. Sent in chat as HayDidone.zip (the build scripts are inside, folder source/).
+- Not in this repo: the original typeface's author and licence were not found. Left: Tigran finds where the picture came from before paid use or sale; spacing and the lowercase/digit size ratio are our choice (the picture shows single letters only), adjust if he asks.
+
 ## 2027-01-01 — Cloud (scheduled IG ideas)
 - 5+4 ideas M-20270101-1…5 / A-20270101-1…4 (A-5 left open: no fresh non-repeat evidence), fresh-reviewer fixes applied. Apify $0.1164 (M $0.0842, A $0.0322; cycle 12-30…01-29, $0.25 of $5 used), Firecrawl search 2 credits. No new peer outliers. Studio posted a «8 doors» recap reel 12-31 (day 1: 1,424 reach vs cartoon reels 24K–93K). Ani: guest reel 12-29 at 112,494 in 3 days, no reel since. New Engen/Later pages could not be opened (no permission in the unattended run); radar still dated 12-25. Left: Tigran answers by number (55 open M, 54 open A); 4 ready designs unpublished; cartoon rights open; record the 12-31 reel's 7-day reach on 01-07 (baseline for M-20270101-1).
 

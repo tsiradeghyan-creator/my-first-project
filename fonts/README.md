@@ -18,6 +18,7 @@ only free-licence font files go in `files/`; for others keep the name and the li
 ## Armenian fonts we have
 | Font | Voice | Where | Licence |
 |---|---|---|---|
+| **Hay Didone** Regular, redrawn by Claude from a picture Tigran sent | elegant, high contrast, very thin hairlines; headlines and covers, not small text; Armenian and digits, no Latin | sent in chat 2027-01-02 as HayDidone.zip; not in this repo | author of the original typeface unknown: clear the rights before paid use |
 | **GAA Gayane** (12 cuts, Regular to ExtraBold, italics), by Gayane Andreasyan | soft poster face; Armenian, Latin and digits drawn by one hand | sent by Tigran 2026-12-28 as a zip from fonter.am; the files stay with him, not in this repo | «All rights reserved» in the file: ask the author or fonter.am before paid use |
 | Noto Serif Armenian, ExtraCondensed Black | cinema headline, strong contrast | `files/SerifXC.ttf` | OFL, free for paid work |
 | Noto Serif Armenian, ExtraCondensed ExtraLight | elegant, melodrama, second line under a black headline | `files/SerifXCThin.ttf` | OFL |
